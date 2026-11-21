@@ -1,0 +1,24 @@
+{
+  "case_id": "HALCYON_ROOT_REPLAY",
+  "display_name": "Halcyon AI",
+  "mode": "REPLAY",
+  "read_only": true,
+  "artifacts": {
+    "claim": "demo/snapshots/halcyon/artifacts/halcyon_ai_pitch_deck_parsed.json",
+    "evidence": "demo/snapshots/halcyon/artifacts/structured_evidence.json",
+    "graph": "demo/snapshots/halcyon/artifacts/fused_knowledge_graph.json",
+    "hop_chains": "demo/snapshots/halcyon/artifacts/hop_chains.json",
+    "questions": "demo/snapshots/halcyon/artifacts/questions.json",
+    "fallback_questions": "demo/snapshots/halcyon/artifacts/due_diligence_questions.json",
+    "audit": "demo/snapshots/halcyon/artifacts/audited_vc_report.json",
+    "risks": "demo/snapshots/halcyon/artifacts/vc_risk_report.json",
+    "contradictions": "demo/snapshots/halcyon/artifacts/contradiction_evidence.json",
+    "dependencies": "demo/snapshots/halcyon/artifacts/dependency_map.json",
+    "codebase": "demo/snapshots/halcyon/artifacts/codebase_knowledge.json",
+    "licenses": "demo/snapshots/halcyon/artifacts/license_knowledge.json",
+    "patents": "demo/snapshots/halcyon/artifacts/knowledge_base.json"
+  },
+  "selected_claim_id": "claim_0002",
+  "selected_chain_id": "chain_0001",
+  "grounding_status": "UNAVAILABLE"
+}

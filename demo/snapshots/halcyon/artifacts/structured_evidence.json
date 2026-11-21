@@ -1,0 +1,78 @@
+{
+  "evidence_objects": [
+    {
+      "claim_id": "claim_0002",
+      "claim_text": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.",
+      "risk_node": "patent:patent_US12511322",
+      "risk_type": "IP Overlap",
+      "path_length": 1,
+      "confidence_score": 0.632,
+      "reasoning_path": [
+        "claim_0002",
+        "patent:patent_US12511322"
+      ]
+    },
+    {
+      "claim_id": "claim_0001",
+      "claim_text": "Sparse signal \n \n \u2193 \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+      "risk_node": "patent:patent_US12511322",
+      "risk_type": "IP Overlap",
+      "path_length": 1,
+      "confidence_score": 0.548,
+      "reasoning_path": [
+        "claim_0001",
+        "patent:patent_US12511322"
+      ]
+    },
+    {
+      "claim_id": "claim_0005",
+      "claim_text": "MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. \n \n \n \n \n \n \n $47B 61% 3.2x \n \n \n \n \n \n Enterprise search & knowledge Of enterprises piloting an YoY growth in enterprise \n management market by 2028 internal AI assistant in 2026 RAG tooling spend \n \n \n \n \n \n TARGET CUSTOMERS \n \n \u2022 Legal - case research & contract review \n \n \n \u2022 Financial services - regulatory & policy search \n \n \u2022 Healthcare - clinical documentation retrieval \n \n \u2022 Enterprise software - internal engineering & support knowledge",
+      "risk_node": "patent:patent_US9268767",
+      "risk_type": "IP Overlap",
+      "path_length": 1,
+      "confidence_score": 0.534,
+      "reasoning_path": [
+        "claim_0005",
+        "patent:patent_US9268767"
+      ]
+    },
+    {
+      "claim_id": "claim_0007",
+      "claim_text": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented in-house.",
+      "risk_node": "patent:patent_US12511322",
+      "risk_type": "IP Overlap",
+      "path_length": 1,
+      "confidence_score": 0.5,
+      "reasoning_path": [
+        "claim_0007",
+        "patent:patent_US12511322"
+      ]
+    },
+    {
+      "claim_id": "claim_0001",
+      "claim_text": "Sparse signal \n \n \u2193 \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+      "risk_node": "mit",
+      "risk_type": "Commercial License",
+      "path_length": 2,
+      "confidence_score": 0.45,
+      "reasoning_path": [
+        "claim_0001",
+        "openai",
+        "mit"
+      ]
+    },
+    {
+      "claim_id": "claim_0006",
+      "claim_text": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+      "risk_node": "mit",
+      "risk_type": "Commercial License",
+      "path_length": 2,
+      "confidence_score": 0.45,
+      "reasoning_path": [
+        "claim_0006",
+        "langchain",
+        "mit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/pitch_decks/halcyon_ai_pitch_deck.pdf",
+  "parsed_at": "2026-08-15T18:04:33.476005+00:00",
+  "total_pages": 15,
+  "pdf_metadata": {
+    "Title": "PptxGenJS Presentation",
+    "Author": "PptxGenJS",
+    "Subject": "PptxGenJS Presentation",
+    "Creator": "Impress",
+    "Producer": "LibreOffice 24.2",
+    "CreationDate": "D:20260809144032Z'"
+  },
+  "extraction_method": "pdfplumber",
+  "full_text_preview": "HALCYON AI \n \n \n \n \n \n Halcyon Core \n \n \n The neural relevance engine that makes enterprise AI \n \n actually trustworthy. \n \n \n \n \n \n \n \n \n \n \n \n SERIES A · 2026\n\nTHE P ROBL EM \n \n \n Enterprise AI is only as smart \n \n \n as what it can find. \n \n \n \n \n \n \n \n 1 2 3 \n \n \n \n Keyword search misses Vector search misses LLMs hallucinate on bad \n \n meaning precision retrieval \n \n \n \n Every enterprise chatbot pilot lives \n Exact-match tools fail the moment an Pure semantic search blurs past \n or dies on th",
+  "technical_claims": [
+    {
+      "claim_id": "claim_0001",
+      "page": 3,
+      "sentence": "Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [],
+      "numeric_assertions": [],
+      "entities": [
+        "OpenAI"
+      ]
+    },
+    {
+      "claim_id": "claim_0002",
+      "page": 5,
+      "sentence": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [
+        "in-house"
+      ],
+      "numeric_assertions": [],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0003",
+      "page": 7,
+      "sentence": "IN NOVAT I ON \n \n \n TrueRank: three years of in-house \n \n R&D, patent pending.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [
+        "in-house"
+      ],
+      "numeric_assertions": [],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0004",
+      "page": 7,
+      "sentence": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "claim_type": "performance",
+      "confidence": 0.6,
+      "buzzwords": [],
+      "numeric_assertions": [
+        "ms"
+      ],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0005",
+      "page": 8,
+      "sentence": "MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. \n \n \n \n \n \n \n $47B 61% 3.2x \n \n \n \n \n \n Enterprise search & knowledge Of enterprises piloting an YoY growth in enterprise \n management market by 2028 internal AI assistant in 2026 RAG tooling spend \n \n \n \n \n \n TARGET CUSTOMERS \n \n • Legal - case research & contract review \n \n \n • Financial services - regulatory & policy search \n \n • Healthcare - clinical documentation retrieval \n \n • Enterprise software - internal engineering & support knowledge",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [],
+      "numeric_assertions": [
+        "x"
+      ],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0006",
+      "page": 9,
+      "sentence": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [],
+      "numeric_assertions": [
+        "day"
+      ],
+      "entities": [
+        "LangChain"
+      ]
+    },
+    {
+      "claim_id": "claim_0007",
+      "page": 13,
+      "sentence": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented in-house.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [
+        "in-house"
+      ],
+      "numeric_assertions": [],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0008",
+      "page": 13,
+      "sentence": "Coverage Fusion-ranking method \n \n \n Provisional patent filed In-house + outside \n Filed by \n counsel \n Covering the TrueRank fusion-ranking mechanism \n Weighting logic, training \n No open-source ranking dependency Trade secrets \n data \n Core relevance scoring built and owned in-house \n Trade secret protection \n \n Model weighting parameters and training data are not disclosed",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [
+        "in-house"
+      ],
+      "numeric_assertions": [],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0009",
+      "page": 14,
+      "sentence": "USE OF FUNDS \n $8,000,000 \n \n Engineering 45% \n \n Series A · 18-month runway \n \n Go-to-market 30% \n \n \n Patent prosecution & legal 10% \n \n Targeting a 6x ARR increase and expansion into financial \n services and healthcare verticals, alongside completion of \n Infrastructure 10% \n the non-provisional patent filing for TrueRank.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [],
+      "numeric_assertions": [
+        "x"
+      ],
+      "entities": []
+    }
+  ],
+  "feature_assertions": [
+    {
+      "assertion_id": "assertion_0001",
+      "page": 5,
+      "raw_text": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.",
+      "normalized": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned internally-developed.",
+      "category": "general"
+    },
+    {
+      "assertion_id": "assertion_0002",
+      "page": 7,
+      "raw_text": "IN NOVAT I ON \n \n \n TrueRank: three years of in-house \n \n R&D, patent pending.",
+      "normalized": "IN NOVAT I ON \n \n \n TrueRank: three years of internally-developed \n \n R&D, patent pending.",
+      "category": "general"
+    },
+    {
+      "assertion_id": "assertion_0003",
+      "page": 13,
+      "raw_text": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented in-house.",
+      "normalized": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented internally-developed.",
+      "category": "general"
+    },
+    {
+      "assertion_id": "assertion_0004",
+      "page": 13,
+      "raw_text": "Coverage Fusion-ranking method \n \n \n Provisional patent filed In-house + outside \n Filed by \n counsel \n Covering the TrueRank fusion-ranking mechanism \n Weighting logic, training \n No open-source ranking dependency Trade secrets \n data \n Core relevance scoring built and owned in-house \n Trade secret protection \n \n Model weighting parameters and training data are not disclosed",
+      "normalized": "Coverage Fusion-ranking method \n \n \n Provisional patent filed internally-developed + outside \n Filed by \n counsel \n Covering the TrueRank fusion-ranking mechanism \n Weighting logic, training \n No open-source ranking dependency Trade secrets \n data \n Core relevance scoring built and owned internally-developed \n Trade secret protection \n \n Model weighting parameters and training data are not disclosed",
+      "category": "general"
+    }
+  ],
+  "named_entities": [
+    "OpenAI",
+    "LangChain"
+  ],
+  "statistics": {
+    "pages_with_text": 15,
+    "total_sentences_scanned": 33,
+    "technical_claims_extracted": 9,
+    "feature_assertions_extracted": 4,
+    "unique_entities_found": 2,
+    "claims_by_type": {
+      "general": 8,
+      "performance": 1
+    },
+    "extraction_method": "pdfplumber"
+  }
+}

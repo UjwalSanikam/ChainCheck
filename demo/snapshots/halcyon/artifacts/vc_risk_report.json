@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "total_risks": 5,
+    "by_severity": {
+      "CRITICAL": 3,
+      "HIGH": 0,
+      "MODERATE": 2,
+      "LOW": 0
+    }
+  },
+  "identified_risks": [
+    {
+      "severity": "CRITICAL",
+      "category": "Proprietary Claim Mismatch",
+      "target_entity": "cryptography",
+      "confidence_score": 0.95,
+      "semantic_similarity": 1.0,
+      "license_risk": "N/A",
+      "license_description": "Direct keyword match \u2014 no embedding needed",
+      "recommended_action": "Demand technical explanation: marketing claims proprietary Proprietary Claim Mismatch but codebase imports 'cryptography'.",
+      "evidence_chain": "Marketing: 'Sub-100ms rerank latency \n \n \n No third-party ranking depend...' \u2192 Codebase: 'cryptography'",
+      "claim_text": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "evidence_count": 2,
+      "evidence_chains": [
+        "Marketing: 'Sub-100ms rerank latency \n \n \n No third-party ranking depend...' \u2192 Codebase: 'cryptography'",
+        "Marketing: 'COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n...' \u2192 Codebase: 'cryptography'"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Proprietary Claim Mismatch",
+      "target_entity": "hashlib",
+      "confidence_score": 0.95,
+      "semantic_similarity": 1.0,
+      "license_risk": "N/A",
+      "license_description": "Direct keyword match \u2014 no embedding needed",
+      "recommended_action": "Demand technical explanation: marketing claims proprietary Proprietary Claim Mismatch but codebase imports 'hashlib'.",
+      "evidence_chain": "Marketing: 'Sub-100ms rerank latency \n \n \n No third-party ranking depend...' \u2192 Codebase: 'hashlib'",
+      "claim_text": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "evidence_count": 2,
+      "evidence_chains": [
+        "Marketing: 'Sub-100ms rerank latency \n \n \n No third-party ranking depend...' \u2192 Codebase: 'hashlib'",
+        "Marketing: 'COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n...' \u2192 Codebase: 'hashlib'"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Commercial License",
+      "target_entity": "mit",
+      "confidence_score": 0.9,
+      "semantic_similarity": 0.45,
+      "license_risk": "PERMISSIVE",
+      "license_description": "Permissive license \u2014 minimal commercial restrictions",
+      "recommended_action": "Immediate legal review: codebase may face copyleft obligations.",
+      "evidence_chain": "claim_0001 \u2192 openai \u2192 mit",
+      "evidence_count": 2,
+      "evidence_chains": [
+        "claim_0001 \u2192 openai \u2192 mit",
+        "claim_0006 \u2192 langchain \u2192 mit"
+      ]
+    },
+    {
+      "severity": "MODERATE",
+      "category": "IP Overlap",
+      "target_entity": "patent:patent_US12511322",
+      "confidence_score": 0.632,
+      "semantic_similarity": 0.632,
+      "license_risk": "UNKNOWN",
+      "license_description": "License not recognized \u2014 manual review required",
+      "recommended_action": "Freedom-to-operate analysis required.",
+      "evidence_chain": "claim_0002 \u2192 patent:patent_US12511322",
+      "evidence_count": 3,
+      "evidence_chains": [
+        "claim_0002 \u2192 patent:patent_US12511322",
+        "claim_0001 \u2192 patent:patent_US12511322",
+        "claim_0007 \u2192 patent:patent_US12511322"
+      ]
+    },
+    {
+      "severity": "MODERATE",
+      "category": "IP Overlap",
+      "target_entity": "patent:patent_US9268767",
+      "confidence_score": 0.534,
+      "semantic_similarity": 0.534,
+      "license_risk": "UNKNOWN",
+      "license_description": "License not recognized \u2014 manual review required",
+      "recommended_action": "Freedom-to-operate analysis required.",
+      "evidence_chain": "claim_0005 \u2192 patent:patent_US9268767",
+      "evidence_count": 1,
+      "evidence_chains": [
+        "claim_0005 \u2192 patent:patent_US9268767"
+      ]
+    }
+  ]
+}

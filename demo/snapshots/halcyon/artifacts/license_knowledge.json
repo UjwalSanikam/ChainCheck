@@ -1,0 +1,769 @@
+{
+  "licenses": [
+    {
+      "module": "os",
+      "relationship": "LICENSED_UNDER",
+      "license": "PSF-2.0 (Permissive - Safe)"
+    },
+    {
+      "module": "subprocess",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "collections",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "shutil",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "sys",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "hatchling",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "asyncio",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "inspect",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "json",
+      "relationship": "LICENSED_UNDER",
+      "license": "PSF-2.0 (Permissive - Safe)"
+    },
+    {
+      "module": "logging",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "typing",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "fastapi",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pydantic",
+      "relationship": "LICENSED_UNDER",
+      "license": "MIT (Permissive - Safe)"
+    },
+    {
+      "module": "starlette",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "uuid",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "redis",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "__future__",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "base64",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "socket",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "concurrent",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "datetime",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pathlib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "urllib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "requests",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "authlib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "chromadb",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "alembic",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "importlib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pkgutil",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "re",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "traceback",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "markdown",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "bs4",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "cryptography",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ssl",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "dotenv",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "torch",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "time",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "types",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "errno",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "enum",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "random",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "typer",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "uvicorn",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "mimetypes",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "contextlib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "aiohttp",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "anyio",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "sqlalchemy",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "starlette_compress",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "starsessions",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "hashlib",
+      "relationship": "LICENSED_UNDER",
+      "license": "PSF-2.0 (Permissive - Safe)"
+    },
+    {
+      "module": "posixpath",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "copy",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "mcp",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "io",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "numpy",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "sentence_transformers",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ldap3",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "aiofiles",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "aiocache",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "azure",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "hmac",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "black",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "tiktoken",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "langchain_core",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "langchain_text_splitters",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "gc",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "transformers",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "PIL",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "html",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "fnmatch",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pydub",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "datasets",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "soundfile",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "faster_whisper",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "zipfile",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "sqlcipher3",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "zoneinfo",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "dateutil",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "heapq",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "textwrap",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "contextvars",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "shlex",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "regex",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "typing_extensions",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "boto3",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "bcrypt",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "jwt",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pytz",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "argon2",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "opentelemetry",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "threading",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "mimeparse",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "math",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "websockets",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "dataclasses",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "asgiref",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "loguru",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "site",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "fpdf",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "functools",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "yaml",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "orjson",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "numbers",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "engineio",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "tempfile",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ast",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "joserfc",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "httpx",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "difflib",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "secrets",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "abc",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "botocore",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "google",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "huggingface_hub",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "langchain_classic",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "langchain_community",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "operator",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "qdrant_client",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pymilvus",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "psycopg",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pgvector",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "argparse",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pprint",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "xml",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "tencentcloud",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ipaddress",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "certifi",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "urllib3",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "validators",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "playwright",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "yarl",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ddgs",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "colbert",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "atexit",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "struct",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "glide_sync",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "elasticsearch",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "grpc",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pinecone",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "opensearchpy",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "weaviate",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "array",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "decimal",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "oracledb",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "youtube_transcript_api",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "ftfy",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pandas",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pptx",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "chardet",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "pycrdt",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "socketio",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    }
+  ]
+}

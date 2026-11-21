@@ -1,0 +1,53 @@
+{
+  "status": "ALL_REPOSITORIES_VERIFIED",
+  "repositories": [
+    {
+      "case_id": "CLICKHOUSE",
+      "repository_url": "https://github.com/ClickHouse/ClickHouse.git",
+      "expected_sha": "93ef7aa65ae2b9ecacff6f55c5e0ae9e155baafd",
+      "actual_sha": "93ef7aa65ae2b9ecacff6f55c5e0ae9e155baafd",
+      "checkout_path": "data/raw/repositories/CLICKHOUSE",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "case_id": "WEAVIATE",
+      "repository_url": "https://github.com/weaviate/weaviate.git",
+      "expected_sha": "e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f",
+      "actual_sha": "e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f",
+      "checkout_path": "data/raw/repositories/WEAVIATE",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "case_id": "COSIGN",
+      "repository_url": "https://github.com/sigstore/cosign.git",
+      "expected_sha": "907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247",
+      "actual_sha": "907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247",
+      "checkout_path": "data/raw/repositories/COSIGN",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "case_id": "FORMANCE_LEDGER",
+      "repository_url": "https://github.com/formancehq/ledger.git",
+      "expected_sha": "14405878fc8c200ddd64f8b9784ff772f462d332",
+      "actual_sha": "14405878fc8c200ddd64f8b9784ff772f462d332",
+      "checkout_path": "data/raw/repositories/FORMANCE_LEDGER",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "case_id": "ORY_HYDRA",
+      "repository_url": "https://github.com/ory/hydra.git",
+      "expected_sha": "4174065ffb052799890f7480f5360a877a67ffc1",
+      "actual_sha": "4174065ffb052799890f7480f5360a877a67ffc1",
+      "checkout_path": "data/raw/repositories/ORY_HYDRA",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "case_id": "HASHICORP_VAULT",
+      "repository_url": "https://github.com/hashicorp/vault.git",
+      "expected_sha": "ae269540b773f0f81fc8c34c36c75d15515e4ec4",
+      "actual_sha": "ae269540b773f0f81fc8c34c36c75d15515e4ec4",
+      "checkout_path": "data/raw/repositories/HASHICORP_VAULT",
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "audited_items": [
+    {
+      "traceability_id": "TRC-53109B752BBF-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "IP Overlap",
+      "target_entity": "",
+      "question": "Can you provide detailed documentation of the proprietary algorithms used in each layer (ingestion, indexing, ranking, and serving) for our patented technology US12511322 to ensure no third-party intellectual property encroachment?",
+      "formal_confidence": 0.632,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned ",
+        "hop_2": [
+          "claim_0002",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-D23580E7A61C-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "IP Overlap",
+      "target_entity": "",
+      "question": "How does Halcyon Core technically ensure the exclusivity and non-repudiation of Dense signals as claimed, particularly in relation to existing patents like US12511322?",
+      "formal_confidence": 0.548,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: Sparse signal \n \n \u2193 \n Halcyon Core sits between your enterprise data and any lan",
+        "hop_2": [
+          "claim_0001",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-80D7628B7F54-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "IP Overlap",
+      "target_entity": "",
+      "question": "Given the claim of market size and growth potential alongside a risk type identified as IP Overlap, how does your startup's AI assistant ensure non-infringement in light of U.S. Patent US9268767 concerning enterprise search solutions?",
+      "formal_confidence": 0.534,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. ",
+        "hop_2": [
+          "claim_0005",
+          "patent:patent_US9268767"
+        ],
+        "hop_3": "patent:patent_US9268767",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-28BB0364F2B5-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "IP Overlap",
+      "target_entity": "",
+      "question": "Could you provide a detailed description of how the TrueRank IP fusion-ranking engine was developed, including any third-party consultants or intellectual property licensed from competitors? How does your company protect against potential patent infringement claims related to dual indexing technology used by other entities such as Google and Bing Search Engine Technologies LLC (formerly Yahoo! Inc.)?",
+      "formal_confidence": 0.5,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SN",
+        "hop_2": [
+          "claim_0007",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-49E4302B9730-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "Commercial License",
+      "target_entity": "",
+      "question": "How does Halcyon Core ensure that the dense signal retrieved is accurately aligned with your business objectives and customer intent, especially considering potential licensing restrictions?",
+      "formal_confidence": 0.45,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: Sparse signal \n \n \u2193 \n Halcyon Core sits between your enterprise data and any lan",
+        "hop_2": [
+          "claim_0001",
+          "openai",
+          "mit"
+        ],
+        "hop_3": "mit",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-CB58F4F2B42F-1786817085",
+      "timestamp": "2026-08-15T18:04:45Z",
+      "severity": "UNKNOWN",
+      "category": "Commercial License",
+      "target_entity": "",
+      "question": "How does the implementation of LangChain for enterprise search within Halcyon's architecture ensure robust, model-agnostic capabilities without compromising performance? Additionally, what is being done to mitigate reliance on unsupported MIT licensed components in terms of time and resource allocation during deployment phases given that proprietary TrueRank seems central to the startup\u2019s value proposition?",
+      "formal_confidence": 0.45,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB ",
+        "hop_2": [
+          "claim_0006",
+          "langchain",
+          "mit"
+        ],
+        "hop_3": "mit",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    }
+  ]
+}

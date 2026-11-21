@@ -1,0 +1,8 @@
+{
+  "claim_to_code_grounding_v3": {
+    "path": "src/grounding/claim_to_code_grounding.py",
+    "sha256": "e0be6a06f3d1732f9c9dd9889dd47646e24c89df4dbf3a9bcf35e52fce81d56e",
+    "status": "FROZEN",
+    "source_archive": "chaincheck_evaluation_v1.zip"
+  }
+}

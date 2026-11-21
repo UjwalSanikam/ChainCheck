@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "total_questions": 6,
+    "by_category": {
+      "Commercial License": 2,
+      "IP Overlap": 4
+    },
+    "with_licence_conflict": 0,
+    "with_patent_node": 4
+  },
+  "questions": [
+    {
+      "chain_id": "chain_0001",
+      "question": "Can you provide detailed documentation of the proprietary algorithms used in each layer (ingestion, indexing, ranking, and serving) for our patented technology US12511322 to ensure no third-party intellectual property encroachment?",
+      "question_category": "IP Overlap",
+      "has_licence_conflict": false,
+      "has_patent_node": true,
+      "chain_score": 0.632,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned ",
+        "hop_2": [
+          "claim_0002",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0002",
+        "claim_text": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.",
+        "risk_node": "patent:patent_US12511322",
+        "risk_type": "IP Overlap",
+        "path_length": 1,
+        "confidence_score": 0.632,
+        "reasoning_path": [
+          "claim_0002",
+          "patent:patent_US12511322"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    },
+    {
+      "chain_id": "chain_0002",
+      "question": "How does Halcyon Core technically ensure the exclusivity and non-repudiation of Dense signals as claimed, particularly in relation to existing patents like US12511322?",
+      "question_category": "IP Overlap",
+      "has_licence_conflict": false,
+      "has_patent_node": true,
+      "chain_score": 0.548,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any lan",
+        "hop_2": [
+          "claim_0001",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0001",
+        "claim_text": "Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+        "risk_node": "patent:patent_US12511322",
+        "risk_type": "IP Overlap",
+        "path_length": 1,
+        "confidence_score": 0.548,
+        "reasoning_path": [
+          "claim_0001",
+          "patent:patent_US12511322"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    },
+    {
+      "chain_id": "chain_0003",
+      "question": "Given the claim of market size and growth potential alongside a risk type identified as IP Overlap, how does your startup's AI assistant ensure non-infringement in light of U.S. Patent US9268767 concerning enterprise search solutions?",
+      "question_category": "IP Overlap",
+      "has_licence_conflict": false,
+      "has_patent_node": true,
+      "chain_score": 0.534,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. ",
+        "hop_2": [
+          "claim_0005",
+          "patent:patent_US9268767"
+        ],
+        "hop_3": "patent:patent_US9268767",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0005",
+        "claim_text": "MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. \n \n \n \n \n \n \n $47B 61% 3.2x \n \n \n \n \n \n Enterprise search & knowledge Of enterprises piloting an YoY growth in enterprise \n management market by 2028 internal AI assistant in 2026 RAG tooling spend \n \n \n \n \n \n TARGET CUSTOMERS \n \n • Legal - case research & contract review \n \n \n • Financial services - regulatory & policy search \n \n • Healthcare - clinical documentation retrieval \n \n • Enterprise software - internal engineering & support knowledge",
+        "risk_node": "patent:patent_US9268767",
+        "risk_type": "IP Overlap",
+        "path_length": 1,
+        "confidence_score": 0.534,
+        "reasoning_path": [
+          "claim_0005",
+          "patent:patent_US9268767"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    },
+    {
+      "chain_id": "chain_0004",
+      "question": "Could you provide a detailed description of how the TrueRank IP fusion-ranking engine was developed, including any third-party consultants or intellectual property licensed from competitors? How does your company protect against potential patent infringement claims related to dual indexing technology used by other entities such as Google and Bing Search Engine Technologies LLC (formerly Yahoo! Inc.)?",
+      "question_category": "IP Overlap",
+      "has_licence_conflict": false,
+      "has_patent_node": true,
+      "chain_score": 0.5,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SN",
+        "hop_2": [
+          "claim_0007",
+          "patent:patent_US12511322"
+        ],
+        "hop_3": "patent:patent_US12511322",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0007",
+        "claim_text": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented in-house.",
+        "risk_node": "patent:patent_US12511322",
+        "risk_type": "IP Overlap",
+        "path_length": 1,
+        "confidence_score": 0.5,
+        "reasoning_path": [
+          "claim_0007",
+          "patent:patent_US12511322"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    },
+    {
+      "chain_id": "chain_0005",
+      "question": "How does Halcyon Core ensure that the dense signal retrieved is accurately aligned with your business objectives and customer intent, especially considering potential licensing restrictions?",
+      "question_category": "Commercial License",
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "chain_score": 0.45,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any lan",
+        "hop_2": [
+          "claim_0001",
+          "openai",
+          "mit"
+        ],
+        "hop_3": "mit",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0001",
+        "claim_text": "Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+        "risk_node": "mit",
+        "risk_type": "Commercial License",
+        "path_length": 2,
+        "confidence_score": 0.45,
+        "reasoning_path": [
+          "claim_0001",
+          "openai",
+          "mit"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    },
+    {
+      "chain_id": "chain_0006",
+      "question": "How does the implementation of LangChain for enterprise search within Halcyon's architecture ensure robust, model-agnostic capabilities without compromising performance? Additionally, what is being done to mitigate reliance on unsupported MIT licensed components in terms of time and resource allocation during deployment phases given that proprietary TrueRank seems central to the startup’s value proposition?",
+      "question_category": "Commercial License",
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "chain_score": 0.45,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB ",
+        "hop_2": [
+          "claim_0006",
+          "langchain",
+          "mit"
+        ],
+        "hop_3": "mit",
+        "evidence_source": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/processed/structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0006",
+        "claim_text": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+        "risk_node": "mit",
+        "risk_type": "Commercial License",
+        "path_length": 2,
+        "confidence_score": 0.45,
+        "reasoning_path": [
+          "claim_0006",
+          "langchain",
+          "mit"
+        ]
+      },
+      "provider_used": "ollama/phi3:latest"
+    }
+  ]
+}

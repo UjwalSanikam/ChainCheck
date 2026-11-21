@@ -1,0 +1,2727 @@
+{
+  "metadata": {
+    "total_dependencies": 324,
+    "ecosystems": {
+      "npm": 129,
+      "PyPI": 195
+    },
+    "category_counts": {
+      "Utility / Other": 279,
+      "API / Backend": 5,
+      "Data Validation": 2,
+      "Database": 8,
+      "NLP / LLM": 14,
+      "Vector DB / RAG": 5,
+      "Cloud / AWS": 1,
+      "Data Science": 1,
+      "Cloud / Azure": 4,
+      "Cloud / GCP": 1,
+      "DevOps": 1,
+      "Testing": 3
+    }
+  },
+  "by_category": {
+    "Utility / Other": [
+      ".dockerignore",
+      ".gitignore",
+      ".webui_secret_key",
+      "@azure/msal-browser",
+      "@codemirror/lang-javascript",
+      "@codemirror/lang-python",
+      "@codemirror/language-data",
+      "@codemirror/theme-one-dark",
+      "@floating-ui/dom",
+      "@huggingface/transformers",
+      "@joplin/turndown-plugin-gfm",
+      "@mediapipe/tasks-vision",
+      "@pyscript/core",
+      "@sveltejs/adapter-auto",
+      "@sveltejs/adapter-node",
+      "@sveltejs/adapter-static",
+      "@sveltejs/kit",
+      "@sveltejs/svelte-virtual-list",
+      "@sveltejs/vite-plugin-svelte",
+      "@tailwindcss/container-queries",
+      "@tailwindcss/postcss",
+      "@tailwindcss/typography",
+      "@tiptap/core",
+      "@tiptap/extension-bubble-menu",
+      "@tiptap/extension-code",
+      "@tiptap/extension-code-block-lowlight",
+      "@tiptap/extension-drag-handle",
+      "@tiptap/extension-file-handler",
+      "@tiptap/extension-floating-menu",
+      "@tiptap/extension-highlight",
+      "@tiptap/extension-image",
+      "@tiptap/extension-link",
+      "@tiptap/extension-list",
+      "@tiptap/extension-mention",
+      "@tiptap/extension-table",
+      "@tiptap/extension-typography",
+      "@tiptap/extension-youtube",
+      "@tiptap/extensions",
+      "@tiptap/pm",
+      "@tiptap/starter-kit",
+      "@tiptap/suggestion",
+      "@typescript-eslint/eslint-plugin",
+      "@typescript-eslint/parser",
+      "@xterm/addon-fit",
+      "@xterm/addon-web-links",
+      "@xterm/xterm",
+      "@xyflow/svelte",
+      "APScheduler",
+      "Brotli",
+      "C90",
+      "CHANGELOG.md",
+      "E",
+      "F",
+      "I",
+      "ICN",
+      "LICENSE",
+      "Markdown",
+      "PyJWT",
+      "PyMySQL",
+      "Q",
+      "README.md",
+      "RestrictedPython",
+      "UP",
+      "W",
+      "accelerate",
+      "aiocache",
+      "aiodns",
+      "aiofiles",
+      "aiohttp",
+      "aiosqlite",
+      "alpinejs",
+      "ans",
+      "argon2-cffi",
+      "asgiref",
+      "ast",
+      "async",
+      "async-timeout",
+      "authlib",
+      "backend",
+      "bcrypt",
+      "beautifulsoup4",
+      "bits-ui",
+      "black",
+      "brotlicffi",
+      "chardet",
+      "chart.js",
+      "chroma.sqlite3",
+      "codemirror",
+      "codemirror-lang-elixir",
+      "codemirror-lang-hcl",
+      "colbert-ai",
+      "crc-32",
+      "cryptography",
+      "cypress",
+      "datetime",
+      "dayjs",
+      "ddgs",
+      "dev.sh",
+      "docx2txt",
+      "dompurify",
+      "dt",
+      "einops",
+      "elasticsearch",
+      "eslint",
+      "eslint-config-prettier",
+      "eslint-plugin-cypress",
+      "eslint-plugin-svelte",
+      "eventsource-parser",
+      "fake-useragent",
+      "fast-deep-equal",
+      "faster-whisper",
+      "file-saver",
+      "focus-trap",
+      "fpdf2",
+      "ftfy",
+      "fuse.js",
+      "google",
+      "google-api-python-client",
+      "google-auth-httplib2",
+      "google-auth-oauthlib",
+      "google-genai",
+      "googleapis-common-protos",
+      "hatchling",
+      "hatchling.build",
+      "heic2any",
+      "highlight.js",
+      "hiredis",
+      "html-entities",
+      "html2canvas-pro",
+      "httpx",
+      "i18next",
+      "i18next-browser-languagedetector",
+      "i18next-parser",
+      "i18next-resources-to-backend",
+      "idb",
+      "itsdangerous",
+      "joserfc",
+      "js-sha256",
+      "jspdf",
+      "jszip",
+      "katex",
+      "kokoro-js",
+      "ldap3",
+      "leaflet",
+      "loguru",
+      "lowlight",
+      "lxml",
+      "mammoth",
+      "mariadb",
+      "marked",
+      "mcp",
+      "mermaid",
+      "msoffcrypto-tool",
+      "onnxruntime",
+      "open-webui",
+      "opencv-python-headless",
+      "openpyxl",
+      "opensearch-py",
+      "oracledb",
+      "orjson",
+      "package.json",
+      "paneforge",
+      "panzoom",
+      "pdfjs-dist",
+      "pgvector",
+      "pillow",
+      "playwright",
+      "postcss",
+      "prettier",
+      "prettier-plugin-svelte",
+      "prosemirror-collab",
+      "prosemirror-commands",
+      "prosemirror-example-setup",
+      "prosemirror-history",
+      "prosemirror-keymap",
+      "prosemirror-markdown",
+      "prosemirror-model",
+      "prosemirror-schema-basic",
+      "prosemirror-schema-list",
+      "prosemirror-state",
+      "prosemirror-tables",
+      "prosemirror-view",
+      "psutil",
+      "psycopg",
+      "pyarrow",
+      "pycrdt",
+      "pydub",
+      "pymdown-extensions",
+      "pymilvus",
+      "pyodide",
+      "pypandoc",
+      "pypdf",
+      "python-mimeparse",
+      "python-multipart",
+      "python-pptx",
+      "python-socketio",
+      "pytube",
+      "pytz",
+      "pyxlsb",
+      "rank-bm25",
+      "rapidocr",
+      "regex",
+      "requests",
+      "requirements.txt",
+      "ruff",
+      "sass-embedded",
+      "sentencepiece",
+      "shiki",
+      "single",
+      "socket.io-client",
+      "sortablejs",
+      "soundfile",
+      "sql.js",
+      "starsessions",
+      "start.sh",
+      "start_windows.bat",
+      "svelte",
+      "svelte-check",
+      "svelte-confetti",
+      "svelte-sonner",
+      "tailwindcss",
+      "tiktoken",
+      "tippy.js",
+      "tslib",
+      "turndown",
+      "turndown-plugin-gfm",
+      "typescript",
+      "undici",
+      "unstructured",
+      "uuid",
+      "validators",
+      "valkey-glide-sync",
+      "vega",
+      "vega-lite",
+      "version",
+      "vite",
+      "vite-plugin-static-copy",
+      "vitest",
+      "webui.db",
+      "xlrd",
+      "xlsx",
+      "y-prosemirror",
+      "y-protocols",
+      "yaml",
+      "yjs",
+      "youtube-transcript-api"
+    ],
+    "API / Backend": [
+      "fastapi",
+      "starlette-compress",
+      "uvicorn"
+    ],
+    "Data Validation": [
+      "pydantic"
+    ],
+    "Database": [
+      "alembic",
+      "psycopg2-binary",
+      "pymongo",
+      "redis",
+      "sqlalchemy"
+    ],
+    "NLP / LLM": [
+      "anthropic",
+      "langchain",
+      "langchain-classic",
+      "langchain-community",
+      "langchain-text-splitters",
+      "nltk",
+      "openai",
+      "sentence-transformers",
+      "transformers"
+    ],
+    "Vector DB / RAG": [
+      "chromadb",
+      "pinecone",
+      "qdrant-client",
+      "weaviate-client"
+    ],
+    "Cloud / AWS": [
+      "boto3"
+    ],
+    "Data Science": [
+      "pandas"
+    ],
+    "Cloud / Azure": [
+      "azure-ai-documentintelligence",
+      "azure-identity",
+      "azure-search-documents",
+      "azure-storage-blob"
+    ],
+    "Cloud / GCP": [
+      "google-cloud-storage"
+    ],
+    "DevOps": [
+      "docker"
+    ],
+    "Testing": [
+      "pytest",
+      "pytest-asyncio",
+      "pytest-docker"
+    ]
+  },
+  "all_dependencies": [
+    {
+      "name": "@azure/msal-browser",
+      "version_spec": "^4.5.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@codemirror/lang-javascript",
+      "version_spec": "^6.2.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@codemirror/lang-python",
+      "version_spec": "^6.1.6",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@codemirror/language-data",
+      "version_spec": "^6.5.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@codemirror/theme-one-dark",
+      "version_spec": "^6.1.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@floating-ui/dom",
+      "version_spec": "^1.7.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@huggingface/transformers",
+      "version_spec": "^3.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@joplin/turndown-plugin-gfm",
+      "version_spec": "^1.0.62",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@mediapipe/tasks-vision",
+      "version_spec": "^0.10.17",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@pyscript/core",
+      "version_spec": "^0.4.32",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/adapter-node",
+      "version_spec": "^2.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/svelte-virtual-list",
+      "version_spec": "^3.0.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/core",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-bubble-menu",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-code",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-code-block-lowlight",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-drag-handle",
+      "version_spec": "^3.4.5",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-file-handler",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-floating-menu",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-highlight",
+      "version_spec": "^3.3.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-image",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-link",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-list",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-mention",
+      "version_spec": "^3.0.9",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-table",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-typography",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extension-youtube",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/extensions",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/pm",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/starter-kit",
+      "version_spec": "^3.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tiptap/suggestion",
+      "version_spec": "^3.4.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@xterm/addon-fit",
+      "version_spec": "^0.11.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@xterm/addon-web-links",
+      "version_spec": "^0.12.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@xterm/xterm",
+      "version_spec": "^6.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@xyflow/svelte",
+      "version_spec": "^0.1.19",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "alpinejs",
+      "version_spec": "^3.15.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "async",
+      "version_spec": "^3.2.5",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "bits-ui",
+      "version_spec": "^2.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "chart.js",
+      "version_spec": "^4.5.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "codemirror",
+      "version_spec": "^6.0.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "codemirror-lang-elixir",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "codemirror-lang-hcl",
+      "version_spec": "^0.1.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "crc-32",
+      "version_spec": "^1.2.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "dayjs",
+      "version_spec": "^1.11.10",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "dompurify",
+      "version_spec": "^3.2.6",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "eventsource-parser",
+      "version_spec": "^1.1.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "fast-deep-equal",
+      "version_spec": "^3.1.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "file-saver",
+      "version_spec": "^2.0.5",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "focus-trap",
+      "version_spec": "^7.6.4",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "fuse.js",
+      "version_spec": "^7.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "heic2any",
+      "version_spec": "^0.0.4",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "highlight.js",
+      "version_spec": "^11.9.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "html-entities",
+      "version_spec": "^2.5.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "html2canvas-pro",
+      "version_spec": "^1.5.11",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "i18next",
+      "version_spec": "^23.10.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "i18next-browser-languagedetector",
+      "version_spec": "^7.2.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "i18next-resources-to-backend",
+      "version_spec": "^1.2.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "idb",
+      "version_spec": "^7.1.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "js-sha256",
+      "version_spec": "^0.10.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "jspdf",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "jszip",
+      "version_spec": "^3.10.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "katex",
+      "version_spec": "^0.16.22",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "kokoro-js",
+      "version_spec": "^1.1.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "leaflet",
+      "version_spec": "^1.9.4",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "lowlight",
+      "version_spec": "^3.3.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "mammoth",
+      "version_spec": "^1.11.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "marked",
+      "version_spec": "^9.1.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "mermaid",
+      "version_spec": "^11.10.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "paneforge",
+      "version_spec": "^0.0.6",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "panzoom",
+      "version_spec": "^9.4.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "pdfjs-dist",
+      "version_spec": "^5.4.149",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-collab",
+      "version_spec": "^1.3.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-commands",
+      "version_spec": "^1.6.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-example-setup",
+      "version_spec": "^1.2.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-history",
+      "version_spec": "^1.4.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-keymap",
+      "version_spec": "^1.2.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-markdown",
+      "version_spec": "^1.13.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-model",
+      "version_spec": "^1.23.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-schema-basic",
+      "version_spec": "^1.2.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-schema-list",
+      "version_spec": "^1.5.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-state",
+      "version_spec": "^1.4.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-tables",
+      "version_spec": "^1.7.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prosemirror-view",
+      "version_spec": "^1.34.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "pyodide",
+      "version_spec": "^314.0.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "shiki",
+      "version_spec": "^4.0.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "socket.io-client",
+      "version_spec": "^4.8.3",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "sortablejs",
+      "version_spec": "^1.15.6",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "sql.js",
+      "version_spec": "^1.14.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "svelte-sonner",
+      "version_spec": "^0.3.19",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "tippy.js",
+      "version_spec": "^6.3.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "turndown",
+      "version_spec": "^7.2.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "turndown-plugin-gfm",
+      "version_spec": "^1.0.2",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "undici",
+      "version_spec": "^7.28.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "uuid",
+      "version_spec": "^11.1.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "vega",
+      "version_spec": "^6.2.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "vega-lite",
+      "version_spec": "^6.4.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "vite-plugin-static-copy",
+      "version_spec": "^2.2.0",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "xlsx",
+      "version_spec": "^0.18.5",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "y-prosemirror",
+      "version_spec": "^1.3.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "y-protocols",
+      "version_spec": "^1.0.7",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "yaml",
+      "version_spec": "^2.7.1",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "yjs",
+      "version_spec": "^13.6.27",
+      "ecosystem": "npm",
+      "dep_type": "dependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/adapter-auto",
+      "version_spec": "3.2.2",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/adapter-static",
+      "version_spec": "^3.0.2",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/kit",
+      "version_spec": "^2.5.27",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@sveltejs/vite-plugin-svelte",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tailwindcss/container-queries",
+      "version_spec": "^0.1.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@tailwindcss/typography",
+      "version_spec": "^0.5.13",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "version_spec": "^8.31.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "version_spec": "^8.31.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "cypress",
+      "version_spec": "^13.15.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "eslint",
+      "version_spec": "^8.56.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "eslint-config-prettier",
+      "version_spec": "^9.1.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "eslint-plugin-cypress",
+      "version_spec": "^3.4.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "eslint-plugin-svelte",
+      "version_spec": "^2.45.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "i18next-parser",
+      "version_spec": "^9.0.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "postcss",
+      "version_spec": "^8.4.31",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prettier",
+      "version_spec": "^3.3.3",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "prettier-plugin-svelte",
+      "version_spec": "^3.2.6",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "sass-embedded",
+      "version_spec": "^1.81.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "svelte",
+      "version_spec": "^5.53.10",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "svelte-check",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "svelte-confetti",
+      "version_spec": "^2.3.2",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "tailwindcss",
+      "version_spec": "^4.0.0",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "tslib",
+      "version_spec": "^2.4.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "typescript",
+      "version_spec": "^5.5.4",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "vite",
+      "version_spec": "^5.4.21",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "vitest",
+      "version_spec": "^1.6.1",
+      "ecosystem": "npm",
+      "dep_type": "devDependencies",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/package.json"
+    },
+    {
+      "name": "open-webui",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "LICENSE",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "fastapi",
+      "version_spec": "==0.136.3",
+      "ecosystem": "PyPI",
+      "category": "API / Backend",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pydantic",
+      "version_spec": "==2.13.4",
+      "ecosystem": "PyPI",
+      "category": "Data Validation",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "python-multipart",
+      "version_spec": "==0.0.32",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "itsdangerous",
+      "version_spec": "==2.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "python-socketio",
+      "version_spec": "==5.16.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "orjson",
+      "version_spec": "==3.11.9",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "cryptography",
+      "version_spec": "==48.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "bcrypt",
+      "version_spec": "==5.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "argon2-cffi",
+      "version_spec": "==25.1.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "authlib",
+      "version_spec": "==1.7.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "joserfc",
+      "version_spec": "==1.7.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "requests",
+      "version_spec": "==2.34.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "aiohttp",
+      "version_spec": "==3.13.5",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "aiodns",
+      "version_spec": "==4.0.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "async-timeout",
+      "version_spec": "==5.0.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "aiocache",
+      "version_spec": "==0.12.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "aiofiles",
+      "version_spec": "==25.1.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "starlette-compress",
+      "version_spec": "==1.7.1",
+      "ecosystem": "PyPI",
+      "category": "API / Backend",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "Brotli",
+      "version_spec": "==1.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "brotlicffi",
+      "version_spec": "==1.2.0.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "python-mimeparse",
+      "version_spec": "==2.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "aiosqlite",
+      "version_spec": "==0.22.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "alembic",
+      "version_spec": "==1.18.4",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pycrdt",
+      "version_spec": "==0.13.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "redis",
+      "version_spec": "==8.0.1",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "hiredis",
+      "version_spec": "==3.4.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "valkey-glide-sync",
+      "version_spec": "==2.3.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pytz",
+      "version_spec": "==2026.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "APScheduler",
+      "version_spec": "==3.11.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "RestrictedPython",
+      "version_spec": "==8.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "loguru",
+      "version_spec": "==0.7.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "asgiref",
+      "version_spec": "==3.11.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "tiktoken",
+      "version_spec": "==0.13.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "regex",
+      "version_spec": "==2026.5.9",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "mcp",
+      "version_spec": "==1.27.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "openai",
+      "version_spec": "==2.29.0",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "anthropic",
+      "version_spec": "==0.86.0",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google-genai",
+      "version_spec": "==1.66.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "langchain",
+      "version_spec": "==1.2.10",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "langchain-community",
+      "version_spec": "==0.4.2",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "langchain-classic",
+      "version_spec": "==1.0.7",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "langchain-text-splitters",
+      "version_spec": "==1.1.2",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "fake-useragent",
+      "version_spec": "==2.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "chromadb",
+      "version_spec": "==1.5.9",
+      "ecosystem": "PyPI",
+      "category": "Vector DB / RAG",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "opensearch-py",
+      "version_spec": "==3.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "PyMySQL",
+      "version_spec": "==1.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "boto3",
+      "version_spec": "==1.42.62",
+      "ecosystem": "PyPI",
+      "category": "Cloud / AWS",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "transformers",
+      "version_spec": "==5.5.4",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "sentence-transformers",
+      "version_spec": "==5.5.1",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "accelerate",
+      "version_spec": "==1.13.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pyarrow",
+      "version_spec": "==20.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "einops",
+      "version_spec": "==0.8.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ftfy",
+      "version_spec": "==6.3.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "chardet",
+      "version_spec": "==7.4.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pypdf",
+      "version_spec": "==6.7.5",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "fpdf2",
+      "version_spec": "==2.8.7",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pymdown-extensions",
+      "version_spec": "==10.21.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "docx2txt",
+      "version_spec": "==0.9",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "python-pptx",
+      "version_spec": "==1.0.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "msoffcrypto-tool",
+      "version_spec": "==6.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "nltk",
+      "version_spec": "==3.9.4",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "Markdown",
+      "version_spec": "==3.10.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version_spec": "==4.14.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "lxml",
+      "version_spec": "==6.1.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pypandoc",
+      "version_spec": "==1.17",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pandas",
+      "version_spec": "==3.0.3",
+      "ecosystem": "PyPI",
+      "category": "Data Science",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "openpyxl",
+      "version_spec": "==3.1.5",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pyxlsb",
+      "version_spec": "==1.0.10",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "xlrd",
+      "version_spec": "==2.0.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "validators",
+      "version_spec": "==0.35.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "psutil",
+      "version_spec": "==7.2.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "sentencepiece",
+      "version_spec": "==0.2.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "soundfile",
+      "version_spec": "==0.13.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "azure-ai-documentintelligence",
+      "version_spec": "==1.0.2",
+      "ecosystem": "PyPI",
+      "category": "Cloud / Azure",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pillow",
+      "version_spec": "==12.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version_spec": "==4.13.0.92",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "rapidocr",
+      "version_spec": "==3.9.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "rank-bm25",
+      "version_spec": "==0.2.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "onnxruntime",
+      "version_spec": "==1.26.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "faster-whisper",
+      "version_spec": "==1.2.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "black",
+      "version_spec": "==26.5.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "youtube-transcript-api",
+      "version_spec": "==1.2.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pytube",
+      "version_spec": "==15.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pydub",
+      "version_spec": "==0.25.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ddgs",
+      "version_spec": "==9.14.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google-api-python-client",
+      "version_spec": "==2.197.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google-auth-httplib2",
+      "version_spec": "==0.4.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google-auth-oauthlib",
+      "version_spec": "==1.4.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version_spec": "==1.75.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google-cloud-storage",
+      "version_spec": "==3.9.0",
+      "ecosystem": "PyPI",
+      "category": "Cloud / GCP",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "azure-identity",
+      "version_spec": "==1.25.3",
+      "ecosystem": "PyPI",
+      "category": "Cloud / Azure",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "azure-storage-blob",
+      "version_spec": "==12.29.0",
+      "ecosystem": "PyPI",
+      "category": "Cloud / Azure",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ldap3",
+      "version_spec": "==2.9.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "README.md",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "version",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version_spec": "==2.9.12",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pgvector",
+      "version_spec": "==0.4.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "mariadb",
+      "version_spec": "==1.1.14",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "unstructured",
+      "version_spec": "==0.22.31",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pymongo",
+      "version_spec": "==4.17.0",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version_spec": "==2.9.12",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pgvector",
+      "version_spec": "==0.4.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "docker",
+      "version_spec": "~=7.1.0",
+      "ecosystem": "PyPI",
+      "category": "DevOps",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pytest",
+      "version_spec": "~=8.4.1",
+      "ecosystem": "PyPI",
+      "category": "Testing",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pytest-docker",
+      "version_spec": "~=3.2.5",
+      "ecosystem": "PyPI",
+      "category": "Testing",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "playwright",
+      "version_spec": "==1.60.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "elasticsearch",
+      "version_spec": "==9.4.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "qdrant-client",
+      "version_spec": "==1.18.0",
+      "ecosystem": "PyPI",
+      "category": "Vector DB / RAG",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "weaviate-client",
+      "version_spec": "==4.20.3",
+      "ecosystem": "PyPI",
+      "category": "Vector DB / RAG",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pymilvus",
+      "version_spec": "==2.6.14",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pinecone",
+      "version_spec": "==6.0.2",
+      "ecosystem": "PyPI",
+      "category": "Vector DB / RAG",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "oracledb",
+      "version_spec": "==3.4.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "colbert-ai",
+      "version_spec": "==0.2.22",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "azure-search-documents",
+      "version_spec": "==12.0.0",
+      "ecosystem": "PyPI",
+      "category": "Cloud / Azure",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "unstructured",
+      "version_spec": "==0.22.31",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "hatchling",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "hatchling.build",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "package.json",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "version",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "backend",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": ".dockerignore",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": ".gitignore",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": ".webui_secret_key",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "dev.sh",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "requirements.txt",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "start.sh",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "start_windows.bat",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "webui.db",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "chroma.sqlite3",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "CHANGELOG.md",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ans",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version_spec": ">=1.0.0",
+      "ecosystem": "PyPI",
+      "category": "Testing",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ruff",
+      "version_spec": ">=0.15.5",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "single",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "E",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "F",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "W",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "I",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "UP",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "C90",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "Q",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ICN",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "ast",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "datetime",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "dt",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "single",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "google",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/pyproject.toml"
+    },
+    {
+      "name": "fastapi",
+      "version_spec": "==0.136.3",
+      "ecosystem": "PyPI",
+      "category": "API / Backend",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "uvicorn",
+      "version_spec": "==0.51.0",
+      "ecosystem": "PyPI",
+      "category": "API / Backend",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "pydantic",
+      "version_spec": "==2.13.4",
+      "ecosystem": "PyPI",
+      "category": "Data Validation",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "python-multipart",
+      "version_spec": "==0.0.32",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "itsdangerous",
+      "version_spec": "==2.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "python-socketio",
+      "version_spec": "==5.16.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "orjson",
+      "version_spec": "==3.11.9",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "cryptography",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "bcrypt",
+      "version_spec": "==5.0.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "argon2-cffi",
+      "version_spec": "==25.1.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "PyJWT",
+      "version_spec": "==2.13.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "authlib",
+      "version_spec": "==1.7.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "joserfc",
+      "version_spec": "==1.7.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "requests",
+      "version_spec": "==2.34.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "aiohttp",
+      "version_spec": "==3.13.5",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "async-timeout",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "aiocache",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "aiofiles",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "starlette-compress",
+      "version_spec": "==1.7.1",
+      "ecosystem": "PyPI",
+      "category": "API / Backend",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "Brotli",
+      "version_spec": "==1.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "brotlicffi",
+      "version_spec": "==1.2.0.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "httpx",
+      "version_spec": "==0.28.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "starsessions",
+      "version_spec": "==2.2.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "sqlalchemy",
+      "version_spec": "==2.0.50",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "aiosqlite",
+      "version_spec": "==0.22.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "psycopg",
+      "version_spec": "==3.3.4",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "alembic",
+      "version_spec": "==1.18.4",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "pycrdt",
+      "version_spec": "==0.13.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "redis",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Database",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "hiredis",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "APScheduler",
+      "version_spec": "==3.11.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "RestrictedPython",
+      "version_spec": "==8.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "loguru",
+      "version_spec": "==0.7.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "asgiref",
+      "version_spec": "==3.11.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "mcp",
+      "version_spec": "==1.27.2",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "openai",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "langchain",
+      "version_spec": "==1.2.10",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "langchain-community",
+      "version_spec": "==0.4.2",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "langchain-classic",
+      "version_spec": "==1.0.7",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "langchain-text-splitters",
+      "version_spec": "==1.1.2",
+      "ecosystem": "PyPI",
+      "category": "NLP / LLM",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "fake-useragent",
+      "version_spec": "==2.2.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "chromadb",
+      "version_spec": "==1.5.9",
+      "ecosystem": "PyPI",
+      "category": "Vector DB / RAG",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "black",
+      "version_spec": "==26.5.1",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "pydub",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "chardet",
+      "version_spec": "==7.4.3",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version_spec": "any",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "/Users/vaby/Desktop/VC_MULTIHOP_INGEST/data/raw/repositories/open-webui/backend/requirements-min.txt"
+    }
+  ]
+}

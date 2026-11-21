@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "total_questions": 9,
+    "engine": "Multi-Hop Question Generation (MHQG)",
+    "min_risk_filter": "none",
+    "risk_distribution": {
+      "HIGH": 0,
+      "MEDIUM": 9,
+      "LOW": 0
+    }
+  },
+  "questions": [
+    {
+      "target_claim": "claim_0001",
+      "claim_text": "Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or a self-hosted model - and guarantees that Dense signal \n \n what gets retrieved is what actually answers the question.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'Sparse signal \n \n ↓ \n Halcyon Core sits between your enterprise data and any language model \n \n - OpenAI, Anthropic, or ' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0002",
+      "claim_text": "Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'Every layer - ingestion,\n \n indexing, ranking, and serving - is built and owned in-house.' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0003",
+      "claim_text": "IN NOVAT I ON \n \n \n TrueRank: three years of in-house \n \n R&D, patent pending.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'IN NOVAT I ON \n \n \n TrueRank: three years of in-house \n \n R&D, patent pending.' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0004",
+      "claim_text": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0005",
+      "claim_text": "MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. \n \n \n \n \n \n \n $47B 61% 3.2x \n \n \n \n \n \n Enterprise search & knowledge Of enterprises piloting an YoY growth in enterprise \n management market by 2028 internal AI assistant in 2026 RAG tooling spend \n \n \n \n \n \n TARGET CUSTOMERS \n \n • Legal - case research & contract review \n \n \n • Financial services - regulatory & policy search \n \n • Healthcare - clinical documentation retrieval \n \n • Enterprise software - internal engineering & support knowledge",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'MA RK ET \n \n \n A $47B enterprise search & \n \n knowledge-AI market, moving fast. \n \n \n \n \n \n \n $47B 61% 3.2x \n \n \n \n \n \n ' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0006",
+      "claim_text": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0007",
+      "claim_text": "All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was designed and implemented in-house.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'All core retrieval technology - ingestion, dual indexing, and the TrueRank IP SNAPSHOT \n fusion-ranking engine - was des' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0008",
+      "claim_text": "Coverage Fusion-ranking method \n \n \n Provisional patent filed In-house + outside \n Filed by \n counsel \n Covering the TrueRank fusion-ranking mechanism \n Weighting logic, training \n No open-source ranking dependency Trade secrets \n data \n Core relevance scoring built and owned in-house \n Trade secret protection \n \n Model weighting parameters and training data are not disclosed",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'Coverage Fusion-ranking method \n \n \n Provisional patent filed In-house + outside \n Filed by \n counsel \n Covering the Tru' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0009",
+      "claim_text": "USE OF FUNDS \n $8,000,000 \n \n Engineering 45% \n \n Series A · 18-month runway \n \n Go-to-market 30% \n \n \n Patent prosecution & legal 10% \n \n Targeting a 6x ARR increase and expansion into financial \n services and healthcare verticals, alongside completion of \n Infrastructure 10% \n the non-provisional patent filing for TrueRank.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'USE OF FUNDS \n $8,000,000 \n \n Engineering 45% \n \n Series A · 18-month runway \n \n Go-to-market 30% \n \n \n Patent prosecuti' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    }
+  ]
+}

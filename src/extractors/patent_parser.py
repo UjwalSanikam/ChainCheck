@@ -32,16 +32,25 @@ from typing import Optional
 # ── Optional spaCy (falls back to rule-based NP extraction) ──────────────────
 try:
     import spacy
-    _NLP = spacy.load("en_core_web_sm")
-    _SPACY_FULL = True
-except OSError:
-    import spacy
-    _NLP = spacy.blank("en")
-    _NLP.add_pipe("sentencizer")
+    try:
+        _NLP = spacy.load("en_core_web_sm")
+        _SPACY_FULL = True
+    except OSError:
+        # Model missing — use blank pipeline with sentencizer for sentence splitting
+        _NLP = spacy.blank("en")
+        _NLP.add_pipe("sentencizer")
+        _SPACY_FULL = False
+        logging.warning(
+            "en_core_web_sm not found — using blank spaCy + rule-based NP extraction. "
+            "Run 'python -m spacy download en_core_web_sm' for higher accuracy."
+        )
+except ImportError:
+    # spaCy not installed at all — fall back to regex-based sentence splitting
+    _NLP = None
     _SPACY_FULL = False
     logging.warning(
-        "en_core_web_sm not found — using blank spaCy + rule-based NP extraction. "
-        "Run 'python -m spacy download en_core_web_sm' for higher accuracy."
+        "spaCy not installed — using regex sentence splitting + rule-based NP extraction. "
+        "Install spaCy and en_core_web_sm for higher accuracy."
     )
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
@@ -52,13 +61,28 @@ logger = logging.getLogger(__name__)
 # ─────────────────────────────────────────────────────────────────────────────
 _SKIP_SECTIONS = re.compile(
     r"^(background|prior art|brief description of|examples?|embodiments?|"
-    r"preamble|title|publication date|assignee|inventors|"
-    r"cpc classifications|number of claims)",
+    r"preamble|title|publication date|grant date|assignee|inventors|status|"
+    r"patent number|cpc classifications|number of claims)",
     re.IGNORECASE,
 )
 _BRACKET_NOISE = re.compile(r"[\(\[\{<][^\)\]\}>]{0,80}[\)\]\}>]")
 _FIG_REF       = re.compile(r"\bFIG\.\s*\d+\w*", re.IGNORECASE)
 
+# Some patent .txt files in this dataset separate real, USPTO-sourced
+# patent content from a synthetic, testing-only relevance annotation
+# (marked "SECTION B — SYNTHETIC TESTING REPRESENTATION") that explicitly
+# documents itself as NOT part of the original patent. That block contains
+# arrow-diagram lines ("→ structurally overlaps with →") and meta-commentary,
+# not patent prose — running noun-phrase/relationship extraction over it
+# produces garbled, mid-sentence fragment entities. Cut it before section
+# or sentence parsing ever sees it.
+_SYNTHETIC_ANNOTATION_MARKER = re.compile(
+    r"={10,}\s*\n\s*SECTION B\b.*", re.IGNORECASE | re.DOTALL
+)
+
+
+def strip_synthetic_annotation(raw: str) -> str:
+    return _SYNTHETIC_ANNOTATION_MARKER.split(raw, maxsplit=1)[0]
 
 def clean_patent_text(raw: str) -> str:
     text = _FIG_REF.sub(" FIGREF ", raw)
@@ -67,30 +91,80 @@ def clean_patent_text(raw: str) -> str:
     return text
 
 
+def _split_sentences_regex(text: str) -> list[str]:
+    """Fallback sentence splitter used when spaCy is not installed."""
+    if not text:
+        return []
+
+    # Protect common patent/document abbreviations before splitting on
+    # sentence punctuation. This keeps the no-spaCy path deterministic while
+    # avoiding the worst false splits around "FIG.", "No.", and "U.S.".
+    protected = re.sub(
+        r"\b(FIG|Fig|No|Nos|U\.S|US|e\.g|i\.e)\.",
+        lambda m: m.group(0).replace(".", "<DOT>"),
+        text,
+    )
+    chunks = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", protected)
+    return [chunk.replace("<DOT>", ".").strip() for chunk in chunks if chunk.strip()]
+
+
 def split_into_sections(raw: str) -> dict:
     # strip the "PATENT ID: XXXX" line — it has inline content so it won't
-    # match the header-on-its-own-line pattern below, and would otherwise
-    # leak into PREAMBLE and get tokenized as prose
+    # match the header pattern below, and would otherwise leak into
+    # PREAMBLE and get tokenized as prose
     raw = re.sub(r"^PATENT ID:.*$", "", raw, flags=re.MULTILINE)
-    pattern = re.compile(
-        r"^(ABSTRACT|CLAIMS?|DESCRIPTION|SUMMARY|FIELD|"
+
+    # Real patent files (e.g. USPTO/Google Patents style dumps) use headers
+    # of several shapes, none of which is "alone on its own line":
+    #   "Title: Cryptographic hash function acceleration..."   (inline content)
+    #   "Claims (20)"                                           (trailing count)
+    #   "What is claimed is:"                                   (USPTO boilerplate alias for Claims)
+    # This pattern matches the header keyword at the start of a line,
+    # optionally followed by a parenthetical count and/or a colon, and
+    # captures whatever else remains on that same line as inline content.
+    header_re = re.compile(
+        r"^(ABSTRACT|CLAIMS?|WHAT IS CLAIMED IS|DESCRIPTION|SUMMARY|FIELD|"
         r"BACKGROUND|DRAWINGS?|EXAMPLES?|EMBODIMENTS?|"
-        r"TITLE|PUBLICATION DATE|ASSIGNEE|INVENTORS|"
-        r"CPC CLASSIFICATIONS|NUMBER OF CLAIMS)[:\s]*$",
+        r"TITLE|PUBLICATION DATE|GRANT DATE|ASSIGNEE|INVENTORS|STATUS|"
+        r"PATENT NUMBER|CPC CLASSIFICATIONS|NUMBER OF CLAIMS)"
+        r"\s*(?:\([^)]*\))?\s*:?[ \t]*(.*)$",
         re.IGNORECASE | re.MULTILINE,
     )
-    parts = pattern.split(raw)
-    sections, current = {}, "PREAMBLE"
-    i = 0
-    while i < len(parts):
-        chunk = parts[i].strip()
-        if pattern.match(chunk):
-            current = chunk.upper().rstrip(":")
-            i += 1
-            sections[current] = parts[i].strip() if i < len(parts) else ""
-        elif i == 0:
-            sections[current] = chunk
-        i += 1
+
+    # Headers that mean the same thing but appear under different names get
+    # normalized to one canonical section key, so downstream code (and
+    # _SKIP_SECTIONS) only needs to know about "CLAIMS", not every phrasing.
+    _HEADER_ALIASES = {"WHAT IS CLAIMED IS": "CLAIMS"}
+
+    matches = list(header_re.finditer(raw))
+    sections: dict = {}
+
+    if not matches:
+        # No recognizable headers at all — keep everything so downstream
+        # code still has text to work with, rather than silently dropping it.
+        sections["PREAMBLE"] = raw.strip()
+        return sections
+
+    # Anything before the first recognized header is preamble text.
+    if matches[0].start() > 0:
+        pre = raw[: matches[0].start()].strip()
+        if pre:
+            sections["PREAMBLE"] = pre
+
+    for idx, m in enumerate(matches):
+        name = m.group(1).upper().rstrip(":")
+        name = _HEADER_ALIASES.get(name, name)
+        inline_content = m.group(2).strip() if m.group(2) else ""
+        body_start = m.end()
+        body_end = matches[idx + 1].start() if idx + 1 < len(matches) else len(raw)
+        body = raw[body_start:body_end].strip()
+        content = f"{inline_content} {body}".strip() if inline_content else body
+
+        if name in sections:
+            sections[name] = f"{sections[name]} {content}".strip()
+        else:
+            sections[name] = content
+
     return sections
 
 
@@ -104,10 +178,13 @@ def get_artefact_sentences(raw: str) -> list:
         kept.append(content)
 
     cleaned = clean_patent_text(" ".join(kept))
-    doc = _NLP(cleaned)
+    if _NLP is None:
+        candidate_sentences = _split_sentences_regex(cleaned)
+    else:
+        candidate_sentences = [sent.text.strip() for sent in _NLP(cleaned).sents]
+
     sentences = []
-    for sent in doc.sents:
-        text = sent.text.strip()
+    for text in candidate_sentences:
         wc = len(text.split())
         if 3 <= wc <= 100:   # paper §3.1: retain sentences ≤100 words
             sentences.append(text)
@@ -245,6 +322,7 @@ def extract_triples_from_sentence(sentence: str) -> list:
 # ─────────────────────────────────────────────────────────────────────────────
 
 def extract_triples_from_patent(text: str, patent_id: str = "UNKNOWN") -> list:
+    text        = strip_synthetic_annotation(text)
     sentences   = get_artefact_sentences(text)
     all_triples = []
     for sent in sentences:
@@ -322,4 +400,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

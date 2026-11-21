@@ -126,11 +126,68 @@ def infer_edge_type(domain_a: str, domain_b: str, score: float) -> str:
 
 # ── Node builders ─────────────────────────────────────────────────────────────
 
-def _add_claim_node(G: nx.DiGraph, source_id: str, meta: dict, source_file: str):
+def _load_claim_text_lookup(whitepaper_path: Path | None) -> dict:
+    """
+    Build a {claim_id: claim_text} lookup from the parsed whitepaper JSON
+    (e.g. data/processed/<name>_parsed.json). Tries several plausible field
+    names since the exact schema key isn't guaranteed, and fails soft —
+    returning an empty dict — if the file is missing or unreadable, so a
+    missing whitepaper file never crashes graph construction.
+    """
+    lookup: dict = {}
+    if not whitepaper_path or not whitepaper_path.exists():
+        return lookup
+
+    try:
+        data = json.loads(whitepaper_path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError) as e:
+        logger.warning("Could not read whitepaper file %s for claim text: %s", whitepaper_path, e)
+        return lookup
+
+    claims = data.get("technical_claims", data.get("claims", data.get("marketing_claims", [])))
+    for i, c in enumerate(claims, start=1):
+        cid = c.get("claim_id") or c.get("id") or f"claim_{i:04d}"
+        text = (
+            c.get("sentence")
+            or c.get("text")
+            or c.get("claim_text")
+            or c.get("full_text")
+            or c.get("content")
+            or c.get("statement")
+        )
+        if text:
+            lookup[cid] = text.strip()
+
+    if not lookup:
+        logger.warning(
+            "Whitepaper file %s loaded but no claim text fields recognized — "
+            "Claim nodes will fall back to their bare IDs.", whitepaper_path
+        )
+    else:
+        logger.info("Loaded %d claim texts from %s", len(lookup), whitepaper_path)
+
+    return lookup
+
+
+def _add_claim_node(G: nx.DiGraph, source_id: str, meta: dict, source_file: str,
+                     claim_text_lookup: dict | None = None):
     if not G.has_node(source_id):
+        # Real sentence text, in priority order: an explicit lookup built from
+        # the parsed whitepaper JSON, then whatever entity_resolver happened
+        # to carry forward in meta, then finally the bare ID as a last resort
+        # (so downstream code always has *something* rather than a KeyError).
+        claim_text_lookup = claim_text_lookup or {}
+        real_text = (
+            claim_text_lookup.get(source_id)
+            or meta.get("text")
+            or meta.get("claim_text")
+            or meta.get("full_text")
+            or source_id
+        )
         G.add_node(source_id,
             node_type="Claim",
             label=source_id,
+            full_text=real_text,
             claim_type=meta.get("claim_type", "general"),
             confidence=meta.get("confidence", 0.0),
             page=meta.get("page"),
@@ -170,9 +227,14 @@ def _add_patent_node(G: nx.DiGraph, patent_id: str, meta: dict, source_file: str
         "source_sentence": meta.get("source_sentence", "")[:200],
     }
     if not G.has_node(node_id):
+        # Prefer a real sentence from the patent over the bare ID, so
+        # downstream question generation has genuine content to reason
+        # from instead of hallucinating a title/claim that doesn't exist.
+        real_text = new_context["source_sentence"] or meta.get("title") or patent_id
         G.add_node(node_id,
             node_type="Patent",
             label=patent_id,
+            full_text=real_text,
             relationship=new_context["relationship"],
             tail_entity=new_context["tail_entity"],
             source_sentence=new_context["source_sentence"],
@@ -197,7 +259,7 @@ def _add_licence_node(G: nx.DiGraph, licence: str):
 
 # ── Core graph builder ────────────────────────────────────────────────────────
 
-def build_knowledge_graph(matches_path: Path) -> nx.DiGraph:
+def build_knowledge_graph(matches_path: Path, whitepaper_path: Path | None = None) -> nx.DiGraph:
     """
     Main function. Reads entity_matches.json and builds the KG.
 
@@ -206,10 +268,15 @@ def build_knowledge_graph(matches_path: Path) -> nx.DiGraph:
       2. Add node B (typed by domain)
       3. Add directed edge A → B with inferred type + cosine score as weight
       4. For Library nodes: add LicenceType node + LICENSED_UNDER edge
+
+    If whitepaper_path is given, Claim nodes are enriched with their real
+    sentence text (see _load_claim_text_lookup) instead of just their ID.
     """
     data = json.loads(matches_path.read_text(encoding="utf-8"))
     matches = data.get("matches", [])
     logger.info("Loading %d matches from %s", len(matches), matches_path)
+
+    claim_text_lookup = _load_claim_text_lookup(whitepaper_path)
 
     G = nx.DiGraph()
     edge_type_counts: dict[str, int] = defaultdict(int)
@@ -239,7 +306,7 @@ def build_knowledge_graph(matches_path: Path) -> nx.DiGraph:
 
         if domain_a == "whitepaper":
             node_id_a = source_id_a   # e.g. "claim_0001"
-            _add_claim_node(G, node_id_a, meta_a, file_a)
+            _add_claim_node(G, node_id_a, meta_a, file_a, claim_text_lookup)
         elif domain_a == "codebase":
             node_id_a = entity_a      # library name
             _add_library_node(G, node_id_a, meta_a, file_a)
@@ -248,7 +315,7 @@ def build_knowledge_graph(matches_path: Path) -> nx.DiGraph:
 
         if domain_b == "whitepaper":
             node_id_b = source_id_b
-            _add_claim_node(G, node_id_b, meta_b, file_b)
+            _add_claim_node(G, node_id_b, meta_b, file_b, claim_text_lookup)
         elif domain_b == "codebase":
             node_id_b = entity_b
             _add_library_node(G, node_id_b, meta_b, file_b)
@@ -259,9 +326,22 @@ def build_knowledge_graph(matches_path: Path) -> nx.DiGraph:
             skipped += 1
             continue
 
+        # ── Reject unverified claim↔patent shortcuts ─────────────────────
+        # A claim and a patent being semantically similar is a candidate
+        # signal, not proof of a relationship (see knowledge_fusion.py
+        # improvement notes). Without codebase/library evidence in between,
+        # this pair does NOT get a direct graph edge — only a real
+        # Claim → Library → Patent chain should let path_reasoner connect
+        # a marketing claim to a patent.
+        pair = tuple(sorted([domain_a, domain_b]))
+        if pair == ("patent", "whitepaper"):
+            skipped += 1
+            continue
+
         # ── Add typed edge ───────────────────────────────────────────────
         edge_type = infer_edge_type(domain_a, domain_b, score)
 
+        
         if G.has_edge(node_id_a, node_id_b):
             edge_data = G[node_id_a][node_id_b]
             # Always append this match to the full contributing-evidence list
@@ -401,6 +481,11 @@ def main():
         default="data/processed/entity_matches.json",
         help="Path to entity_matches.json (entity_resolver output)"
     )
+    parser.add_argument("--whitepaper", "-w",
+        default=None,
+        help="Path to the parsed whitepaper JSON (e.g. data/processed/<name>_parsed.json). "
+             "If omitted, the first *_parsed.json found in the output directory is used."
+    )
     parser.add_argument("--output", "-o",
         default="data/processed/",
         help="Output directory for kg.json and kg_summary.json"
@@ -411,7 +496,20 @@ def main():
     output_dir   = Path(args.output)
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    G       = build_knowledge_graph(matches_path)
+    whitepaper_path = Path(args.whitepaper) if args.whitepaper else None
+    if whitepaper_path is None:
+        candidates = sorted(output_dir.glob("*_parsed.json"))
+        if candidates:
+            whitepaper_path = candidates[0]
+            logger.info("Auto-detected whitepaper file: %s", whitepaper_path)
+        else:
+            logger.warning(
+                "No *_parsed.json found in %s — Claim nodes will fall back to bare IDs. "
+                "Pass --whitepaper explicitly if your parsed file lives elsewhere.",
+                output_dir,
+            )
+
+    G       = build_knowledge_graph(matches_path, whitepaper_path)
     summary = build_summary(G)
     print_summary(summary)
 
@@ -432,5 +530,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-

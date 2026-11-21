@@ -208,7 +208,7 @@ def stage_4_licenses() -> bool:
         return False
 
 
-def stage_5_fusion(threshold: float = 0.40) -> bool:
+def stage_5_fusion(threshold: float = 0.40, repo_root: Path = PROJECT_ROOT) -> bool:
     """
     FAISS semantic knowledge fusion → fused_knowledge_graph.json + .graphml
 
@@ -221,10 +221,54 @@ def stage_5_fusion(threshold: float = 0.40) -> bool:
         pipeline = KnowledgeFusionPipeline(DATA_DIR, similarity_threshold=threshold)
         pipeline.fuse_knowledge_domains()
         pipeline.export_fused_graph()
+        stage_5b_claim_grounding(repo_root)
         return True
     except Exception as e:
         logger.error("Stage 5 failed: %s", e, exc_info=True)
         return False
+
+
+def stage_5b_claim_grounding(repo_root: Path = PROJECT_ROOT) -> bool:
+    """Run the existing claim-to-code grounding pass after Stage 5 export."""
+    logger.info("━━━ STAGE: 5B CLAIM-TO-CODE GROUNDING ━━━")
+    parsed = sorted(PROCESSED.glob("*_parsed.json"))
+    codebase = PROCESSED / "codebase_knowledge.json"
+    fused_graph = PROCESSED / "fused_knowledge_graph.json"
+    output = PROCESSED / "claim_code_grounding.json"
+
+    missing = [p.name for p in (codebase, fused_graph) if not p.exists()]
+    if not parsed:
+        missing.append("*_parsed.json")
+    if missing:
+        logger.warning("Stage 5b skipped — required grounding inputs unavailable: %s", ", ".join(missing))
+        return True
+
+    try:
+        from grounding.claim_to_code_grounding import run_grounding
+
+        report = run_grounding(
+            whitepaper_path=parsed[0],
+            codebase_knowledge_path=codebase,
+            repo_root=repo_root,
+            fused_graph_path=fused_graph,
+        )
+        output.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+        counts = report.get("counts", {})
+        logger.info(
+            "Stage 5b grounding: %d claims, %d grounded, %d edges "
+            "(inferred=%d, heuristic=%d, verified=%d)",
+            counts.get("num_claims", 0),
+            counts.get("num_claims_grounded", 0),
+            counts.get("num_claim_module_edges", 0),
+            counts.get("num_inferred", 0),
+            counts.get("num_heuristic", 0),
+            counts.get("num_verified", 0),
+        )
+        logger.info("Stage 5b output: %s", output)
+        return True
+    except Exception as e:
+        logger.warning("Stage 5b grounding skipped after failure: %s", e, exc_info=True)
+        return True
 
 
 def stage_6_entity_resolver(threshold: float = 0.45) -> bool:
@@ -278,7 +322,18 @@ def stage_7_kg_builder() -> bool:
             logger.warning("entity_matches.json not found — skipping")
             return True
 
-        G = build_knowledge_graph(matches_path)
+        # Locate the parsed whitepaper JSON so Claim nodes can be enriched
+        # with real sentence text instead of just their bare claim_id.
+        # Same *_parsed.json auto-detection pattern used in stage_6.
+        wp_candidates = sorted(PROCESSED.glob("*_parsed.json"))
+        whitepaper_path = wp_candidates[0] if wp_candidates else None
+        if whitepaper_path is None:
+            logger.warning(
+                "No *_parsed.json found — Claim nodes will fall back to bare IDs "
+                "(claim_text will not be populated with real sentences)."
+            )
+
+        G = build_knowledge_graph(matches_path, whitepaper_path)
         summary = build_summary(G)
         (PROCESSED / "kg.json").write_text(
             json.dumps(graph_to_json(G), indent=2), encoding="utf-8"
@@ -426,7 +481,20 @@ def stage_13_explainability() -> bool:
 
 
 def stage_14_eval(ground_truth_path: Optional[Path] = None) -> bool:
-    """Recall@K + audit-trail coverage → eval_results.json"""
+    """
+    Structural metrics + (when ground truth is available) chain recall and
+    risk-classification accuracy → eval_results.json
+
+    Previously this stage had its own inline keyword-overlap implementation
+    duplicating (and only ever calling) the deprecated legacy_lexical_overlap
+    logic from eval_runner.py — ">=2 shared words of length >=4" is trivially
+    satisfied by generic due-diligence vocabulary ("proprietary",
+    "dependency", "claim"), which is why this consistently read ~100%
+    regardless of whether the questions were actually correct. Now routes
+    through evaluate_questions() with the real ground_truth_path so the
+    dependency-grounded metrics (chain_recall, risk_classification_accuracy,
+    evidence_precision) actually run instead of being silently skipped.
+    """
     try:
         from eval.eval_runner import evaluate_questions
         questions_path = PROCESSED / "questions.json"
@@ -436,28 +504,12 @@ def stage_14_eval(ground_truth_path: Optional[Path] = None) -> bool:
             logger.warning("No questions file found — skipping eval")
             return True
 
-        results = evaluate_questions(questions_path)
-
-        if ground_truth_path and ground_truth_path.exists():
-            gt = json.loads(ground_truth_path.read_text(encoding="utf-8"))
-            gt_questions = [q["question"].lower() for q in gt.get("questions", [])]
-            gen_data = json.loads(questions_path.read_text(encoding="utf-8"))
-            gen_questions = [
-                (q.get("question") or q.get("generated_question") or "").lower()
-                for q in gen_data.get("questions", [])
-            ]
-            # Keyword overlap: ≥2 shared words of length ≥4
-            overlap_count = 0
-            for gen_q in gen_questions:
-                gen_words = {w for w in gen_q.split() if len(w) >= 4}
-                for gt_q in gt_questions:
-                    gt_words = {w for w in gt_q.split() if len(w) >= 4}
-                    if len(gen_words & gt_words) >= 2:
-                        overlap_count += 1
-                        break
-            results["ground_truth_overlap"] = round(
-                overlap_count / max(len(gen_questions), 1), 3
-            )
+        graph_path = PROCESSED / "fused_knowledge_graph.json"
+        results = evaluate_questions(
+            questions_path,
+            ground_truth_path=ground_truth_path,
+            graph_path=graph_path,
+        )
 
         (PROCESSED / "eval_results.json").write_text(
             json.dumps(results, indent=2), encoding="utf-8"
@@ -477,8 +529,27 @@ def _print_eval(results: dict) -> None:
     print(f"{'═'*60}")
     print(f"  Total questions      : {results.get('total_questions', 0)}")
     print(f"  Audit trail coverage : {results.get('audit_trail_coverage', 0):.2%}")
-    if "ground_truth_overlap" in results:
-        print(f"  Ground truth overlap : {results['ground_truth_overlap']:.2%}")
+
+    qf = results.get("question_faithfulness")
+    if isinstance(qf, dict) and qf.get("question_faithfulness") is not None:
+        print(f"  Question faithfulness: {qf['question_faithfulness']:.2%} "
+              f"({qf.get('faithful', 0)}/{qf.get('total', 0)})")
+
+    ep = results.get("evidence_precision")
+    if isinstance(ep, dict) and "evidence_precision" in ep:
+        print(f"  Evidence precision   : {ep['evidence_precision']:.2%} "
+              f"({ep.get('verified', 0)}/{ep.get('total', 0)})")
+
+    if "chain_recall" in results:
+        cr = results["chain_recall"]
+        print(f"  Chain recall (GT)    : {cr['chain_recall']:.2%} "
+              f"({cr.get('matched', 0)}/{cr.get('total', 0)})  [startup: {results.get('startup_id_used', '?')}]")
+        rca = results.get("risk_classification_accuracy", {})
+        if rca.get("total_recalled"):
+            print(f"  Risk-class accuracy  : {rca['risk_classification_accuracy']:.2%} "
+                  f"({rca.get('correct', 0)}/{rca.get('total_recalled', 0)})")
+    else:
+        print("  (no ground_truth.json found — chain_recall / risk_classification_accuracy skipped)")
     print(f"{'═'*60}\n")
 
 
@@ -575,7 +646,7 @@ def main():
         4:  ("license_parser",
              stage_4_licenses),
         5:  ("knowledge_fusion",
-             lambda: stage_5_fusion(args.fusion_threshold)),
+             lambda: stage_5_fusion(args.fusion_threshold, Path(args.repo))),
         6:  ("entity_resolver",
              lambda: stage_6_entity_resolver(args.resolver_threshold)),
         7:  ("kg_builder",
@@ -617,7 +688,8 @@ def main():
     elapsed = time.time() - start_time
     timer.print_report()
     _print_pipeline_summary(results, elapsed)
+    return 0 if all(results.values()) else 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

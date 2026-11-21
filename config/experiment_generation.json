@@ -1,0 +1,20 @@
+{
+  "provider": "ollama",
+  "model_tag": "qwen2.5-coder:latest",
+  "model_identifier": "dae161e27b0e",
+  "temperature": 0,
+  "max_generation_tokens": 512,
+  "question_budget": 20,
+  "claims": 20,
+  "question_unit": "one_question_per_claim",
+  "generation_template_version": "experiment-neutral-v1",
+  "embedding_backend": "deterministic_local_hashing_384_default; sentence-transformers/all-MiniLM-L6-v2_opt_in",
+  "similarity_thresholds": {
+    "knowledge_fusion_similarity_threshold": 0.4,
+    "path_reasoner_chain_threshold": 0.45
+  },
+  "max_reasoning_hops": 3,
+  "grounding_configuration": "frozen_claim_to_code_v3",
+  "evaluation_version": "NOT_SET",
+  "real_experiments_run": false
+}

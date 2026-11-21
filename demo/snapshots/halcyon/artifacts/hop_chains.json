@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "total_chains": 0,
+    "chains_with_licence_conflict": 0,
+    "chains_with_patent_node": 0,
+    "avg_chain_score": 0.0,
+    "hop_distribution": {}
+  },
+  "chains": []
+}

@@ -1,0 +1,40 @@
+{
+  "contradictions": [
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "HIGH",
+      "claim_id": "claim_0004",
+      "claim_text": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "contradictory_module": "cryptography",
+      "confidence_score": 0.99,
+      "recommended_action": "Demand explanation for why an open-source crypto library (cryptography) is marketed as proprietary IP."
+    },
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "HIGH",
+      "claim_id": "claim_0004",
+      "claim_text": "Sub-100ms rerank latency \n \n \n No third-party ranking dependency \n \"TrueRank is not a wrapper around someone else's open-source ranking \n \n library - it is proprietary technology we built and own outright.\"",
+      "contradictory_module": "hashlib",
+      "confidence_score": 0.99,
+      "recommended_action": "Demand explanation for why an open-source crypto library (hashlib) is marketed as proprietary IP."
+    },
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "HIGH",
+      "claim_id": "claim_0006",
+      "claim_text": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+      "contradictory_module": "cryptography",
+      "confidence_score": 0.99,
+      "recommended_action": "Demand explanation for why an open-source crypto library (cryptography) is marketed as proprietary IP."
+    },
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "HIGH",
+      "claim_id": "claim_0006",
+      "claim_text": "COM PET I TI VE L AN DS CA PE \n \n \n Where Halcyon sits \n \n \n \n \n DIY (vector DB + \n Halcyon AI Glean / enterprise search \n LangChain) \n \n Fusion ranking engine Proprietary TrueRank Proprietary Manual, brittle \n \n \n \n Self-hosted deployment Yes Limited Yes, but unsupported \n \n \n \n Model-agnostic Yes Partial Yes \n \n \n \n Time to deploy Under 1 day Weeks Months of eng time",
+      "contradictory_module": "hashlib",
+      "confidence_score": 0.99,
+      "recommended_action": "Demand explanation for why an open-source crypto library (hashlib) is marketed as proprietary IP."
+    }
+  ]
+}
