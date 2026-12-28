@@ -1,0 +1,3 @@
+{
+  "question": "How does urllib3 ensure that the pool_key namedtuple is used consistently to prevent unintended reuse of HTTP connections across different hosts or schemes?"
+}

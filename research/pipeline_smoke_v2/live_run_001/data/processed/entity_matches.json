@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "total_matches": 0,
+    "threshold_used": 0.45,
+    "model": "hashing-local",
+    "sources": {
+      "whitepaper": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\synthetic_pitch_parsed.json",
+      "codebase": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\codebase_knowledge.json",
+      "patent": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\knowledge_base.json"
+    },
+    "entity_counts": {
+      "whitepaper": 5,
+      "codebase": 3,
+      "patent": 0
+    }
+  },
+  "matches": []
+}

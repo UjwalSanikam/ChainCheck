@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E3c0324c3052f3834",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "backoff/__init__.py",
+      "source_sha256": "1d7a63746fbb68c6603fc79d9c31ec68cde71c19a5538e24b248958f97dbbe6b",
+      "source_url": "https://github.com/litl/backoff/blob/d82b23c42d7a7e2402903e71e7a7f03014a00076/backoff/__init__.py",
+      "text": "# coding:utf-8\n\"\"\"\nFunction decoration for backoff and retry\n\nThis module provides function decorators which can be used to wrap a\nfunction such that it will be retried until some condition is met. It\nis meant to be of use when accessing unreliable resources with the\npotential for intermittent failures i.e. network resources and external\nAPIs. Somewhat more generally, it may also be of use for dynamically\npolling resources for externally generated content.\n\nFor examples and full documentation see the README at"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Backoff decorates function calls with retry behavior triggered by exceptions."
+}
+Generate exactly one question.

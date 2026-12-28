@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        1,
+        12
+      ],
+      "path": "httpx/_urlparse.py",
+      "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+      "text": "\"\"\"\nAn implementation of `urlparse` that provides URL validation and normalization\nas described by RFC3986.\n\nWe rely on this implementation rather than the one in Python's stdlib, because:\n\n* It provides more complete URL validation.\n* It properly differentiates between an empty querystring and an absent querystring,\n  to distinguish URLs with a trailing '?'.\n* It handles scheme, hostname, port, and path normalization.\n* It supports IDNA hostnames, normalizing them to their encoded form.\n* The API supports passing individual components, as well as the complete URL string."
+    },
+    {
+      "id": "E2",
+      "lines": [
+        85,
+        96
+      ],
+      "path": "httpx/_api.py",
+      "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+      "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        85,
+        96
+      ],
+      "path": "httpx/_main.py",
+      "source_sha256": "0a0f4631a6e24d3fecc1a0df5202118ad4b0c4b44c4b05033a6ecb7521aa940e",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_main.py",
+      "text": "    )\n\n    table.add_row(\"--follow-redirects\", \"Automatically follow redirects.\")\n    table.add_row(\"--no-verify\", \"Disable SSL verification.\")\n    table.add_row(\n        \"--http2\", \"Send the request using HTTP/2, if the remote server supports it.\"\n    )\n\n    table.add_row(\n        \"--download [cyan]FILE\",\n        \"Save the response content as a file, rather than displaying it.\",\n    )"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        97,
+        108
+      ],
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "    to indicate the default \"unset\" state, in a way that is distinctly different\n    to using `None`.\n\n    The default \"unset\" state indicates that whatever default is set on the\n    client should be used. This is different to setting `None`, which\n    explicitly disables the parameter, possibly overriding a client default.\n\n    For example we use `timeout=USE_CLIENT_DEFAULT` in the `request()` signature.\n    Omitting the `timeout` parameter will send a request using whatever default\n    timeout has been configured on the client. Including `timeout=None` will\n    ensure no timeout is used.\n"
+    }
+  ],
+  "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it."
+}
+Generate exactly one question.

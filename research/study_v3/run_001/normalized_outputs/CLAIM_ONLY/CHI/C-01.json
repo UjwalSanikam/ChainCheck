@@ -1,0 +1,3 @@
+{
+  "question": "How does Chi permit HTTP middleware to be added to its router before routes are registered?"
+}

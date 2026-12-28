@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "Ec36489fe2d0c6559",
+      "line_end": 375,
+      "line_start": 367,
+      "path": "README.md",
+      "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+      "text": "| [Timeout]              | Signals to the request context when the timeout deadline is reached     |\n| [URLFormat]            | Parse extension from url and put it on request context                  |\n| [WithValue]            | Short-hand middleware to set a key/value on the request context         |\n----------------------------------------------------------------------------------------------------\n\n[AllowContentEncoding]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentEncoding\n[AllowContentType]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentType\n[BasicAuth]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#BasicAuth\n[Compress]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#Compress"
+    },
+    {
+      "id": "E4492cb5017f12e41",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "middleware/timeout.go",
+      "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+      "text": "// if the context has reached its deadline and return, otherwise the timeout\n// signal will be just ignored.\n//\n// ie. a route/handler may look like:\n//\n//\tr.Get(\"/long\", func(w http.ResponseWriter, r *http.Request) {\n//\t\tctx := r.Context()\n//\t\tprocessTime := time.Duration(rand.Intn(4)+1) * time.Second\n//\n//\t\tselect {\n//\t\tcase <-ctx.Done():\n//\t\t\treturn"
+    },
+    {
+      "id": "Eba8fb0196f425521",
+      "line_end": 48,
+      "line_start": 37,
+      "path": "middleware/timeout.go",
+      "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+      "text": "\t\t\t\tcancel()\n\t\t\t\tif ctx.Err() == context.DeadlineExceeded {\n\t\t\t\t\tw.WriteHeader(http.StatusGatewayTimeout)\n\t\t\t\t}\n\t\t\t}()\n\n\t\t\tr = r.WithContext(ctx)\n\t\t\tnext.ServeHTTP(w, r)\n\t\t}\n\t\treturn http.HandlerFunc(fn)\n\t}\n}"
+    },
+    {
+      "id": "Ea6b83328c822ce4e",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "middleware/timeout.go",
+      "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+      "text": "package middleware\n\nimport (\n\t\"context\"\n\t\"net/http\"\n\t\"time\"\n)\n\n// Timeout is a middleware that cancels ctx after a given timeout and return\n// a 504 Gateway Timeout error to the client.\n//\n// It's required that you select the ctx.Done() channel to check for the signal"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Chi's timeout middleware attaches a cancellation deadline to a request context."
+}
+Generate exactly one question.

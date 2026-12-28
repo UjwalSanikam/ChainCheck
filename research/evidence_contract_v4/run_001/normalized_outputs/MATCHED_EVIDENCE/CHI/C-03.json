@@ -1,0 +1,3 @@
+{
+  "question": "How does Chi's timeout middleware specifically set a cancellation deadline on the request context for a given timeout period?"
+}

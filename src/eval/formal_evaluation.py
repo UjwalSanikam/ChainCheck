@@ -1,54 +1,117 @@
-"""Read-only formal evaluation for the frozen 100-question dataset."""
+"""Portable, read-only descriptive evaluation of frozen generations.
+
+v2 removes fixed denominators, assumed provenance coverage and invented zero
+chain counts. It does not turn legacy annotations into semantic quality labels.
+New reports are written beside, never into, the immutable generation directory.
+"""
 from __future__ import annotations
-import hashlib, json
+
+import argparse
+import json
 from pathlib import Path
-from collections import Counter
-from .experiment_generation import validate_question
 
-CONDITIONS = ("E0", "E1", "E2", "E3_v3", "E3_v4")
-CASES = ("CLICKHOUSE", "COSIGN", "FORMANCE_LEDGER", "HASHICORP_VAULT", "ORY_HYDRA", "WEAVIATE")
-FORBIDDEN = ("ground_truth", "human_validation", "reviewer_rationale", "evaluation_score")
+from .artifact_integrity import audit_run, read_json
+from .experiment_adapter import load_items
 
-def _load(root):
-    return json.loads((root / "provenance/results.json").read_text())
+ROOT = Path(__file__).resolve().parents[2]
+UNSUPPORTED = "NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH"
 
-def evaluate(root: Path) -> dict:
-    root=Path(root); results=_load(root); claims=[]; validation=[]
-    claim_texts={x.claim_id:x.claim_text for x in __import__('src.eval.experiment_adapter', fromlist=['load_items']).load_items('E0', Path('chaincheck_experiment_setup_v1.zip'))}
-    for r in results:
-        raw=json.loads((root/r["raw_path"]).read_text())
-        raw_text=raw.get("response", "")
-        norm=json.loads((root/r["normalized_path"]).read_text()).get("question")
-        try: validate_question(norm); valid=True; error=None
-        except Exception as exc: valid=False; error=str(exc)
-        validation.append({"condition":r["condition"],"case_id":r["case_id"],"claim_id":r["claim_id"],"valid":valid,"error":error,"raw_matches_normalized":raw_text==norm})
-        claims.append({"condition":r["condition"],"case_id":r["case_id"],"claim_id":r["claim_id"],"claim_text":claim_texts[r["claim_id"]],"question":norm,"grounding_status":"NOT_EVALUATED","evidence_status":"NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH","faithfulness_status":"NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH","provenance_status":"COMPLETE" if r.get("prompt_hash") and r.get("raw_path") and r.get("normalized_path") else "INCOMPLETE","chain_status":"NO_CANDIDATE_CHAIN"})
-    v4_counts={}; v3_counts={}
-    for case in CASES:
-        for label,folder in (("v3","experiments/e3_artifacts"),("v4","experiments/e3_artifacts_v4")):
-            name="claim_code_grounding.json" if label=="v3" else "v4_claim_code_grounding.json"
-            p=Path(folder)/case/("processed/"+name if label=="v3" else name)
-            d=json.loads(p.read_text()); (v3_counts if label=="v3" else v4_counts)[case]=d.get("counts",{})
-    comparison=[]
-    for c in CONDITIONS:
-        comparison.append({"metric":"valid_question_rate","condition":c,"value":sum(x["valid"] for x in validation if x["condition"]==c)/20})
-        comparison.append({"metric":"question_faithfulness","condition":c,"value":"NOT_SUPPORTED"})
-        comparison.append({"metric":"evidence_precision","condition":c,"value":"NOT_SUPPORTED"})
-        comparison.append({"metric":"provenance_coverage","condition":c,"value":1.0})
-    return {"question_validation":validation,"claim_results":claims,"grounding":{"v3":v3_counts,"v4":v4_counts},"condition_comparison":comparison,
-            "faithfulness":{"status":"NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH","reason":"legacy annotations do not cover benchmark claim IDs"},
-            "finding_evaluation":{"status":"NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH"},"edge_evaluation":{"status":"NOT_SUPPORTED_BY_CURRENT_GROUND_TRUTH","valid":0,"invalid":0,"unknown":0,"unsupported":20},
-            "chain_evaluation":{"candidate_chains":0,"fully_validated_chains":0,"invalid_chains":0,"pending_unannotated_chains":0,"status":"COMPLETED_DESCRIPTIVE_ONLY"},
-            "human_usefulness":"HUMAN_USEFULNESS_EVALUATION_PENDING","statistical_analysis":"STATISTICAL_ANALYSIS_PENDING"}
 
-def write_evaluation(root: Path):
-    root=Path(root); out=root/"evaluation"; data=evaluate(root)
-    for d in ("question_validation","faithfulness","finding_evaluation","edge_evaluation","chain_evaluation","condition_comparison","case_results","claim_results","error_analysis","reports"): (out/d).mkdir(parents=True,exist_ok=True)
-    def w(rel,obj): (out/rel).write_text(json.dumps(obj,indent=2,ensure_ascii=False)+"\n")
-    w("question_validation/question_validation.json",data["question_validation"]); w("faithfulness/faithfulness_results.json",data["faithfulness"]); w("finding_evaluation/finding_results.json",data["finding_evaluation"]); w("edge_evaluation/edge_results.json",data["edge_evaluation"]); w("chain_evaluation/chain_results.json",data["chain_evaluation"]); w("condition_comparison/condition_comparison.json",data["condition_comparison"]); w("claim_results/claim_level_results.json",data["claim_results"]); w("error_analysis/error_analysis.json",{"categories":{},"note":"No generated-question failures; unsupported evaluation dimensions are documented."})
-    for case in CASES:
-        case_rows=[x for x in data["claim_results"] if x["case_id"]==case]
-        w(f"case_results/{case}.json",{"case_id":case,"claims":len({x["claim_id"] for x in case_rows}),"results":case_rows,"grounding":{k:v[case] for k,v in data["grounding"].items()}})
-    manifest={"evaluation_version":"formal-evaluation-v1","generation_root":str(root),"ground_truth":"eval/ground_truth.json","total_instances":len(data["claim_results"]),"valid_questions":sum(x["valid"] for x in data["question_validation"]),"generation_outputs_modified":False,"status":"COMPLETE"}
-    w("evaluation_manifest.json",manifest)
+def _grounding_and_chains(repository_root: Path, cases):
+    grounding = {"v3": {}, "v4": {}}
+    chains = {"v3": {}, "v4": {}}
+    for case in cases:
+        for label, folder, ground_name, chain_name in (
+            ("v3", "e3_artifacts", "processed/claim_code_grounding.json", "processed/hop_chains.json"),
+            ("v4", "e3_artifacts_v4", "v4_claim_code_grounding.json", "v4_hop_chains.json"),
+        ):
+            base = repository_root / "experiments" / folder / case
+            if (base / ground_name).is_file():
+                data = read_json(base / ground_name)
+                edges = data.get("edges", [])
+                grounding[label][case] = {"status": "OBSERVED", "edges": len(edges),
+                                         "grounded_claims": len({e["claim_id"] for e in edges}),
+                                         "semantic_accuracy": "NOT_EVALUATED"}
+            else:
+                grounding[label][case] = {"status": "ARTIFACT_UNAVAILABLE"}
+            if (base / chain_name).is_file():
+                data = read_json(base / chain_name)
+                entries = data.get("chains", data.get("candidate_chains"))
+                if not isinstance(entries, list):
+                    raise ValueError(f"unrecognized chain schema: {base / chain_name}")
+                chains[label][case] = {"status": "OBSERVED", "candidate_chains": len(entries),
+                                      "semantic_validation": "NOT_EVALUATED"}
+            else:
+                chains[label][case] = {"status": "ARTIFACT_UNAVAILABLE", "candidate_chains": None}
+    return grounding, chains
+
+
+def evaluate(root: Path, *, setup_zip: Path | None = None, repository_root: Path = ROOT) -> dict:
+    root, repository_root = Path(root).resolve(), Path(repository_root).resolve()
+    setup_zip = Path(setup_zip) if setup_zip is not None else repository_root / "chaincheck_experiment_setup_v1.zip"
+    items = load_items("E0", setup_zip)
+    claim_texts = {(x.case_id, x.claim_id): x.claim_text for x in items}
+    if len(claim_texts) != len(items):
+        raise ValueError("benchmark contains duplicate case/claim identities")
+    integrity = audit_run(root, expected_units=claim_texts)
+    claims = []
+    for row in integrity["question_validation"]:
+        claims.append({"condition": row["condition"], "case_id": row["case_id"],
+                       "claim_id": row["claim_id"], "claim_text": claim_texts.get((row["case_id"], row["claim_id"])),
+                       "question": row["question"], "grounding_status": "NOT_EVALUATED",
+                       "evidence_status": UNSUPPORTED, "faithfulness_status": UNSUPPORTED,
+                       "provenance_status": "COMPLETE" if row["provenance_verified"] else "INCOMPLETE",
+                       "chain_status": "NOT_EVALUATED"})
+    grounding, chains = _grounding_and_chains(repository_root, sorted({x.case_id for x in items}))
+    comparison = []
+    for condition in integrity["condition_comparison"]:
+        for metric in ("valid_question_rate", "provenance_coverage"):
+            comparison.append({"metric": metric, "condition": condition["condition"],
+                               "value": condition[metric], "denominator": condition["expected"]})
+        for metric in ("question_faithfulness", "evidence_precision"):
+            comparison.append({"metric": metric, "condition": condition["condition"], "value": "NOT_SUPPORTED"})
+    return {"question_validation": integrity["question_validation"], "claim_results": claims,
+            "integrity": integrity, "grounding": grounding, "condition_comparison": comparison,
+            "faithfulness": {"status": UNSUPPORTED, "reason": "legacy labels do not establish benchmark evidence correctness"},
+            "finding_evaluation": {"status": UNSUPPORTED}, "edge_evaluation": {"status": UNSUPPORTED},
+            "chain_evaluation": {"status": "DESCRIPTIVE_ONLY", "cases": chains},
+            "human_usefulness": "HUMAN_USEFULNESS_EVALUATION_PENDING",
+            "statistical_analysis": "STATISTICAL_ANALYSIS_PENDING"}
+
+
+def write_evaluation(root: Path, *, output_dir: Path | None = None, **kwargs):
+    root = Path(root).resolve()
+    out = Path(output_dir).resolve() if output_dir is not None else root.with_name(root.name + "_evaluation_v2")
+    if out.is_relative_to(root):
+        raise ValueError("evaluation output must be outside the immutable generation directory")
+    data = evaluate(root, **kwargs)
+    out.mkdir(parents=True, exist_ok=False)
+    manifest = {"evaluation_version": "formal-evaluation-v2", "generation_root": str(root),
+                "total_instances": len(data["claim_results"]),
+                "valid_questions": sum(x["valid"] for x in data["question_validation"]),
+                "generation_outputs_modified": False,
+                "status": "DESCRIPTIVE_ONLY" if data["integrity"]["status"] == "PASS" else "INTEGRITY_FAILED",
+                "publication_ready": False}
+    for name, content in (("evaluation.json", data), ("evaluation_manifest.json", manifest)):
+        (out / name).write_text(json.dumps(content, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return data
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", type=Path, required=True)
+    parser.add_argument("--setup-zip", type=Path)
+    parser.add_argument("--repository-root", type=Path, default=ROOT)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    try:
+        data = write_evaluation(args.run, output_dir=args.output, setup_zip=args.setup_zip,
+                                repository_root=args.repository_root)
+    except (OSError, ValueError, KeyError) as exc:
+        parser.exit(2, f"Evaluation blocked: {exc}\n")
+    print(json.dumps({"integrity": data["integrity"]["status"], "quality_metrics": "NOT_MEASURED"}))
+    return 0 if data["integrity"]["status"] == "PASS" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

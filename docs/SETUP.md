@@ -1,44 +1,57 @@
 # Setup and operation
 
-ChainCheck is supported on Python 3.11 for the current handover. Python 3.9 is
-not supported by all transferred annotations and dependencies.
+Run commands from the repository root, `MULTI_HOP_VC`. Examples use PowerShell. On Linux/macOS replace `.venv/Scripts/python.exe` with `.venv/bin/python`; activation is optional.
 
-## Replay-only setup
+## Choose an environment
 
-Presentation replay requires Python standard-library support plus these repository paths:
+| Use | Python | Dependencies | External inputs |
+|---|---|---|---|
+| Replay and recorded evidence UI | 3.12 recommended | Standard library | Included snapshot/reports |
+| Offline research checks | 3.12 | requirements-research.txt | Historical checks skip missing archives |
+| Formatting and lint | 3.12 | requirements-dev.txt | None |
+| MiniLM retrieval study | 3.12 | requirements-study.txt | Pinned model and source checkouts |
+| Legacy full pipeline | Handover target: 3.11 | requirements.txt and selected models | Pitch, repository and patent inputs |
 
-- `web/server.py`
-- `web/static/`
-- `demo/`
-- `demo/snapshots/halcyon/`
+Research files pin direct dependencies, not a universal platform lockfile. Per-study Windows environment records are under `research/`. Use a separate environment for the legacy full model stack if dependencies conflict.
 
-Raw PDFs, patents, repository checkouts, processed outputs, Ollama, and Anthropic credentials are not required for replay.
+## Local application
 
-The server binds to `127.0.0.1` by default. Developer endpoints are
-unauthenticated and should not be exposed publicly.
-
-Start it with:
-
-```bash
+~~~powershell
 python web/server.py
-```
+~~~
 
-Then open `http://localhost:8765/`.
+Open `http://127.0.0.1:8765/`, `/evidence`, or `/developer`. Replay and evidence inspection do not invoke models or execute the pipeline. The v6 UI reads `research/reliability_v6/run_003` and its recorded change comparison.
 
-## Developer / Operations setup
+Raw source checkouts are not needed to inspect recorded excerpts. They are needed to revalidate source bytes or build offline reviewer dossiers. Stop the server with Ctrl+C. Keep the localhost bind: operational endpoints are unauthenticated.
 
-Developer Mode is at `http://localhost:8765/developer`. It may execute the pipeline and requires the relevant raw inputs under `data/raw/`, installed dependencies from `requirements.txt`, and the selected model provider when Stage 11 is enabled.
+## Development and tests
 
-Ollama requires a reachable local daemon and an explicitly installed model. Anthropic requires credentials supplied through the environment; credential values must not be committed or printed.
+~~~powershell
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+.venv/Scripts/python.exe -m pip check
+.venv/Scripts/python.exe scripts/check_maintenance.py
+.venv/Scripts/python.exe -m pytest -p no:cacheprovider
+~~~
 
-## Tests
+Use `scripts/check_maintenance.py --format` for safe lint fixes and formatting. Historical source snapshots and study methods are deliberately excluded.
 
-```bash
-PYTHONDONTWRITEBYTECODE=1 python -m pytest -p no:cacheprovider
-```
+~~~powershell
+.venv/Scripts/python.exe -m pytest --require-research-artifacts -p no:cacheprovider
+~~~
 
-Pipeline execution writes runtime outputs and is not a read-only test.
+Strict historical verification is expected to fail while its named archives/checkouts are absent. It does not fetch or fabricate them. Software tests do not make new model requests.
 
-The full pipeline also requires raw pitch-deck, repository, and patent inputs
-under `data/raw/`, plus Ollama or Anthropic configuration when the selected
-stage uses a model provider.
+## Full pipeline
+
+Install `requirements.txt` in the selected full-pipeline environment. Supply actual paths; example raw paths can be absent because inputs are ignored.
+
+~~~powershell
+python pipeline.py --pitch path/to/pitch.pdf --repo path/to/repository --patents path/to/patents --dry-run
+~~~
+
+For Ollama generation, replace `--dry-run` with `--provider ollama --model <installed-model-tag>`. The daemon and selected model must already be available. Anthropic credentials belong in the environment as `ANTHROPIC_API_KEY`, never in source or logs.
+
+Default runtime outputs go to `data/processed/`. Pipeline fallbacks are separate from fixed-model study rules; a successful smoke run does not establish study effectiveness.
+
+See [research workflow](RESEARCH_WORKFLOW.md), [held-out evaluation](HELDOUT_EVALUATION.md), [Reliability v6](RELIABILITY_V6.md), and [troubleshooting](TROUBLESHOOTING.md) for the respective commands.

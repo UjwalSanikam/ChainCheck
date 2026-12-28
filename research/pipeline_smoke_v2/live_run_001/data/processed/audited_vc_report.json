@@ -1,0 +1,45 @@
+{
+  "audited_items": [
+    {
+      "traceability_id": "TRC-D8631FDDEACF-1795271023",
+      "timestamp": "2026-11-21T14:23:43Z",
+      "severity": "UNKNOWN",
+      "category": "Dependency Risk",
+      "target_entity": "",
+      "question": "Do you use AES-256 encryption to protect stored data, and if so, what specific dependencies does this introduce and how will you ensure their long-term maintenance and security?",
+      "formal_confidence": 0.9,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: Our security architecture uses AES-256 encryption to protect stored data.",
+        "hop_2": [
+          "claim_0002",
+          "crypto_auth"
+        ],
+        "hop_3": "crypto_auth",
+        "evidence_source": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    },
+    {
+      "traceability_id": "TRC-DF129A9D9920-1795271023",
+      "timestamp": "2026-11-21T14:23:43Z",
+      "severity": "UNKNOWN",
+      "category": "Dependency Risk",
+      "target_entity": "",
+      "question": "Do you use AES-256 encryption for cryptographic authentication, and if so, how does this dependency affect your security architecture's commercialization and maintenance?",
+      "formal_confidence": 0.81,
+      "recommended_action": "Review the generated question and provenance for auditor follow-up.",
+      "evidence_chain": {
+        "hop_1": "Pitch deck claim: Our security architecture uses AES-256 encryption to protect stored data.",
+        "hop_2": [
+          "claim_0002",
+          "crypto_auth",
+          "cryptography"
+        ],
+        "hop_3": "cryptography",
+        "evidence_source": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\structured_evidence.json"
+      },
+      "audit_status": "MACHINE_ASSISTED_VERIFICATION"
+    }
+  ]
+}

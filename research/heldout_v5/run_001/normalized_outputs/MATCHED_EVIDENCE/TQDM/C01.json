@@ -1,0 +1,3 @@
+{
+  "question": "How does the tqdm class specifically wrap an iterable to add progress reporting functionality as described in its documentation? [E77e381460e08cbea]"
+}

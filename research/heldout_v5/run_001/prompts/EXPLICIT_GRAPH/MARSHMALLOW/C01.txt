@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Ec19de37eff984efb",
+      "line_end": 369,
+      "line_start": 358,
+      "path": "src/marshmallow/fields.py",
+      "source_sha256": "73ba52ab0c990ee6fc1ce74900c8bb706bba0102b9b89447a3f33cfc6f3758f6",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/blob/f268f0c4d12c4edb43743ca5703eed7954320245/src/marshmallow/fields.py",
+      "text": "\n        :param value: The value to deserialize.\n        :param attr: The attribute/key in `data` to deserialize.\n        :param data: The raw input data passed to `Schema.load <marshmallow.Schema.load>`.\n        :param kwargs: Field-specific keyword arguments.\n        :raise ValidationError: If an invalid value is passed or if a required value\n            is missing.\n        \"\"\"\n        # Validate required fields, deserialize, then validate\n        # deserialized value\n        self._validate_missing(value)\n        if value is missing_:"
+    },
+    {
+      "id": "E4e781d39bff1473a",
+      "line_end": 19,
+      "line_start": 19,
+      "path": "src/marshmallow/fields.py",
+      "source_sha256": "73ba52ab0c990ee6fc1ce74900c8bb706bba0102b9b89447a3f33cfc6f3758f6",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/blob/f268f0c4d12c4edb43743ca5703eed7954320245/src/marshmallow/fields.py",
+      "text": "from marshmallow import class_registry, types, utils, validate"
+    },
+    {
+      "id": "Eeedd72c2778b079a",
+      "line_end": 96,
+      "line_start": 85,
+      "path": "src/marshmallow/validate.py",
+      "source_sha256": "eadf89d013e51c01fa2d74bdb48f3dc70ccb1e434f2f5e32721e5077de7d1209",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/blob/f268f0c4d12c4edb43743ca5703eed7954320245/src/marshmallow/validate.py",
+      "text": "        return value\n\n\nclass URL(Validator):\n    \"\"\"Validate a URL.\n\n    :param relative: Whether to allow relative URLs.\n    :param absolute: Whether to allow absolute URLs.\n    :param error: Error message to raise in case of a validation error.\n        Can be interpolated with `{input}`.\n    :param schemes: Valid schemes. By default, ``http``, ``https``,\n        ``ftp``, and ``ftps`` are allowed."
+    },
+    {
+      "id": "E9a2ba2fea407e020",
+      "line_end": 1592,
+      "line_start": 1581,
+      "path": "src/marshmallow/fields.py",
+      "source_sha256": "73ba52ab0c990ee6fc1ce74900c8bb706bba0102b9b89447a3f33cfc6f3758f6",
+      "source_url": "https://github.com/marshmallow-code/marshmallow/blob/f268f0c4d12c4edb43743ca5703eed7954320245/src/marshmallow/fields.py",
+      "text": "\n\nclass Mapping(Field[_MappingT], metaclass=abc.ABCMeta):\n    \"\"\"Abstract base class for objects with key-value pairs.\n\n    Use `Dict <marshmallow.fields.Dict>` within schemas.\n\n    :param keys: A field class or instance for dict keys.\n    :param values: A field class or instance for dict values.\n    :param kwargs: The same keyword arguments that :class:`Field` receives.\n\n    .. note::"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Ec19de37eff984efb",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Ec19de37eff984efb",
+      "proof": "E4e781d39bff1473a",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "Eeedd72c2778b079a",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Marshmallow schemas serialize objects and validate deserialized input."
+}
+Generate exactly one question.

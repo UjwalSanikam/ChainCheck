@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E2058bdee38d4b72c",
+      "line_end": 60,
+      "line_start": 49,
+      "path": "fasteners/_utils.py",
+      "source_sha256": "20d1724fa6465a80bbf950893758aae1432e1d457913b786986994c3607f659f",
+      "source_url": "https://github.com/harlowja/fasteners/blob/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0/fasteners/_utils.py",
+      "text": "\nclass LockStack(object):\n    \"\"\"Simple lock stack to get and release many locks.\n\n    An instance of this should **not** be used by many threads at the\n    same time, as the stack that is maintained will be corrupted and\n    invalid if that is attempted.\n    \"\"\"\n\n    def __init__(self, logger=None):\n        self._stack = []\n        self._logger = pick_first_not_none(logger, LOG)"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Fasteners provides interprocess locks to coordinate access between processes."
+}
+Generate exactly one question.

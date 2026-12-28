@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Eb78eae520eecf659",
+      "line_end": 1068,
+      "line_start": 1057,
+      "path": "src/structlog/stdlib.py",
+      "source_sha256": "f95290eeab40980bd4ab3332224fed12d0dc0f4dffe30fa51124c199bb321403",
+      "source_url": "https://github.com/hynek/structlog/blob/81779f0abe5942018c543e4a7cb047e92d2b5ad8/src/structlog/stdlib.py",
+      "text": "\n        keep_exc_info:\n            ``exc_info`` on `logging.LogRecord`\\ s is added to the\n            ``event_dict`` and removed afterwards. Set this to ``True`` to keep\n            it on the `logging.LogRecord`. (default: False)\n\n        keep_stack_info:\n            Same as *keep_exc_info* except for ``stack_info``. (default: False)\n\n        logger:\n            Logger which we want to push through the *structlog* processor\n            chain. This parameter is necessary for some of the processors like"
+    },
+    {
+      "id": "E09faceb366895804",
+      "line_end": 46,
+      "line_start": 46,
+      "path": "src/structlog/stdlib.py",
+      "source_sha256": "f95290eeab40980bd4ab3332224fed12d0dc0f4dffe30fa51124c199bb321403",
+      "source_url": "https://github.com/hynek/structlog/blob/81779f0abe5942018c543e4a7cb047e92d2b5ad8/src/structlog/stdlib.py",
+      "text": "from .processors import StackInfoRenderer"
+    },
+    {
+      "id": "E55de5224bcd5627f",
+      "line_end": 456,
+      "line_start": 445,
+      "path": "src/structlog/processors.py",
+      "source_sha256": "53690ce2d343dbe64cbb74dbdcc81a2f5a7d50bf9d98732068a09619341b1817",
+      "source_url": "https://github.com/hynek/structlog/blob/81779f0abe5942018c543e4a7cb047e92d2b5ad8/src/structlog/processors.py",
+      "text": "is analog to the one of the stdlib's logging.\n\n.. seealso::\n    :doc:`exceptions` for a broader explanation of *structlog*'s exception\n    features.\n\"\"\"\n\ndict_tracebacks: Final = ExceptionRenderer(ExceptionDictTransformer())\n\"\"\"\nReplace an ``exc_info`` field with an ``exception`` field containing structured\ntracebacks suitable for, e.g., JSON output.\n"
+    },
+    {
+      "id": "E9f6ac61a02a50d5e",
+      "line_end": 180,
+      "line_start": 169,
+      "path": "src/structlog/stdlib.py",
+      "source_sha256": "f95290eeab40980bd4ab3332224fed12d0dc0f4dffe30fa51124c199bb321403",
+      "source_url": "https://github.com/hynek/structlog/blob/81779f0abe5942018c543e4a7cb047e92d2b5ad8/src/structlog/stdlib.py",
+      "text": "    It also contains a bunch of properties that pass-through to the wrapped\n    `logging.Logger` which should make it work as a drop-in replacement.\n\n    .. versionadded:: 23.1.0\n       Async variants `alog()`, `adebug()`, `ainfo()`, and so forth.\n\n    .. versionchanged:: 24.2.0\n        Callsite parameters are now also collected by\n        `structlog.processors.CallsiteParameterAdder` for async log methods.\n    \"\"\"\n\n    _logger: logging.Logger"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Eb78eae520eecf659",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Eb78eae520eecf659",
+      "proof": "E09faceb366895804",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E55de5224bcd5627f",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Structlog processes structured log events through configurable processors."
+}
+Generate exactly one question.

@@ -1,0 +1,187 @@
+{
+  "label_status": "ASSISTANT_PROPOSED_SILVER_NOT_INDEPENDENT_GROUND_TRUTH",
+  "rows": [
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "method": "BM25",
+      "first_reference_file_rank": 5,
+      "reciprocal_rank": 0.2,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "method": "MINILM",
+      "first_reference_file_rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "method": "BM25",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "method": "MINILM",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "method": "BM25",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "method": "MINILM",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "method": "BM25",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "method": "MINILM",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "method": "BM25",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "method": "MINILM",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "method": "BM25",
+      "first_reference_file_rank": 1,
+      "reciprocal_rank": 1.0,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "method": "MINILM",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "method": "BM25",
+      "first_reference_file_rank": 4,
+      "reciprocal_rank": 0.25,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "method": "MINILM",
+      "first_reference_file_rank": 14,
+      "reciprocal_rank": 0.07142857142857142,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "method": "BM25",
+      "first_reference_file_rank": 3,
+      "reciprocal_rank": 0.3333333333333333,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "method": "MINILM",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "method": "BM25",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "method": "MINILM",
+      "first_reference_file_rank": 2,
+      "reciprocal_rank": 0.5,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true
+    }
+  ],
+  "unit": "unique source file rank, deduplicated across spans",
+  "quality_inference": "NOT_SUPPORTED; file hit is not semantic grounding precision"
+}

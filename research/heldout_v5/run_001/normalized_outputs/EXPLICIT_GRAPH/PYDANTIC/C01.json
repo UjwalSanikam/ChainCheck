@@ -1,0 +1,3 @@
+{
+  "question": "How does Pydantic's TypeAdapter ensure validation of input data against declared Python type annotations when using `by_alias` and `by_name` parameters?"
+}

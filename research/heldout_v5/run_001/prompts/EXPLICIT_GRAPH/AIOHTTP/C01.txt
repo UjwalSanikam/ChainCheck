@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Ed6bcf91ee98f628c",
+      "line_end": 84,
+      "line_start": 73,
+      "path": "aiohttp/streams.py",
+      "source_sha256": "f356b1b9d8f01ca6209ce9dfc69612e1cd9f35a2637a991e70a0c03bad5d0070",
+      "source_url": "https://github.com/aio-libs/aiohttp/blob/b60c6125c1039152013aa130ab4c2005ba52ccd1/aiohttp/streams.py",
+      "text": "\n    Supports asynchronous iteration by line, chunk or as available::\n\n        async for line in reader:\n            ...\n        async for chunk in reader.iter_chunked(1024):\n            ...\n        async for slice in reader.iter_any():\n            ...\n\n    \"\"\"\n"
+    },
+    {
+      "id": "E78c07776a0679ed9",
+      "line_end": 8,
+      "line_start": 8,
+      "path": "aiohttp/streams.py",
+      "source_sha256": "f356b1b9d8f01ca6209ce9dfc69612e1cd9f35a2637a991e70a0c03bad5d0070",
+      "source_url": "https://github.com/aio-libs/aiohttp/blob/b60c6125c1039152013aa130ab4c2005ba52ccd1/aiohttp/streams.py",
+      "text": "from .base_protocol import BaseProtocol"
+    },
+    {
+      "id": "E7615d92888464410",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "aiohttp/base_protocol.py",
+      "source_sha256": "183b23c11cf7cfd3bf2675ab6bdeeb400dc42d5e6ae2cb20b0c22f6cf4b64802",
+      "source_url": "https://github.com/aio-libs/aiohttp/blob/b60c6125c1039152013aa130ab4c2005ba52ccd1/aiohttp/base_protocol.py",
+      "text": "import asyncio\nfrom typing import TYPE_CHECKING, Any, cast\n\nfrom .client_exceptions import ClientConnectionResetError\nfrom .helpers import set_exception\nfrom .tcp_helpers import tcp_nodelay\n\nif TYPE_CHECKING:\n    from .http_parser import HttpParser\n\n# Raised by transport.pause_reading()/resume_reading() when the transport\n# does not support flow control; safe to ignore."
+    },
+    {
+      "id": "Eed98a5c457987bd0",
+      "line_end": 516,
+      "line_start": 505,
+      "path": "aiohttp/test_utils.py",
+      "source_sha256": "dfc5bb38b164e28502014e26a07d03f763e93a1e2ebb4fb396c37b04ca0a1d53",
+      "source_url": "https://github.com/aio-libs/aiohttp/blob/b60c6125c1039152013aa130ab4c2005ba52ccd1/aiohttp/test_utils.py",
+      "text": "\n    Note that the TestClient's methods are asynchronous: you have to\n    execute function on the test client using asynchronous methods.\n    \"\"\"\n\n    @abstractmethod\n    async def get_application(self) -> Application:\n        \"\"\"Get application.\n\n        This method should be overridden to return the aiohttp.web.Application\n        object to test.\n        \"\"\""
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Ed6bcf91ee98f628c",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Ed6bcf91ee98f628c",
+      "proof": "E78c07776a0679ed9",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E7615d92888464410",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Aiohttp supports asynchronous HTTP client requests."
+}
+Generate exactly one question.

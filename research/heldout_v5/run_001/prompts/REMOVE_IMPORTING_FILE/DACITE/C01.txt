@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E875ba61b3978bc7e",
+      "line_end": 83,
+      "line_start": 72,
+      "path": "dacite/generics.py",
+      "source_sha256": "a9603fe1a1ece55dba8a7ea9e5f6766ae5280e21dd1edadaf30c1a4cb55f76b7",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/generics.py",
+      "text": "            # and at least this way, we get it working for python 3.8.\n            hint.__args__ = concrete_hint_args\n\n    return hint\n\n\ndef orig(data_class: Type) -> Any:\n    if is_dataclass(data_class):\n        return data_class\n    return get_origin(data_class)\n\n"
+    },
+    {
+      "id": "E5cc67ca1db1c53de",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "dacite/config.py",
+      "source_sha256": "5f795dd7f130c687dc87d4ff920fdef82a32ca58984f668f29bc789ceef4f412",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/config.py",
+      "text": "import sys\nfrom dataclasses import dataclass, field\nfrom typing import Dict, Any, Callable, Optional, Type, List\n\nfrom dacite.frozen_dict import FrozenDict\n\nif sys.version_info >= (3, 8):\n    from functools import cached_property  # type: ignore  # pylint: disable=no-name-in-module\nelse:\n    # Remove when we drop support for Python<3.8\n    cached_property = property  # type: ignore  # pylint: disable=invalid-name\n"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Dacite constructs Python dataclass instances from dictionary data."
+}
+Generate exactly one question.

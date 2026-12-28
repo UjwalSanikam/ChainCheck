@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E4e49ed30472fa447",
+      "line_end": 1464,
+      "line_start": 1453,
+      "path": "more_itertools/recipes.py",
+      "source_sha256": "9884176a1f08d72ff3e101c316499675f42c96f14b65797ed2d12c5adc058698",
+      "source_url": "https://github.com/more-itertools/more-itertools/blob/e3f79f4fde5f7c107f70a20730b17240a05ba99b/more_itertools/recipes.py",
+      "text": "    No extra effort is made to reduce round-off errors for float inputs.\n    So the results may be slightly different from `statistics.mean`.\n\n    \"\"\"\n\n    iterator = iter(iterable)\n\n    if maxlen is None:\n        return map(truediv, accumulate(iterator), count(1))\n\n    maxlen = _index(maxlen)\n    if maxlen <= 0:"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "More-itertools divides iterable inputs into consecutive chunks."
+}
+Generate exactly one question.

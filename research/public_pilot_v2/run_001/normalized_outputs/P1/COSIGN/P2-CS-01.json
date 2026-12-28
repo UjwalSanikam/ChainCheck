@@ -1,0 +1,3 @@
+{
+  "question": "How does Cosign ensure the security and integrity of the signing process when using Fulcio for certificate authority and Rekor for the transparency log?"
+}

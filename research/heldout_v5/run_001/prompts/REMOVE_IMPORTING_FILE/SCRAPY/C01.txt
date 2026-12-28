@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E5363a1f7c2943c9a",
+      "line_end": 288,
+      "line_start": 277,
+      "path": "scrapy/utils/misc.py",
+      "source_sha256": "49d0ea298ea1260ea769eed4674d40684200237025d43ff108cfd6b4d21da7cd",
+      "source_url": "https://github.com/scrapy/scrapy/blob/00acf3f31a322871a47aead5fec610d900263103/scrapy/utils/misc.py",
+      "text": "\n    _generator_callbacks_cache[callable] = False\n    return bool(_generator_callbacks_cache[callable])\n\n\ndef warn_on_generator_with_return_value(\n    spider: Spider,\n    callable: Callable[..., Any],  # noqa: A002\n) -> None:\n    \"\"\"\n    Logs a warning if a callable is a generator function and includes\n    a 'return' statement with a value different than None"
+    },
+    {
+      "id": "Edd8077b710301ba7",
+      "line_end": 300,
+      "line_start": 289,
+      "path": "scrapy/http/request/__init__.py",
+      "source_sha256": "9a46088a53cdc73d7f72168001fb5d47ed506d082e8128cefcee1793e18424cf",
+      "source_url": "https://github.com/scrapy/scrapy/blob/00acf3f31a322871a47aead5fec610d900263103/scrapy/http/request/__init__.py",
+      "text": "        #:\n        #: .. tip::\n        #:     :class:`~scrapy.spidermiddlewares.httperror.HttpErrorMiddleware`\n        #:     raises exceptions for non-2xx responses by default, sending them\n        #:     to the :attr:`errback` instead.\n        #:\n        #: .. seealso:: :ref:`callbacks`\n        self.callback: CallbackT | None = callback\n\n        #: :class:`~collections.abc.Callable` to handle exceptions raised\n        #: during request or response processing.\n        #:"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Scrapy processes downloaded responses through spider callbacks."
+}
+Generate exactly one question.

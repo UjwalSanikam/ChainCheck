@@ -1,0 +1,3 @@
+{
+  "question": "How does Platformdirs handle platform-specific user application data directories for Linux, given the provided implementations for macOS and iOS?"
+}

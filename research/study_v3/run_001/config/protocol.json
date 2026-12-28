@@ -1,0 +1,94 @@
+{
+  "study_id": "new-repository-transfer-v3",
+  "status": "PROSPECTIVE_EXPLORATORY_PROTOCOL_NOT_EXTERNALLY_PREREGISTERED",
+  "scope": "Question generation from static public repository evidence; not real investor outcomes or a reproduction of missing v1 artifacts",
+  "repository_split": "FLASK, HTTPX and CHI are absent from the original benchmark and v2 generation pilot. They are a purposive transfer sample, not a blinded random test sample. Selection and assistant-proposed reference labels require guide review.",
+  "conditions": [
+    "CLAIM_ONLY",
+    "BM25",
+    "MINILM",
+    "IMPORT_GRAPH",
+    "NO_GRAPH",
+    "REMOVE_BRIDGE"
+  ],
+  "condition_descriptions": {
+    "CLAIM_ONLY": "Claim without retrieved evidence",
+    "BM25": "BM25 top four source spans",
+    "MINILM": "Pinned MiniLM cosine top four source spans",
+    "IMPORT_GRAPH": "BM25 seed plus observed local Python import, target span, and remaining lexical evidence",
+    "NO_GRAPH": "Graph-expansion ablation; identical input construction to BM25 and separately generated as a determinism control",
+    "REMOVE_BRIDGE": "Remove the importing source file and import proof from graph context, retaining target/other spans; no refill"
+  },
+  "retrieval": {
+    "lines_per_chunk": 12,
+    "max_chunk_characters": 800,
+    "max_evidence_items": 4,
+    "max_context_characters": 6000,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "graph_seed_candidates": 2
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "cpu",
+    "max_seq_length": 384,
+    "normalization": "L2",
+    "fallback": "FORBIDDEN"
+  },
+  "generation": {
+    "model": "qwen2.5:14b",
+    "expected_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "seed": 20261121,
+    "max_tokens": 256,
+    "num_ctx": 8192,
+    "retry_policy": "none",
+    "questions_per_claim_condition": 1
+  },
+  "primary_outcome": "Independent human usefulness rating; unavailable until actual reviewers complete forms",
+  "automated_outcomes": [
+    "format validity",
+    "artifact integrity",
+    "exact source-span integrity",
+    "parsed import consistency",
+    "source-file retrieval against explicitly assistant-proposed silver references",
+    "paired text differences under edge removal"
+  ],
+  "forbidden_inferences": [
+    "source occurrence proves broad claim truth",
+    "an import proves runtime behavior",
+    "a structurally valid path proves semantic necessity",
+    "changed wording proves improved usefulness",
+    "assistant silver labels are independent human ground truth"
+  ],
+  "repositories": [
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "checkout": "data/raw/study_v3/FLASK",
+      "prefixes": [
+        "src/flask/"
+      ]
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "checkout": "data/raw/study_v3/HTTPX",
+      "prefixes": [
+        "httpx/"
+      ]
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "checkout": "data/raw/study_v3/CHI",
+      "prefixes": [
+        ""
+      ]
+    }
+  ]
+}

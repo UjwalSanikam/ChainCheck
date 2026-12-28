@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E33546b64004ddc05",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "src/attr/__init__.py",
+      "source_sha256": "4fdf747231ee1acc387a5912d163595305e7cf73536a0954a23e12be98e323f8",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/__init__.py",
+      "text": "    fields,\n    fields_dict,\n    make_class,\n    validate,\n)\nfrom ._next_gen import define, field, frozen, mutable\nfrom ._version_info import VersionInfo\n\n\ns = attributes = attrs\nib = attr = attrib\ndataclass = partial(attrs, auto_attribs=True)  # happy Easter ;)"
+    },
+    {
+      "id": "Eb1210df769e7f76a",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "src/attr/filters.py",
+      "source_sha256": "64188a58ba774742df099b2aed7d75a67f565fc36c952db05cce23b272ce19cf",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/filters.py",
+      "text": "# SPDX-License-Identifier: MIT\n\n\"\"\"\nCommonly useful filters for `attrs.asdict` and `attrs.astuple`.\n\"\"\"\n\nfrom ._make import Attribute\n\n\ndef _split_what(what):\n    \"\"\"\n    Returns a tuple of `frozenset`s of classes and attributes."
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Attrs generates initialization methods for Python classes from declared attributes."
+}
+Generate exactly one question.

@@ -1,0 +1,35 @@
+{
+  "status": "ASSUMPTION_CONDITIONAL_PLANNING_NOT_MEASURED_HUMAN_POWER",
+  "repository_pairs": 34,
+  "planned_difference": 0.5,
+  "assumed_paired_sd": 1.0,
+  "two_sided_alpha": 0.05,
+  "conditional_paired_normal_t_power": 0.8077775012792738,
+  "test": "paired t under independent normally distributed repository differences; this is a planning model, not an assertion that future ordinal ratings satisfy it",
+  "applicability": "Primary all-selected-repositories comparison; not separately powered for path-only or other subgroups",
+  "sensitivity": [
+    {
+      "assumed_paired_sd": 0.5,
+      "conditional_power": 0.9998899264250622
+    },
+    {
+      "assumed_paired_sd": 1.0,
+      "conditional_power": 0.8077775012792738
+    },
+    {
+      "assumed_paired_sd": 1.5,
+      "conditional_power": 0.4709735484277327
+    }
+  ],
+  "limitations": [
+    "No independent ratings used to estimate variance",
+    "Purposive public Python projects, not a random startup sample",
+    "Cross-project dependencies can correlate outcomes",
+    "Observed usefulness and actual power remain unestablished"
+  ],
+  "scipy_version": "1.18.1",
+  "references": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.nct.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestPower.solve_power.html"
+  ]
+}

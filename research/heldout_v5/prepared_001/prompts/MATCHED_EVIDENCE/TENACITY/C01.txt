@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E63ee89f1a1a5f7a4",
+      "line_end": 132,
+      "line_start": 121,
+      "path": "tenacity/stop.py",
+      "source_sha256": "ae1a79e003d5d2eb5731aa783622b21535b06219b519eb153fd25ed0949e69ed",
+      "source_url": "https://github.com/jd/tenacity/blob/aac059c906170ee7b6ce1aa086a226f3aded5c99/tenacity/stop.py",
+      "text": "    \"\"\"\n    Stop right before the next attempt would take place after the time from the first attempt >= limit.\n\n    Most useful when you are using with a `wait` function like wait_random_exponential, but need to make\n    sure that the max_delay is not exceeded.\n    \"\"\"\n\n    def __init__(self, max_delay: _utils.time_unit_type) -> None:\n        self.max_delay = _utils.to_seconds(max_delay)\n\n    @override\n    def __call__(self, retry_state: \"RetryCallState\") -> bool:"
+    },
+    {
+      "id": "E3ee88ff229ea1d56",
+      "line_end": 19,
+      "line_start": 19,
+      "path": "tenacity/stop.py",
+      "source_sha256": "ae1a79e003d5d2eb5731aa783622b21535b06219b519eb153fd25ed0949e69ed",
+      "source_url": "https://github.com/jd/tenacity/blob/aac059c906170ee7b6ce1aa086a226f3aded5c99/tenacity/stop.py",
+      "text": "from tenacity import _utils"
+    },
+    {
+      "id": "E385952eda0b2eb4b",
+      "line_end": 312,
+      "line_start": 301,
+      "path": "tenacity/__init__.py",
+      "source_sha256": "75fec0e0642d2e4c49a07eca5a6c56466abe36b103c4564f30e2b8be8ba49dca",
+      "source_url": "https://github.com/jd/tenacity/blob/aac059c906170ee7b6ce1aa086a226f3aded5c99/tenacity/__init__.py",
+      "text": "        | None = _unset,\n        name: str | object | None = _unset,\n        enabled: bool | object = _unset,\n    ) -> \"Self\":\n        \"\"\"Copy this object with some parameters changed if needed.\"\"\"\n        return self.__class__(\n            sleep=_first_set(sleep, self.sleep),\n            stop=_first_set(stop, self.stop),\n            wait=_first_set(wait, self.wait),\n            retry=_first_set(retry, self.retry),\n            before=_first_set(before, self.before),\n            after=_first_set(after, self.after),"
+    },
+    {
+      "id": "E6c49e66400f4922f",
+      "line_end": 108,
+      "line_start": 97,
+      "path": "tenacity/stop.py",
+      "source_sha256": "ae1a79e003d5d2eb5731aa783622b21535b06219b519eb153fd25ed0949e69ed",
+      "source_url": "https://github.com/jd/tenacity/blob/aac059c906170ee7b6ce1aa086a226f3aded5c99/tenacity/stop.py",
+      "text": "        return retry_state.attempt_number >= self.max_attempt_number\n\n\nclass stop_after_delay(stop_base):\n    \"\"\"\n    Stop when the time from the first attempt >= limit.\n\n    Note: `max_delay` will be exceeded, so when used with a `wait`, the actual total delay will be greater\n    than `max_delay` by some of the final sleep period before `max_delay` is exceeded.\n\n    If you need stricter timing with waits, consider `stop_before_delay` instead.\n    \"\"\""
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Tenacity retries function calls with configurable stop and wait policies."
+}
+Generate exactly one question.

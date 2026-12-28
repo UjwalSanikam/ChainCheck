@@ -1,0 +1,22 @@
+{
+  "contradictions": [
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "MEDIUM",
+      "claim_id": "claim_0001",
+      "claim_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "contradictory_module": "cryptography",
+      "confidence_score": 0.6,
+      "recommended_action": "Ask whether cryptography is used to implement the specific crypto functionality described as proprietary, or for an unrelated purpose elsewhere in the codebase."
+    },
+    {
+      "risk_type": "Proprietary Claim Mismatch",
+      "severity": "MEDIUM",
+      "claim_id": "claim_0001",
+      "claim_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "contradictory_module": "pycryptodome",
+      "confidence_score": 0.6,
+      "recommended_action": "Ask whether pycryptodome is used to implement the specific crypto functionality described as proprietary, or for an unrelated purpose elsewhere in the codebase."
+    }
+  ]
+}

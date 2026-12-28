@@ -1,0 +1,122 @@
+{
+  "planned": 36,
+  "recorded": 36,
+  "successful": 36,
+  "pairs": [
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": []
+    },
+    {
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "has_candidate_chain": true,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": true,
+      "citation_errors": [
+        {
+          "condition": "REMOVE_IMPORTING_FILE",
+          "unknown_id": "Edcf63e27f37beae"
+        }
+      ]
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "has_candidate_chain": false,
+      "complete_pair": true,
+      "graph_changes_text": false,
+      "removal_changes_text": false,
+      "citation_errors": []
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "has_candidate_chain": false,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": false,
+      "citation_errors": []
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "has_candidate_chain": false,
+      "complete_pair": true,
+      "graph_changes_text": true,
+      "removal_changes_text": false,
+      "citation_errors": []
+    },
+    {
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "has_candidate_chain": false,
+      "complete_pair": true,
+      "graph_changes_text": false,
+      "removal_changes_text": false,
+      "citation_errors": []
+    }
+  ],
+  "quality_effect": "NOT_MEASURED",
+  "semantic_necessity": "NOT_MEASURED"
+}

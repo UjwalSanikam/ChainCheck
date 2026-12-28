@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Efaa7e28dc11a2c27",
+      "line_end": 60,
+      "line_start": 49,
+      "path": "dramatiq/threading.py",
+      "source_sha256": "fe160a1e443cbb4cfe47f3bf118b57b3c4dd2bc9159f894e22c6af611d463f43",
+      "source_url": "https://github.com/Bogdanp/dramatiq/blob/f9fa7da726262619e7d9d4569c5275d555ef5912/dramatiq/threading.py",
+      "text": "    return bool(monkey.saved)\n\n\nclass Interrupt(BaseException):\n    \"\"\"Base class for exceptions used to asynchronously interrupt a\n    thread's execution.  An actor may catch these exceptions in order\n    to respond gracefully, such as performing any necessary cleanup.\n\n    This is *not* a subclass of ``DramatiqError`` to avoid it being\n    caught unintentionally.\n    \"\"\"\n"
+    },
+    {
+      "id": "E9d2ff63acc504cd6",
+      "line_end": 24,
+      "line_start": 24,
+      "path": "dramatiq/threading.py",
+      "source_sha256": "fe160a1e443cbb4cfe47f3bf118b57b3c4dd2bc9159f894e22c6af611d463f43",
+      "source_url": "https://github.com/Bogdanp/dramatiq/blob/f9fa7da726262619e7d9d4569c5275d555ef5912/dramatiq/threading.py",
+      "text": "from .logging import get_logger"
+    },
+    {
+      "id": "Ea3cfe6d88b10a444",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "dramatiq/logging.py",
+      "source_sha256": "dd151d7cbeb2fde8982a05452e0c45d8a21278a0fa0d827e7e4787681bcff2df",
+      "source_url": "https://github.com/Bogdanp/dramatiq/blob/f9fa7da726262619e7d9d4569c5275d555ef5912/dramatiq/logging.py",
+      "text": "# License for more details.\n#\n# You should have received a copy of the GNU Lesser General Public License\n# along with this program.  If not, see <http://www.gnu.org/licenses/>.\n\nfrom __future__ import annotations\n\nimport inspect\nimport logging\n\n\ndef get_logger(module, name=None):"
+    },
+    {
+      "id": "Ee62561ce16f0a1c2",
+      "line_end": 72,
+      "line_start": 61,
+      "path": "dramatiq/worker.py",
+      "source_sha256": "fa375df5cec73013340e2c786e7fb6196b9c2f1dfac8b3e81e01b59490ed18b8",
+      "source_url": "https://github.com/Bogdanp/dramatiq/blob/f9fa7da726262619e7d9d4569c5275d555ef5912/dramatiq/worker.py",
+      "text": "class Worker:\n    \"\"\"Workers consume messages off of all declared queues and\n    distribute those messages to individual worker threads for\n    processing.  Workers don't block the current thread so it's\n    up to the caller to keep it alive.\n\n    Don't run more than one Worker per process.\n\n    Parameters:\n      broker(Broker)\n      queues(set[str]): An optional subset of queues to listen on.  By\n        default, if this is not provided, the worker will listen on"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Efaa7e28dc11a2c27",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Efaa7e28dc11a2c27",
+      "proof": "E9d2ff63acc504cd6",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "Ea3cfe6d88b10a444",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Dramatiq sends actor messages to a broker for worker execution."
+}
+Generate exactly one question.

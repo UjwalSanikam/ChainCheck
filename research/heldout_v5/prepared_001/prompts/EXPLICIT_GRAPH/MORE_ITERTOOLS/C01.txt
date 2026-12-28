@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Eb8447443826840f6",
+      "line_end": 2892,
+      "line_start": 2881,
+      "path": "more_itertools/more.py",
+      "source_sha256": "e60f415977501cc1a62bc25e2984bf973483b616fea2872a1e5855d79f92aa96",
+      "source_url": "https://github.com/more-itertools/more-itertools/blob/e3f79f4fde5f7c107f70a20730b17240a05ba99b/more_itertools/more.py",
+      "text": "        >>> iterable = 'abcdfgilmnop'\n        >>> ordering = ord\n        >>> for group in consecutive_groups(iterable, ordering):\n        ...     print(list(group))\n        ['a', 'b', 'c', 'd']\n        ['f', 'g']\n        ['i']\n        ['l', 'm', 'n', 'o', 'p']\n\n    Each group of consecutive items is an iterator that shares its source with\n    *iterable*. When an output group is advanced, the previous group is\n    no longer available unless its elements are copied (e.g., into a ``list``)."
+    },
+    {
+      "id": "Ebd795e793d852595",
+      "line_end": 59,
+      "line_start": 46,
+      "path": "more_itertools/more.py",
+      "source_sha256": "e60f415977501cc1a62bc25e2984bf973483b616fea2872a1e5855d79f92aa96",
+      "source_url": "https://github.com/more-itertools/more-itertools/blob/e3f79f4fde5f7c107f70a20730b17240a05ba99b/more_itertools/more.py",
+      "text": "from .recipes import (\n    _marker,\n    consume,\n    first_true,\n    flatten,\n    is_prime,\n    nth,\n    powerset,\n    sieve,\n    take,\n    unique_everseen,\n    all_equal,\n    batched,\n)"
+    },
+    {
+      "id": "E4e49ed30472fa447",
+      "line_end": 1464,
+      "line_start": 1453,
+      "path": "more_itertools/recipes.py",
+      "source_sha256": "9884176a1f08d72ff3e101c316499675f42c96f14b65797ed2d12c5adc058698",
+      "source_url": "https://github.com/more-itertools/more-itertools/blob/e3f79f4fde5f7c107f70a20730b17240a05ba99b/more_itertools/recipes.py",
+      "text": "    No extra effort is made to reduce round-off errors for float inputs.\n    So the results may be slightly different from `statistics.mean`.\n\n    \"\"\"\n\n    iterator = iter(iterable)\n\n    if maxlen is None:\n        return map(truediv, accumulate(iterator), count(1))\n\n    maxlen = _index(maxlen)\n    if maxlen <= 0:"
+    },
+    {
+      "id": "E8b6ba3e2d0d4a73e",
+      "line_end": 4692,
+      "line_start": 4681,
+      "path": "more_itertools/more.py",
+      "source_sha256": "e60f415977501cc1a62bc25e2984bf973483b616fea2872a1e5855d79f92aa96",
+      "source_url": "https://github.com/more-itertools/more-itertools/blob/e3f79f4fde5f7c107f70a20730b17240a05ba99b/more_itertools/more.py",
+      "text": "\n    # Yield chunks of partial size\n    if partial_size > 0:\n        for i in range(partial_start_idx, length, partial_size):\n            yield buffer[i : i + partial_size]\n\n\ndef zip_broadcast(*objects, scalar_types=(str, bytes), strict=False):\n    \"\"\"A version of :func:`zip` that \"broadcasts\" any scalar\n    (i.e., non-iterable) items into output tuples.\n\n    >>> iterable_1 = [1, 2, 3]"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Eb8447443826840f6",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Eb8447443826840f6",
+      "proof": "Ebd795e793d852595",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E4e49ed30472fa447",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "More-itertools divides iterable inputs into consecutive chunks."
+}
+Generate exactly one question.

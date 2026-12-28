@@ -1,0 +1,3 @@
+{
+  "question": "How does the Worker class in Dramatiq interact with the broker to distribute messages to worker threads for processing?"
+}

@@ -1,0 +1,215 @@
+{
+  "metadata": {
+    "total_chains": 3,
+    "chains_with_licence_conflict": 0,
+    "chains_with_patent_node": 0,
+    "avg_chain_score": 0.7115,
+    "hop_distribution": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  "chains": [
+    {
+      "chain_id": "chain_0001",
+      "start_node": "claim_0002",
+      "path_nodes": [
+        "claim_0002",
+        "crypto_auth"
+      ],
+      "path_node_types": [
+        "Claim",
+        "Library"
+      ],
+      "path_edges": [
+        "IMPLEMENTED_BY_API_CALL"
+      ],
+      "chain_score": 0.9,
+      "hop_count": 1,
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "provenance": {
+        "nodes": [
+          {
+            "node_id": "claim_0002",
+            "node_type": "Claim",
+            "label": "Marketing_Claim",
+            "metadata": {
+              "text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "full_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "claim_type": "security",
+              "confidence": 0.25,
+              "page": 1
+            }
+          },
+          {
+            "node_id": "crypto_auth",
+            "node_type": "Library",
+            "label": "Code_Module",
+            "metadata": {
+              "module_type": "internal"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "claim_0002",
+            "to": "crypto_auth",
+            "edge_type": "IMPLEMENTED_BY_API_CALL",
+            "weight": 0.9,
+            "entity_a": null,
+            "entity_b": null
+          }
+        ],
+        "hop_count": 1
+      }
+    },
+    {
+      "chain_id": "chain_0002",
+      "start_node": "claim_0002",
+      "path_nodes": [
+        "claim_0002",
+        "crypto_auth",
+        "cryptography"
+      ],
+      "path_node_types": [
+        "Claim",
+        "Library",
+        "Library"
+      ],
+      "path_edges": [
+        "IMPLEMENTED_BY_API_CALL",
+        "IMPORTS"
+      ],
+      "chain_score": 0.6172,
+      "hop_count": 2,
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "provenance": {
+        "nodes": [
+          {
+            "node_id": "claim_0002",
+            "node_type": "Claim",
+            "label": "Marketing_Claim",
+            "metadata": {
+              "text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "full_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "claim_type": "security",
+              "confidence": 0.25,
+              "page": 1
+            }
+          },
+          {
+            "node_id": "crypto_auth",
+            "node_type": "Library",
+            "label": "Code_Module",
+            "metadata": {
+              "module_type": "internal"
+            }
+          },
+          {
+            "node_id": "cryptography",
+            "node_type": "Library",
+            "label": "Software_Dependency",
+            "metadata": {
+              "category": "Utility / Other",
+              "ecosystem": "PyPI"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "claim_0002",
+            "to": "crypto_auth",
+            "edge_type": "IMPLEMENTED_BY_API_CALL",
+            "weight": 0.9,
+            "entity_a": null,
+            "entity_b": null
+          },
+          {
+            "from": "crypto_auth",
+            "to": "cryptography",
+            "edge_type": "IMPORTS",
+            "weight": null,
+            "entity_a": null,
+            "entity_b": null
+          }
+        ],
+        "hop_count": 2
+      }
+    },
+    {
+      "chain_id": "chain_0003",
+      "start_node": "claim_0002",
+      "path_nodes": [
+        "claim_0002",
+        "crypto_auth",
+        "Crypto"
+      ],
+      "path_node_types": [
+        "Claim",
+        "Library",
+        "Library"
+      ],
+      "path_edges": [
+        "IMPLEMENTED_BY_API_CALL",
+        "IMPORTS"
+      ],
+      "chain_score": 0.6172,
+      "hop_count": 2,
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "provenance": {
+        "nodes": [
+          {
+            "node_id": "claim_0002",
+            "node_type": "Claim",
+            "label": "Marketing_Claim",
+            "metadata": {
+              "text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "full_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+              "claim_type": "security",
+              "confidence": 0.25,
+              "page": 1
+            }
+          },
+          {
+            "node_id": "crypto_auth",
+            "node_type": "Library",
+            "label": "Code_Module",
+            "metadata": {
+              "module_type": "internal"
+            }
+          },
+          {
+            "node_id": "Crypto",
+            "node_type": "Library",
+            "label": "Code_Module",
+            "metadata": {
+              "module_type": "third_party"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "claim_0002",
+            "to": "crypto_auth",
+            "edge_type": "IMPLEMENTED_BY_API_CALL",
+            "weight": 0.9,
+            "entity_a": null,
+            "entity_b": null
+          },
+          {
+            "from": "crypto_auth",
+            "to": "Crypto",
+            "edge_type": "IMPORTS",
+            "weight": null,
+            "entity_a": null,
+            "entity_b": null
+          }
+        ],
+        "hop_count": 2
+      }
+    }
+  ]
+}

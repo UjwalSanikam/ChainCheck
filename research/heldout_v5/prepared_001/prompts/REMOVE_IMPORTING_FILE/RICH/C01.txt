@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E07dc3c5a007f9053",
+      "line_end": 979,
+      "line_start": 968,
+      "path": "rich/console.py",
+      "source_sha256": "8d8746c0bb1da875ecf999c99a9df4c1e8fc969bb1eebc9baf225a594c0c8548",
+      "source_url": "https://github.com/Textualize/rich/blob/3a109ccdffe5b2d0e30684a304fbd388e99ce57b/rich/console.py",
+      "text": "            # ValueError: I/O operation on closed file\n            # return False because we aren't in a terminal anymore\n            return False\n\n    @property\n    def is_dumb_terminal(self) -> bool:\n        \"\"\"Detect dumb terminal.\n\n        Returns:\n            bool: True if writing to a dumb terminal, otherwise False.\n\n        \"\"\""
+    },
+    {
+      "id": "E077420b8d5c19be1",
+      "line_end": 2365,
+      "line_start": 2357,
+      "path": "rich/console.py",
+      "source_sha256": "8d8746c0bb1da875ecf999c99a9df4c1e8fc969bb1eebc9baf225a594c0c8548",
+      "source_url": "https://github.com/Textualize/rich/blob/3a109ccdffe5b2d0e30684a304fbd388e99ce57b/rich/console.py",
+      "text": "        Generate an SVG from the console contents (requires record=True in Console constructor).\n\n        Args:\n            title (str, optional): The title of the tab in the output image\n            theme (TerminalTheme, optional): The ``TerminalTheme`` object to use to style the terminal\n            clear (bool, optional): Clear record buffer after exporting. Defaults to ``True``\n            code_format (str, optional): Format string used to generate the SVG. Rich will inject a number of variables\n                into the string in order to form the final SVG output. The default template used and the variables\n                injected by Rich can be found by inspecting the ``console.CONSOLE_SVG_FORMAT`` variable."
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Rich renders tabular data in a terminal console."
+}
+Generate exactly one question.

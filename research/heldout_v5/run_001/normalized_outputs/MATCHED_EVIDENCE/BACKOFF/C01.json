@@ -1,0 +1,3 @@
+{
+  "question": "Does the backoff decorator support retry behavior triggered specifically by exceptions rather than predicates or return values [E2caff536bb88]?"
+}

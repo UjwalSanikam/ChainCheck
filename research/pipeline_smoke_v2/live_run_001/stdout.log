@@ -1,0 +1,80 @@
+
+════════════════════════════════════════════════════════════
+  KNOWLEDGE FUSION SUMMARY
+════════════════════════════════════════════════════════════
+  Total nodes : 6
+  Total edges : 2
+
+  Edge breakdown (top 20):
+    IMPORTS                            2
+════════════════════════════════════════════════════════════
+
+
+════════════════════════════════════════════════════════════
+  EVAL RESULTS
+════════════════════════════════════════════════════════════
+  Total questions      : 2
+  Audit trail coverage : 100.00%
+  Question faithfulness: 100.00% (2/2)
+  Evidence precision   : 100.00% (2/2)
+  (no ground_truth.json found — chain_recall / risk_classification_accuracy skipped)
+════════════════════════════════════════════════════════════
+
+
+════════════════════════════════════════════════════════════
+  PIPELINE TIMING REPORT  (Phase 3 optimization map)
+════════════════════════════════════════════════════════════
+  whitepaper_parser              0.11s   0%
+  github_parser                  0.18s   0%
+  patent_parser                  0.00s   0%
+  license_parser                 0.01s   0%
+  knowledge_fusion               0.10s   0%
+  entity_resolver                0.00s   0%
+  kg_builder                     0.01s   0%
+  path_reasoner                  0.00s   0%
+  contradiction_detector         0.00s   0%
+  risk_analyzer                  0.00s   0%
+  question_gen_llm              42.36s  ███████████████████ 99%
+  mhqg_template_fallback         0.01s   0%
+  explainability_audit           0.01s   0%
+  eval_harness                   0.00s   0%
+  ────────────────────────────────────────────────────────
+  TOTAL                         42.79s
+
+  Bottleneck → question_gen_llm (42.36s)  ← tune here first
+════════════════════════════════════════════════════════════
+
+
+═════════════════════════════════════════════════════════════════
+  CHAINCHECK PIPELINE SUMMARY
+═════════════════════════════════════════════════════════════════
+  Stages completed : 14/14
+  Total runtime    : 42.8s
+
+    ✓  Stage 01: whitepaper_parser
+    ✓  Stage 02: github_parser
+    ✓  Stage 03: patent_parser
+    ✓  Stage 04: license_parser
+    ✓  Stage 05: knowledge_fusion
+    ✓  Stage 06: entity_resolver
+    ✓  Stage 07: kg_builder
+    ✓  Stage 08: path_reasoner
+    ✓  Stage 09: contradiction_detector
+    ✓  Stage 10: risk_analyzer
+    ✓  Stage 11: question_gen_llm
+    ✓  Stage 12: mhqg_template_fallback
+    ✓  Stage 13: explainability_audit
+    ✓  Stage 14: eval_harness
+
+  Key outputs (data/processed/):
+    ✓  fused_knowledge_graph.json                 (4.0 KB)
+    ✓  hop_chains.json                            (5.7 KB)
+    ✓  structured_evidence.json                   (1.4 KB)
+    ✓  contradiction_evidence.json                (1.1 KB)
+    ✓  vc_risk_report.json                        (2.9 KB)
+    ✓  questions.json                             (3.0 KB)
+    ✓  due_diligence_questions.json               (1.8 KB)
+    ✓  audited_vc_report.json                     (2.0 KB)
+    ✓  eval_results.json                          (0.3 KB)
+═════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "Ec3bf533416ec2b79",
+      "line_end": 144,
+      "line_start": 133,
+      "path": "src/requests/cookies.py",
+      "source_sha256": "bddbad7b2e9c1d53f1cb7eb9e8f3e3a271f06f6dd44a4d4f891751a7cf5ee3f2",
+      "source_url": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/src/requests/cookies.py",
+      "text": "\n\ndef extract_cookies_to_jar(\n    jar: CookieJar, request: PreparedRequest, response: Any\n) -> None:\n    \"\"\"Extract the cookies from the response into a CookieJar.\n\n    :param jar: http.cookiejar.CookieJar (not necessarily a RequestsCookieJar)\n    :param request: our own requests.Request object\n    :param response: urllib3.HTTPResponse object\n    \"\"\"\n    if not (hasattr(response, \"_original_response\") and response._original_response):"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Requests maintains cookies across HTTP requests through a session object."
+}
+Generate exactly one question.

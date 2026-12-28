@@ -1,0 +1,3 @@
+{
+  "question": "Does Flask's default session handling actually encrypt session cookies, or do they merely sign them to prevent tampering?"
+}

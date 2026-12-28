@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        1309,
+        1320
+      ],
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "    An asynchronous HTTP client, with connection pooling, HTTP/2, redirects,\n    cookie persistence, etc.\n\n    It can be shared between tasks.\n\n    Usage:\n\n    ```python\n    >>> async with httpx.AsyncClient() as client:\n    >>>     response = await client.get('https://example.org')\n    ```\n"
+    },
+    {
+      "id": "E2",
+      "lines": [
+        589,
+        600
+      ],
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "                else Timeout(self.timeout)\n            )\n            request.extensions = dict(**request.extensions, timeout=timeout.as_dict())\n\n\nclass Client(BaseClient):\n    \"\"\"\n    An HTTP client, with connection pooling, HTTP/2, redirects, cookie persistence, etc.\n\n    It can be shared between threads.\n\n    Usage:"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        1477,
+        1488
+      ],
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "        This will either be the standard connection pool, or a proxy.\n        \"\"\"\n        for pattern, transport in self._mounts.items():\n            if pattern.matches(url):\n                return self._transport if transport is None else transport\n\n        return self._transport\n\n    async def request(\n        self,\n        method: str,\n        url: URL | str,"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        157,
+        168
+      ],
+      "path": "httpx/_exceptions.py",
+      "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+      "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+    }
+  ],
+  "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool."
+}
+Generate exactly one question.

@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Ea359bd21890abc8a",
+      "line_end": 120,
+      "line_start": 109,
+      "path": "babel/units.py",
+      "source_sha256": "d2e0d55c4654da4713c564b4f7b38e34218e5c77abbe651cd77e5cf484f273f7",
+      "source_url": "https://github.com/python-babel/babel/blob/aeca9fa259ad50e790b51a8475bfa415888932ee/babel/units.py",
+      "text": "    \"\"\"Format a value of a given unit.\n\n    Values are formatted according to the locale's usual pluralization rules\n    and number formats.\n\n    >>> format_unit(12, 'length-meter', locale='ro_RO')\n    '12 metri'\n    >>> format_unit(15.5, 'length-mile', locale='fi_FI')\n    '15,5 mailia'\n    >>> format_unit(1200, 'pressure-millimeter-ofhg', locale='nb')\n    '1\\\\xa0200 millimeter kvikks\\\\xf8lv'\n    >>> format_unit(270, 'ton', locale='en')"
+    },
+    {
+      "id": "E5f2e740f75892117",
+      "line_end": 8,
+      "line_start": 8,
+      "path": "babel/units.py",
+      "source_sha256": "d2e0d55c4654da4713c564b4f7b38e34218e5c77abbe651cd77e5cf484f273f7",
+      "source_url": "https://github.com/python-babel/babel/blob/aeca9fa259ad50e790b51a8475bfa415888932ee/babel/units.py",
+      "text": "from babel.numbers import LC_NUMERIC, format_decimal"
+    },
+    {
+      "id": "E2e2a1bc21d7f0f10",
+      "line_end": 1066,
+      "line_start": 1055,
+      "path": "babel/numbers.py",
+      "source_sha256": "e65b3d47879ea1cf0ff1138a846c3e23ba115d42ab940f6a39c10660b064f493",
+      "source_url": "https://github.com/python-babel/babel/blob/aeca9fa259ad50e790b51a8475bfa415888932ee/babel/numbers.py",
+      "text": "    :param locale: the `Locale` object or locale identifier. Defaults to the system numeric locale.\n    :param decimal_quantization: Truncate and round high-precision numbers to\n                                 the format pattern. Defaults to `True`.\n    :param numbering_system: The numbering system used for formatting number symbols. Defaults to \"latn\".\n                             The special value \"default\" will use the default numbering system of the locale.\n    :raise `UnsupportedNumberingSystemError`: If the numbering system is not supported by the locale.\n    \"\"\"\n    locale = Locale.parse(locale or LC_NUMERIC)\n    if not format:\n        format = locale.scientific_formats[None]\n    pattern = parse_pattern(format)\n    return pattern.apply("
+    },
+    {
+      "id": "E4c684bcafe2eab18",
+      "line_end": 275,
+      "line_start": 264,
+      "path": "babel/units.py",
+      "source_sha256": "d2e0d55c4654da4713c564b4f7b38e34218e5c77abbe651cd77e5cf484f273f7",
+      "source_url": "https://github.com/python-babel/babel/blob/aeca9fa259ad50e790b51a8475bfa415888932ee/babel/units.py",
+      "text": "    Both unit specifiers are optional to allow for formatting of arbitrary values still according\n    to the locale's general \"per\" formatting specifier.\n\n    >>> format_compound_unit(7, denominator_value=11, length=\"short\", locale=\"pt\")\n    '7/11'\n\n    >>> format_compound_unit(150, \"kilometer\", denominator_unit=\"hour\", locale=\"sv\")\n    '150 kilometer per timme'\n\n    >>> format_compound_unit(150, \"kilowatt\", denominator_unit=\"year\", locale=\"fi\")\n    '150 kilowattia / vuosi'\n"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Ea359bd21890abc8a",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Ea359bd21890abc8a",
+      "proof": "E5f2e740f75892117",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E2e2a1bc21d7f0f10",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Babel formats numeric values according to a selected locale."
+}
+Generate exactly one question.

@@ -1,0 +1,3 @@
+{
+  "question": "How does Weaviate ensure the security and performance of its gRPC interface, given its extensive list of dependencies, some of which are known to have security vulnerabilities or performance overhead?"
+}

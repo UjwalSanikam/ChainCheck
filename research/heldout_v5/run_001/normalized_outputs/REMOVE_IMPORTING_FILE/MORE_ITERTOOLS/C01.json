@@ -1,0 +1,3 @@
+{
+  "question": "Does the provided code in recipes.py actually implement the division of iterable inputs into consecutive chunks as claimed, or does it perform a different operation such as calculating a moving average? [E4e49ed30472fa447]"
+}

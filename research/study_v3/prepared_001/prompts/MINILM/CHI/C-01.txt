@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        181,
+        192
+      ],
+      "path": "README.md",
+      "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+      "text": "\n```go\n// Router consisting of the core routing methods used by chi's Mux,\n// using only the standard net/http.\ntype Router interface {\n\thttp.Handler\n\tRoutes\n\n\t// Use appends one or more middlewares onto the Router stack.\n\tUse(middlewares ...func(http.Handler) http.Handler)\n\n\t// With adds inline middlewares for an endpoint handler."
+    },
+    {
+      "id": "E2",
+      "lines": [
+        73,
+        84
+      ],
+      "path": "chi.go",
+      "source_sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go",
+      "text": "\tUse(middlewares ...func(http.Handler) http.Handler)\n\n\t// With adds inline middlewares for an endpoint handler.\n\tWith(middlewares ...func(http.Handler) http.Handler) Router\n\n\t// Group adds a new inline-Router along the current routing\n\t// path, with a fresh middleware stack for the inline-Router.\n\tGroup(fn func(r Router)) Router\n\n\t// Route mounts a sub-Router along a `pattern` string.\n\tRoute(pattern string, fn func(r Router)) Router\n"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        13,
+        24
+      ],
+      "path": "middleware/route_headers.go",
+      "source_sha256": "cfd320f1a996ac95e29e25ab8a2ffa9606577996d6e001fb3835ede2795a3f69",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/route_headers.go",
+      "text": "//\n//\tr := chi.NewRouter()\n//\trSubdomain := chi.NewRouter()\n//\tr.Use(middleware.RouteHeaders().\n//\t\tRoute(\"Host\", \"example.com\", middleware.New(r)).\n//\t\tRoute(\"Host\", \"*.example.com\", middleware.New(rSubdomain)).\n//\t\tHandler)\n//\tr.Get(\"/\", h)\n//\trSubdomain.Get(\"/\", h2)\n//\n// Another example, imagine you want to setup multiple CORS handlers, where for\n// your origin servers you allow authorized requests, but for third-party public"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        61,
+        72
+      ],
+      "path": "chi.go",
+      "source_sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go",
+      "text": "// NewRouter returns a new Mux object that implements the Router interface.\nfunc NewRouter() *Mux {\n\treturn NewMux()\n}\n\n// Router consisting of the core routing methods used by chi's Mux,\n// using only the standard net/http.\ntype Router interface {\n\thttp.Handler\n\tRoutes\n\n\t// Use appends one or more middlewares onto the Router stack."
+    }
+  ],
+  "unverified_claim": "Chi permits HTTP middleware to be added to its router before routes are registered."
+}
+Generate exactly one question.

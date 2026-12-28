@@ -1,0 +1,3 @@
+{
+  "question": "Does the HTTPX library provide an option to set `verify=True` or pass a path to a CA bundle to enable TLS certificate verification, contradicting the claim that it always disables verification? [Ed460c71dcfb47d6f] [Edcf63e27f337beae]"
+}

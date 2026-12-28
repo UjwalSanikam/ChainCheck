@@ -1,23 +1,38 @@
 # Artifact inventory
 
-## Replay
+## Canonical source and evidence
 
-`demo/snapshots/halcyon/` is the deterministic Presentation Mode snapshot. The manifest references 13 JSON artifacts plus the manifest itself. The replay reports grounding and multi-hop reasoning as unavailable where the stored artifacts do not provide them.
+| Path | Role | Preservation rule |
+|---|---|---|
+| demo/snapshots/halcyon | Stored presentation replay | Preserve bytes and unavailable states |
+| config/frozen_artifacts.json | Historical v3 method checksum | Do not change to bypass failures |
+| config/repository_manifest.json | Historical repository identities | Keep separate from newer acquisition manifests |
+| research/public_pilot_v2 | Six-claim public feasibility pilot | Preserve prompts, raw outputs and failures |
+| research/study_v3 | Three-project exploratory transfer | Preserve 71/72 result and strict audit failure |
+| research/evidence_contract_v4 | Matched-context follow-up | Preserve separate experiment identity |
+| research/heldout_v5 | Frozen 34-project transfer evaluation | Preserve selection, code snapshots, 102 attempts and failures |
+| research/reliability_v6 | Post-hoc gates, synthetic cases and changes | Distinguish development runs from final run_003 |
+| research/reliability_v6/methods/run_003 | Exact pre-format method bytes | Matches the method hash recorded by run_003 |
+| paper | Development manuscript and bibliography | Results must remain consistent with recorded evidence |
 
-## Research artifacts
+Historical grounding v4 is distinct from evidence-contract experiment v4. The v6 gate was developed after v5 results were inspected; its retrospective counts are not held-out effectiveness evidence.
 
-- `experiments/e3_artifacts/`: distinct E3/v3 artifacts across six pinned repositories.
-- `experiments/e3_artifacts_v4/`: distinct v4 grounding artifacts across six pinned repositories.
-- `experiments/controlled_experiment_v1/`: controlled generation, evaluation, provenance, failures, and human-evaluation package.
+## Missing historical inputs
 
-The generations must remain separate. Do not silently substitute v4 outputs for frozen v3 results.
+The original `chaincheck_evaluation_v1.zip`, `chaincheck_experiment_setup_v1.zip`, historical pre-experiment archive, E3 v3/v4 outputs and controlled-experiment outputs are unavailable in this checkout. Root reports describe their earlier state; they are not reproducibility evidence here.
 
-## Archives and manifests
+Do not reconstruct those archives under their original names. New experiments have separate identities. Historical tests explicitly skip unavailable inputs by default; strict mode fails.
 
-- `chaincheck_evaluation_v1.zip`: frozen evaluation/source package.
-- `chaincheck_experiment_setup_v1.zip`: controlled experiment inputs.
-- `chaincheck_pre_experiment_final.zip`: historical/pre-experiment package.
-- `config/frozen_artifacts.json`: frozen v3 checksum.
-- `config/repository_manifest.json`: pinned repository URLs and SHAs.
+## Local and generated files
 
-Raw PDFs, patent text, repository checkouts, and `data/processed/` are ignored runtime/input data and require separate handling.
+- `data/raw/`: ignored PDFs, patent material and acquired repositories. Exact-commit v5 reacquisition is documented in HELDOUT_EVALUATION.md.
+- `data/processed/`: ignored, mutable pipeline outputs.
+- `output/pdf/main.pdf`: compiled development manuscript.
+- `output/*.zip`, checksums and reviewer-packet directories: local exports, excluded from Git.
+- `output/*verification*.json`: generated archive-verification reports.
+- `tmp/`: disposable rendered pages and extracted verification copies.
+- `.venv/`, caches and bytecode: local dependencies and generated files.
+
+The main research ZIP includes private condition mappings for the owner. Separate question-reviewer ZIPs exclude those mappings. Root source-license notices are copied alongside the held-out evidence; these do not grant a license to the project itself.
+
+Frozen outputs are never overwritten to refresh a deliverable. Select new package and run paths. Older exports remain local; use their checksum and date to identify them.

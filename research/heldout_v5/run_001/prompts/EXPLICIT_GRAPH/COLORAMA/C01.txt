@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E9499157581d39ed8",
+      "line_end": 96,
+      "line_start": 85,
+      "path": "colorama/ansitowin32.py",
+      "source_sha256": "8ec03269a7cdca4e3eefea42b4aa7c440456dfa864be0f493a4e2354cec2f9d5",
+      "source_url": "https://github.com/tartley/colorama/blob/841634ed2a0da5d5ac2d867db533da8131266cb2/colorama/ansitowin32.py",
+      "text": "        # should we reset colors to defaults after every .write()\n        self.autoreset = autoreset\n\n        # create the proxy wrapping our output stream\n        self.stream = StreamWrapper(wrapped, self)\n\n        on_windows = os.name == 'nt'\n        # We test if the WinAPI works, because even if we are on Windows\n        # we may be using a terminal that doesn't support the WinAPI\n        # (e.g. Cygwin Terminal). In this case it's up to the terminal\n        # to support the ANSI codes.\n        conversion_supported = on_windows and winapi_test()"
+    },
+    {
+      "id": "E1913307fc1ee0c55",
+      "line_end": 8,
+      "line_start": 8,
+      "path": "colorama/ansitowin32.py",
+      "source_sha256": "8ec03269a7cdca4e3eefea42b4aa7c440456dfa864be0f493a4e2354cec2f9d5",
+      "source_url": "https://github.com/tartley/colorama/blob/841634ed2a0da5d5ac2d867db533da8131266cb2/colorama/ansitowin32.py",
+      "text": "from .win32 import windll, winapi_test"
+    },
+    {
+      "id": "E049b8e3d0d89972e",
+      "line_end": 168,
+      "line_start": 157,
+      "path": "colorama/win32.py",
+      "source_sha256": "32903ff84e7f6285d6783e3dfe74c48c8b154b675905e623f442ab4b61527ef5",
+      "source_url": "https://github.com/tartley/colorama/blob/841634ed2a0da5d5ac2d867db533da8131266cb2/colorama/win32.py",
+      "text": "    def FillConsoleOutputAttribute(stream_id, attr, length, start):\n        ''' FillConsoleOutputAttribute( hConsole, csbi.wAttributes, dwConSize, coordScreen, &cCharsWritten )'''\n        handle = _GetStdHandle(stream_id)\n        attribute = wintypes.WORD(attr)\n        length = wintypes.DWORD(length)\n        num_written = wintypes.DWORD(0)\n        # Note that this is hard-coded for ANSI (vs wide) bytes.\n        return _FillConsoleOutputAttribute(\n            handle, attribute, length, start, byref(num_written))\n\n    def SetConsoleTitle(title):\n        return _SetConsoleTitleW(title)"
+    },
+    {
+      "id": "E6016fd8373959a81",
+      "line_end": 108,
+      "line_start": 97,
+      "path": "colorama/ansitowin32.py",
+      "source_sha256": "8ec03269a7cdca4e3eefea42b4aa7c440456dfa864be0f493a4e2354cec2f9d5",
+      "source_url": "https://github.com/tartley/colorama/blob/841634ed2a0da5d5ac2d867db533da8131266cb2/colorama/ansitowin32.py",
+      "text": "        try:\n            fd = wrapped.fileno()\n        except Exception:\n            fd = -1\n        system_has_native_ansi = not on_windows or enable_vt_processing(fd)\n        have_tty = not self.stream.closed and self.stream.isatty()\n        need_conversion = conversion_supported and not system_has_native_ansi\n\n        # should we strip ANSI sequences from our output?\n        if strip is None:\n            strip = need_conversion or not have_tty\n        self.strip = strip"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E9499157581d39ed8",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E9499157581d39ed8",
+      "proof": "E1913307fc1ee0c55",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E049b8e3d0d89972e",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Colorama adapts ANSI terminal escape sequences for Windows console output."
+}
+Generate exactly one question.

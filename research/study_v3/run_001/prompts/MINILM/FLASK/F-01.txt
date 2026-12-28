@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        937,
+        948
+      ],
+      "path": "src/flask/cli.py",
+      "source_sha256": "1f476f816464b4250caaf6cc6fdf3f5fc956456a7da61cb7d0a1e03e3e7e5f3b",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/cli.py",
+      "text": "    port: int,\n    reload: bool,\n    debugger: bool,\n    with_threads: bool,\n    cert: ssl.SSLContext | tuple[str, str | None] | t.Literal[\"adhoc\"] | None,\n    extra_files: list[str] | None,\n    exclude_patterns: list[str] | None,\n) -> None:\n    \"\"\"Run a local development server.\n\n    This server is for development purposes only. It does not provide\n    the stability, security, or performance of production WSGI servers."
+    },
+    {
+      "id": "E2",
+      "lines": [
+        13,
+        24
+      ],
+      "path": "README.md",
+      "source_sha256": "1f2de14735b1ee9d3a342fa7c5d5e87b95727276c0a56c8a9d77221f37880602",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/README.md",
+      "text": "libraries they want to use. There are many extensions provided by the\ncommunity that make adding new functionality easy.\n\n[WSGI]: https://wsgi.readthedocs.io/\n[Werkzeug]: https://werkzeug.palletsprojects.com/\n[Jinja]: https://jinja.palletsprojects.com/\n\n## A Simple Example\n\n```python\n# save this as app.py\nfrom flask import Flask"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        1681,
+        1686
+      ],
+      "path": "src/flask/app.py",
+      "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+      "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        109,
+        120
+      ],
+      "path": "src/flask/app.py",
+      "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+      "text": "    \"\"\"The flask object implements a WSGI application and acts as the central\n    object.  It is passed the name of the module or package of the\n    application.  Once it is created it will act as a central registry for\n    the view functions, the URL rules, template configuration and much more.\n\n    The name of the package is used to resolve resources from inside the\n    package or the folder the module is contained in depending on if the\n    package parameter resolves to an actual python package (a folder with\n    an :file:`__init__.py` file inside) or a standard module (just a ``.py`` file).\n\n    For more information about resource loading, see :func:`open_resource`.\n"
+    }
+  ],
+  "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests."
+}
+Generate exactly one question.

@@ -1,0 +1,3 @@
+{
+  "question": "How does the Queue class in RQ specifically use Redis to enqueue Python function calls for background execution?"
+}

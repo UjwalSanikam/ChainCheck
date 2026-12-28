@@ -1,0 +1,9 @@
+{
+  "schema_version": "public-pilot-v2",
+  "purpose": "New public-source feasibility pilot; not reconstruction of the missing 20-claim benchmark",
+  "repositories": [
+    {"case_id": "COSIGN", "repository": "sigstore/cosign", "commit": "907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247", "files": ["README.md", "go.mod"]},
+    {"case_id": "ORY_HYDRA", "repository": "ory/hydra", "commit": "4174065ffb052799890f7480f5360a877a67ffc1", "files": ["README.md", "go.mod"]},
+    {"case_id": "WEAVIATE", "repository": "weaviate/weaviate", "commit": "e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f", "files": ["README.md", "go.mod"]}
+  ]
+}

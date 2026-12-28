@@ -1,0 +1,3 @@
+{
+  "question": "How does Loguru ensure that the logged messages are properly formatted and passed to the specified sinks according to the configuration provided?"
+}

@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E2c8fe0a46a41cd49",
+      "line_end": 72,
+      "line_start": 61,
+      "path": "tornado/httpclient.py",
+      "source_sha256": "d8709658bce74b7cd3b854b97b497e4ea3eedf7206278e37eb8451c21e2560d2",
+      "source_url": "https://github.com/tornadoweb/tornado/blob/a6d0b2e7fcfc70d29b06d3e7ae8ae799981774f3/tornado/httpclient.py",
+      "text": "\n    This interface is provided to make it easier to share code between\n    synchronous and asynchronous applications. Applications that are\n    running an `.IOLoop` must use `AsyncHTTPClient` instead.\n\n    Typical usage looks like this::\n\n        http_client = httpclient.HTTPClient()\n        try:\n            response = http_client.fetch(\"http://www.google.com/\")\n            print(response.body)\n        except httpclient.HTTPError as e:"
+    },
+    {
+      "id": "Ebdb1bf58d5a37299",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "tornado/gen.py",
+      "source_sha256": "eb53004807e3014c224741886139893e46c6e3374e9e1559757b5f3fefbbcf79",
+      "source_url": "https://github.com/tornadoweb/tornado/blob/a6d0b2e7fcfc70d29b06d3e7ae8ae799981774f3/tornado/gen.py",
+      "text": "        @gen.coroutine\n        def get(self):\n            http_client = AsyncHTTPClient()\n            response = yield http_client.fetch(\"http://example.com\")\n            do_something_with_response(response)\n            self.render(\"template.html\")\n\nAsynchronous functions in Tornado return an ``Awaitable`` or `.Future`;\nyielding this object returns its result.\n\nYou can also yield a list or dict of other yieldable objects, which\nwill be started at the same time and run in parallel; a list or dict"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Tornado provides an asynchronous HTTP client."
+}
+Generate exactly one question.

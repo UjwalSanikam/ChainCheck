@@ -1,0 +1,3 @@
+{
+  "question": "How does tqdm specifically wrap iterable processing functions like combinations and combinations_with_replacement to include progress reporting?"
+}

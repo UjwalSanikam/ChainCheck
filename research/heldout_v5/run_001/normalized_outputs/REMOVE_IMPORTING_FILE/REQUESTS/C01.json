@@ -1,0 +1,3 @@
+{
+  "question": "How does the `extract_cookies_to_jar` function ensure that cookies are maintained across HTTP requests using a session object in the Requests library?"
+}

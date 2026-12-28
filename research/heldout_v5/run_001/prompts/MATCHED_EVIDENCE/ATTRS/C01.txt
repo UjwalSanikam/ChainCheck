@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E89570bfc477a56c6",
+      "line_end": 1392,
+      "line_start": 1381,
+      "path": "src/attr/_make.py",
+      "source_sha256": "db3b8d7a08c7ed547459e6828e906ae4044e234d0144c189595bdf56cff61a91",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/_make.py",
+      "text": "    A class decorator that adds :term:`dunder methods` according to the\n    specified attributes using `attr.ib` or the *these* argument.\n\n    Consider using `attrs.define` / `attrs.frozen` in new code (``attr.s`` will\n    *never* go away, though).\n\n    Args:\n        collect_by_mro (bool):\n            If True, *attrs* collects attributes from base classes correctly\n            according to the `method resolution order\n            <https://docs.python.org/3/howto/mro.html>`_. If False, *attrs*\n            will mimic the (wrong) behavior of `dataclasses` and :pep:`681`."
+    },
+    {
+      "id": "E3cc8772934e1b960",
+      "line_end": 21,
+      "line_start": 21,
+      "path": "src/attr/_make.py",
+      "source_sha256": "db3b8d7a08c7ed547459e6828e906ae4044e234d0144c189595bdf56cff61a91",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/_make.py",
+      "text": "from . import _compat, _config, setters"
+    },
+    {
+      "id": "E33546b64004ddc05",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "src/attr/__init__.py",
+      "source_sha256": "4fdf747231ee1acc387a5912d163595305e7cf73536a0954a23e12be98e323f8",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/__init__.py",
+      "text": "    fields,\n    fields_dict,\n    make_class,\n    validate,\n)\nfrom ._next_gen import define, field, frozen, mutable\nfrom ._version_info import VersionInfo\n\n\ns = attributes = attrs\nib = attr = attrib\ndataclass = partial(attrs, auto_attribs=True)  # happy Easter ;)"
+    },
+    {
+      "id": "Eb1210df769e7f76a",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "src/attr/filters.py",
+      "source_sha256": "64188a58ba774742df099b2aed7d75a67f565fc36c952db05cce23b272ce19cf",
+      "source_url": "https://github.com/python-attrs/attrs/blob/2a1fb86d44816afcc60e86d57956ce3604820326/src/attr/filters.py",
+      "text": "# SPDX-License-Identifier: MIT\n\n\"\"\"\nCommonly useful filters for `attrs.asdict` and `attrs.astuple`.\n\"\"\"\n\nfrom ._make import Attribute\n\n\ndef _split_what(what):\n    \"\"\"\n    Returns a tuple of `frozenset`s of classes and attributes."
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Attrs generates initialization methods for Python classes from declared attributes."
+}
+Generate exactly one question.

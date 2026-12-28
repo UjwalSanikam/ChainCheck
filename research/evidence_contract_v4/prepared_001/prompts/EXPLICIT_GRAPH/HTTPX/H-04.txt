@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Ed460c71dcfb47d6f",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "httpx/_urlparse.py",
+      "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+      "text": "\"\"\"\nAn implementation of `urlparse` that provides URL validation and normalization\nas described by RFC3986.\n\nWe rely on this implementation rather than the one in Python's stdlib, because:\n\n* It provides more complete URL validation.\n* It properly differentiates between an empty querystring and an absent querystring,\n  to distinguish URLs with a trailing '?'.\n* It handles scheme, hostname, port, and path normalization.\n* It supports IDNA hostnames, normalizing them to their encoded form.\n* The API supports passing individual components, as well as the complete URL string."
+    },
+    {
+      "id": "Ea2045766e92b48ad",
+      "line_end": 27,
+      "line_start": 27,
+      "path": "httpx/_urlparse.py",
+      "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+      "text": "from ._exceptions import InvalidURL"
+    },
+    {
+      "id": "E05ae1871d86402f6",
+      "line_end": 312,
+      "line_start": 301,
+      "path": "httpx/_exceptions.py",
+      "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+      "text": "    The developer made an error in accessing the request stream in\n    an invalid way.\n    \"\"\"\n\n    def __init__(self, message: str) -> None:\n        super().__init__(message)\n\n\nclass StreamConsumed(StreamError):\n    \"\"\"\n    Attempted to read or stream content, but the content has already\n    been streamed."
+    },
+    {
+      "id": "Edcf63e27f337beae",
+      "line_end": 96,
+      "line_start": 85,
+      "path": "httpx/_api.py",
+      "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+      "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Ed460c71dcfb47d6f",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Ed460c71dcfb47d6f",
+      "proof": "Ea2045766e92b48ad",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E05ae1871d86402f6",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it."
+}
+Generate exactly one question.

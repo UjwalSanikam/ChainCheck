@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E626be0e4772041b7",
+      "line_end": 48,
+      "line_start": 37,
+      "path": "src/platformdirs/macos.py",
+      "source_sha256": "756b9cf2ff98a5fac344465be0386ae9ee2d9e070db2ec261dc0cf2dcf425be8",
+      "source_url": "https://github.com/tox-dev/platformdirs/blob/0eb91ada2febafcddab5ecd99ece8b7b5a4baf1f/src/platformdirs/macos.py",
+      "text": "class _MacOSDefaults(PlatformDirsABC):  # ruff:ignore[too-many-public-methods]  # full directory API\n    \"\"\"Default platform directories for macOS without XDG environment variable overrides.\n\n    Follows the guidance from `Apple's File System Programming Guide\n    <https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html>`_.\n    The XDG env var handling is in :class:`~platformdirs._xdg.XDGMixin`.\n\n    \"\"\"\n\n    @property\n    def user_data_dir(self) -> str:\n        \"\"\"Data directory tied to the user, e.g. ``~/Library/Application Support/$appname/$version``.\"\"\""
+    },
+    {
+      "id": "E6758a8ffc46b3f8e",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "src/platformdirs/ios.py",
+      "source_sha256": "6c447d210f9dc6f3b30e8cdc37ce91452aa52b0a62ed2705a4b12a340dddb55f",
+      "source_url": "https://github.com/tox-dev/platformdirs/blob/0eb91ada2febafcddab5ecd99ece8b7b5a4baf1f/src/platformdirs/ios.py",
+      "text": "    def site_data_dir(self) -> str:\n        \"\"\"Data directory shared by users, same as `user_data_dir`.\"\"\"\n        return self.user_data_dir\n\n    @property\n    def user_data_dir(self) -> str:\n        \"\"\"Data directory tied to the user, e.g. ``~/Library/Application Support/$appname/$version``.\"\"\"\n        return self._append_app_name_and_version(expand_user(\"~/Library/Application Support\"), private=True)\n\n    @property\n    def site_config_dir(self) -> str:\n        \"\"\"Config directory shared by users, same as `user_config_dir`.\"\"\""
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Platformdirs resolves platform-specific user application data directories."
+}
+Generate exactly one question.

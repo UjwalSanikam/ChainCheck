@@ -1,0 +1,4 @@
+{
+  "claim_text": "Weaviate provides storage for vector embeddings alongside ordinary data objects."
+}
+Generate exactly one question.

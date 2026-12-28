@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "crypto_auth",
+      "type": "internal",
+      "filepath": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\crypto_auth.py"
+    },
+    {
+      "id": "cryptography",
+      "type": "third_party"
+    },
+    {
+      "id": "Crypto",
+      "type": "third_party"
+    }
+  ],
+  "edges": [
+    {
+      "source": "crypto_auth",
+      "target": "cryptography",
+      "count": 1,
+      "classification": "third_party"
+    },
+    {
+      "source": "crypto_auth",
+      "target": "Crypto",
+      "count": 1,
+      "classification": "third_party"
+    }
+  ],
+  "directed": true
+}

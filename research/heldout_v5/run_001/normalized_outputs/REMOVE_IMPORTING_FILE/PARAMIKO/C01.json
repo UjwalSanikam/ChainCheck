@@ -1,0 +1,3 @@
+{
+  "question": "Does Paramiko's implementation include methods for initiating an SFTP session over an established SSH transport channel, and if so, how is this session initiated and managed according to the provided code excerpts? [E443725223c791d4e, E1893fdc83062a8e8]"
+}

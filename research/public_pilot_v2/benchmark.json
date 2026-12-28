@@ -1,0 +1,15 @@
+{
+  "schema_version": "public-pilot-v2",
+  "status": "EXPLORATORY_FEASIBILITY_ONLY",
+  "conditions": ["P0", "P1", "P2"],
+  "conditions_description": {"P0": "Paraphrased public capability claim only", "P1": "Claim plus manually selected public documentation excerpt", "P2": "P1 plus first 12000 characters of pinned go.mod"},
+  "selection": "Purposive author-selected claims. Documentation snippets are manually selected, not retrieved by the system. No held-out accuracy or multi-hop result is implied.",
+  "claims": [
+    {"case_id": "COSIGN", "claim_id": "P2-CS-01", "claim_text": "Cosign offers identity-based keyless signing using an external certificate service and a transparency log.", "review_evidence": [{"kind": "documentation", "source_path": "COSIGN/README.md", "quote": "Fulcio certificate authority and Rekor transparency log"}, {"kind": "source_reference", "source_path": "COSIGN/go.mod", "quote": "module github.com/sigstore/cosign/v3"}]},
+    {"case_id": "COSIGN", "claim_id": "P2-CS-02", "claim_text": "Cosign can use hardware-backed signing and externally managed keys.", "review_evidence": [{"kind": "documentation", "source_path": "COSIGN/README.md", "quote": "Hardware and KMS signing"}, {"kind": "source_reference", "source_path": "COSIGN/go.mod", "quote": "module github.com/sigstore/cosign/v3"}]},
+    {"case_id": "ORY_HYDRA", "claim_id": "P2-OH-01", "claim_text": "Hydra advertises support for the PKCE extension used by public OAuth clients.", "review_evidence": [{"kind": "documentation", "source_path": "ORY_HYDRA/README.md", "quote": "Proof Key for Code Exchange by OAuth Public Clients"}, {"kind": "source_reference", "source_path": "ORY_HYDRA/go.mod", "quote": "module github.com/ory/hydra/v2"}]},
+    {"case_id": "ORY_HYDRA", "claim_id": "P2-OH-02", "claim_text": "Hydra lists management of JSON Web Key Sets among its capabilities.", "review_evidence": [{"kind": "documentation", "source_path": "ORY_HYDRA/README.md", "quote": "JWKS management"}, {"kind": "source_reference", "source_path": "ORY_HYDRA/go.mod", "quote": "module github.com/ory/hydra/v2"}]},
+    {"case_id": "WEAVIATE", "claim_id": "P2-WV-01", "claim_text": "Weaviate provides storage for vector embeddings alongside ordinary data objects.", "review_evidence": [{"kind": "documentation", "source_path": "WEAVIATE/README.md", "quote": "objects and vectors"}, {"kind": "source_reference", "source_path": "WEAVIATE/go.mod", "quote": "module github.com/weaviate/weaviate"}]},
+    {"case_id": "WEAVIATE", "claim_id": "P2-WV-02", "claim_text": "Applications can access Weaviate through a gRPC interface.", "review_evidence": [{"kind": "documentation", "source_path": "WEAVIATE/README.md", "quote": "gRPC API"}, {"kind": "source_reference", "source_path": "WEAVIATE/go.mod", "quote": "module github.com/weaviate/weaviate"}]}
+  ]
+}

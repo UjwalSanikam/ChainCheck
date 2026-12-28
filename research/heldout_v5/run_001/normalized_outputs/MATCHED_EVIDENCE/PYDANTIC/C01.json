@@ -1,0 +1,3 @@
+{
+  "question": "How does Pydantic ensure that input data is validated according to the declared Python type annotations in the code?"
+}

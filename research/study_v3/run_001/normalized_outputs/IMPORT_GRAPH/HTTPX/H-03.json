@@ -1,0 +1,3 @@
+{
+  "question": "How does HTTPX configure and validate the protocol of a proxy connection in its transport objects, specifically for protocols like 'http', 'https', 'socks5', and 'socks5h'? [E1], [E4]"
+}

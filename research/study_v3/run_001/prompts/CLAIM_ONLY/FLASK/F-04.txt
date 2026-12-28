@@ -1,0 +1,5 @@
+{
+  "evidence": [],
+  "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents."
+}
+Generate exactly one question.

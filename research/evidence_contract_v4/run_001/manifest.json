@@ -1,0 +1,12 @@
+{
+  "study_id": "evidence-contract-v4",
+  "planned": 36,
+  "successful": 36,
+  "failed": 0,
+  "artifact_integrity": "PASS",
+  "source_span_integrity": "PASS",
+  "candidate_import_chains": 8,
+  "semantic_chain_validity": "INDEPENDENT_REVIEW_REQUIRED",
+  "human_quality_scores": "NOT_AVAILABLE",
+  "submission_ready": false
+}

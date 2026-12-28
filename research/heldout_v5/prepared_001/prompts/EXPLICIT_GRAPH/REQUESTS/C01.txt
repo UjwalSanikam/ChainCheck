@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E026a8ca2a616a7b8",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "src/requests/sessions.py",
+      "source_sha256": "03cef27dd6ce31c5bd1b724a80156a24e9ccb2e7041f1d6c3500fa60c3871d21",
+      "source_url": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/src/requests/sessions.py",
+      "text": "\"\"\"\nrequests.sessions\n~~~~~~~~~~~~~~~~~\n\nThis module provides a Session object to manage and persist settings across\nrequests (cookies, auth, proxies).\n\"\"\"\n\nfrom __future__ import annotations\n\nimport os\nimport sys"
+    },
+    {
+      "id": "E01f6190cb18ca702",
+      "line_end": 29,
+      "line_start": 24,
+      "path": "src/requests/sessions.py",
+      "source_sha256": "03cef27dd6ce31c5bd1b724a80156a24e9ccb2e7041f1d6c3500fa60c3871d21",
+      "source_url": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/src/requests/sessions.py",
+      "text": "from .cookies import (\n    RequestsCookieJar,\n    cookiejar_from_dict,\n    extract_cookies_to_jar,\n    merge_cookies,\n)"
+    },
+    {
+      "id": "Ec3bf533416ec2b79",
+      "line_end": 144,
+      "line_start": 133,
+      "path": "src/requests/cookies.py",
+      "source_sha256": "bddbad7b2e9c1d53f1cb7eb9e8f3e3a271f06f6dd44a4d4f891751a7cf5ee3f2",
+      "source_url": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/src/requests/cookies.py",
+      "text": "\n\ndef extract_cookies_to_jar(\n    jar: CookieJar, request: PreparedRequest, response: Any\n) -> None:\n    \"\"\"Extract the cookies from the response into a CookieJar.\n\n    :param jar: http.cookiejar.CookieJar (not necessarily a RequestsCookieJar)\n    :param request: our own requests.Request object\n    :param response: urllib3.HTTPResponse object\n    \"\"\"\n    if not (hasattr(response, \"_original_response\") and response._original_response):"
+    },
+    {
+      "id": "E578b7195a0028a81",
+      "line_end": 504,
+      "line_start": 493,
+      "path": "src/requests/sessions.py",
+      "source_sha256": "03cef27dd6ce31c5bd1b724a80156a24e9ccb2e7041f1d6c3500fa60c3871d21",
+      "source_url": "https://github.com/psf/requests/blob/3c7baaa05ab4aa49cc819ce3a819d260de19c157/src/requests/sessions.py",
+      "text": "\n        #: A CookieJar containing all currently outstanding cookies set on this\n        #: session. By default it is a\n        #: :class:`RequestsCookieJar <requests.cookies.RequestsCookieJar>`, but\n        #: may be any other ``cookielib.CookieJar`` compatible object.\n        self.cookies = cookiejar_from_dict({})\n\n        # Default connection adapters.\n        self.adapters = OrderedDict()\n        self.mount(\"https://\", HTTPAdapter())\n        self.mount(\"http://\", HTTPAdapter())\n"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E026a8ca2a616a7b8",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E026a8ca2a616a7b8",
+      "proof": "E01f6190cb18ca702",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "Ec3bf533416ec2b79",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Requests maintains cookies across HTTP requests through a session object."
+}
+Generate exactly one question.

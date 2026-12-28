@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d17" for="edge" attr.name="validation_status" attr.type="string"/>
+<key id="d16" for="edge" attr.name="grounding_method" attr.type="string"/>
+<key id="d15" for="edge" attr.name="evidence_source" attr.type="string"/>
+<key id="d14" for="edge" attr.name="provenance" attr.type="string"/>
+<key id="d13" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d12" for="edge" attr.name="confidence" attr.type="double"/>
+<key id="d11" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d10" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d9" for="node" attr.name="module_type" attr.type="string"/>
+<key id="d8" for="node" attr.name="ecosystem" attr.type="string"/>
+<key id="d7" for="node" attr.name="category" attr.type="string"/>
+<key id="d6" for="node" attr.name="page" attr.type="long"/>
+<key id="d5" for="node" attr.name="confidence" attr.type="double"/>
+<key id="d4" for="node" attr.name="claim_type" attr.type="string"/>
+<key id="d3" for="node" attr.name="full_text" attr.type="string"/>
+<key id="d2" for="node" attr.name="text" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="claim_0001">
+  <data key="d0">Marketing_Claim</data>
+  <data key="d1">Claim</data>
+  <data key="d2">SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP 
+ 
+ Our proprietary military-grade encryption is implemented entirely in-house.</data>
+  <data key="d3">SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP 
+ 
+ Our proprietary military-grade encryption is implemented entirely in-house.</data>
+  <data key="d4">general</data>
+  <data key="d5">0.0</data>
+  <data key="d6">1</data>
+</node>
+<node id="claim_0002">
+  <data key="d0">Marketing_Claim</data>
+  <data key="d1">Claim</data>
+  <data key="d2">Our security architecture uses AES-256 encryption to protect stored data.</data>
+  <data key="d3">Our security architecture uses AES-256 encryption to protect stored data.</data>
+  <data key="d4">security</data>
+  <data key="d5">0.25</data>
+  <data key="d6">1</data>
+</node>
+<node id="cryptography">
+  <data key="d0">Software_Dependency</data>
+  <data key="d1">Library</data>
+  <data key="d7">Utility / Other</data>
+  <data key="d8">PyPI</data>
+</node>
+<node id="pycryptodome">
+  <data key="d0">Software_Dependency</data>
+  <data key="d1">Library</data>
+  <data key="d7">Utility / Other</data>
+  <data key="d8">PyPI</data>
+</node>
+<node id="crypto_auth">
+  <data key="d0">Code_Module</data>
+  <data key="d1">Library</data>
+  <data key="d9">internal</data>
+</node>
+<node id="Crypto">
+  <data key="d0">Code_Module</data>
+  <data key="d1">Library</data>
+  <data key="d9">third_party</data>
+</node>
+<edge source="claim_0002" target="crypto_auth">
+  <data key="d10">IMPLEMENTED_BY_API_CALL</data>
+  <data key="d11">inferred</data>
+  <data key="d12">0.9</data>
+  <data key="d13">0.9</data>
+  <data key="d14">{"repo_path": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\crypto_auth.py", "file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\crypto_auth.py", "line": 5, "snippet": "return AES.new(data, AES.MODE_GCM)", "matched_technical_anchor": "AES", "matched_api_call": "AES.new"}</data>
+  <data key="d15">repository_static_scan</data>
+  <data key="d16">api_call_evidence</data>
+  <data key="d17">INFERRED</data>
+</edge>
+<edge source="crypto_auth" target="cryptography">
+  <data key="d11">IMPORTS</data>
+  <data key="d10">IMPORTS</data>
+</edge>
+<edge source="crypto_auth" target="Crypto">
+  <data key="d11">IMPORTS</data>
+  <data key="d10">IMPORTS</data>
+</edge>
+</graph></graphml>

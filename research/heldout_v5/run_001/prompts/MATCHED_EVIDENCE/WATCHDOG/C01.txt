@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "Ecef49131785c5282",
+      "line_end": 156,
+      "line_start": 145,
+      "path": "src/watchdog/observers/read_directory_changes.py",
+      "source_sha256": "897742c36c3f7c46b6082b90232015251796d52d6ef93fe7899d3f979a11d1b1",
+      "source_url": "https://github.com/gorakhargosh/watchdog/blob/1b8499d4e10cad037f59fc3a6761704a18e5f124/src/watchdog/observers/read_directory_changes.py",
+      "text": "\n\nclass WindowsApiObserver(BaseObserver):\n    \"\"\"Observer thread that schedules watching directories and dispatches\n    calls to event handlers.\n\n    :param timeout:\n        Timeout for the observer to wait on events.\n    :type timeout:\n        ``Seconds``\n    :param notify_filter:\n        ``dwNotifyFilter`` bitmask passed to ``ReadDirectoryChangesW`` and"
+    },
+    {
+      "id": "E79e587d88d33df17",
+      "line_end": 25,
+      "line_start": 25,
+      "path": "src/watchdog/observers/read_directory_changes.py",
+      "source_sha256": "897742c36c3f7c46b6082b90232015251796d52d6ef93fe7899d3f979a11d1b1",
+      "source_url": "https://github.com/gorakhargosh/watchdog/blob/1b8499d4e10cad037f59fc3a6761704a18e5f124/src/watchdog/observers/read_directory_changes.py",
+      "text": "from watchdog.observers.api import DEFAULT_EMITTER_TIMEOUT, DEFAULT_OBSERVER_TIMEOUT, BaseObserver, EventEmitter"
+    },
+    {
+      "id": "E8b69ae29d44ecece",
+      "line_end": 504,
+      "line_start": 493,
+      "path": "src/watchdog/observers/api.py",
+      "source_sha256": "1453eb3d29a0cb7bcc3e45236692e9d6b8e7b894a102d73c87a6d0c086a804d9",
+      "source_url": "https://github.com/gorakhargosh/watchdog/blob/1b8499d4e10cad037f59fc3a6761704a18e5f124/src/watchdog/observers/api.py",
+      "text": "                    if watch.follow_symlink\n                    else os.path.abspath(event.dest_path)\n                )\n            if src_path != target and dest_path != target:\n                event_queue.task_done()\n                return\n\n        # To allow unschedule/stop and safe removal of event handlers\n        # within event handlers itself, check if the handler is still\n        # registered before dispatching.\n        # Use .get() rather than indexing: _handlers is a defaultdict, so\n        # indexing it here would resurrect a watch that unschedule() removed"
+    },
+    {
+      "id": "Ef9deffabee3dfad9",
+      "line_end": 717,
+      "line_start": 709,
+      "path": "src/watchdog/observers/kqueue.py",
+      "source_sha256": "7ce84461c28602567d2e8d9e57ac723f6f247fc7e6fd3ca7935f5e364f93ee06",
+      "source_url": "https://github.com/gorakhargosh/watchdog/blob/1b8499d4e10cad037f59fc3a6761704a18e5f124/src/watchdog/observers/kqueue.py",
+      "text": "\n\nclass KqueueObserver(BaseObserver):\n    \"\"\"Observer thread that schedules watching directories and dispatches\n    calls to event handlers.\n    \"\"\"\n\n    def __init__(self, *, timeout: Seconds = DEFAULT_OBSERVER_TIMEOUT) -> None:\n        super().__init__(KqueueEmitter, timeout=timeout)"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Watchdog dispatches filesystem change events to registered handlers."
+}
+Generate exactly one question.

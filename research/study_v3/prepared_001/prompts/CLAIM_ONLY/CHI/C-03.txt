@@ -1,0 +1,5 @@
+{
+  "evidence": [],
+  "unverified_claim": "Chi's timeout middleware attaches a cancellation deadline to a request context."
+}
+Generate exactly one question.

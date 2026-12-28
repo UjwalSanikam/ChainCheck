@@ -1,0 +1,3 @@
+{
+  "question": "What specific methods or attributes in the Flask application object are used to implement the WSGI interface for handling HTTP requests?"
+}

@@ -1,0 +1,3 @@
+{
+  "question": "How does Chi expose named URL parameters to HTTP handlers through the request context, as shown in [E3]?"
+}

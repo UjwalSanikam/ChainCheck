@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Edc52179bff7a7760",
+      "line_end": 894,
+      "line_start": 883,
+      "path": "rq/queue.py",
+      "source_sha256": "13e31af8357be765fda1518160a2af47e2e7946d07c59a1712c24d6cc7ee6d0b",
+      "source_url": "https://github.com/rq/rq/blob/fe134f2bd46148b0375ab6dfc8f93c31d90237a3/rq/queue.py",
+      "text": "            on_failure,\n            on_stopped,\n            repeat,\n            webhooks,\n        )\n\n    def enqueue_many(\n        self, job_datas: Iterable[EnqueueData], pipeline: Pipeline | None = None, group_id: str | None = None\n    ) -> list[Job]:\n        \"\"\"Creates multiple jobs (created via `Queue.prepare_data` calls)\n        to represent the delayed function calls and enqueues them.\n"
+    },
+    {
+      "id": "Ede22e9e539704e48",
+      "line_end": 35,
+      "line_start": 35,
+      "path": "rq/queue.py",
+      "source_sha256": "13e31af8357be765fda1518160a2af47e2e7946d07c59a1712c24d6cc7ee6d0b",
+      "source_url": "https://github.com/rq/rq/blob/fe134f2bd46148b0375ab6dfc8f93c31d90237a3/rq/queue.py",
+      "text": "from .logutils import blue, green"
+    },
+    {
+      "id": "E9f987d113031da36",
+      "line_end": 60,
+      "line_start": 49,
+      "path": "rq/logutils.py",
+      "source_sha256": "e0b8d42934209232e98d724158617808c5e2b781fbcd29a08a80b009c1cdb81f",
+      "source_url": "https://github.com/rq/rq/blob/fe134f2bd46148b0375ab6dfc8f93c31d90237a3/rq/logutils.py",
+      "text": "            return self.codes[color_key] + text + self.codes['reset']\n\n\ncolorizer = _Colorizer()\n\n\ndef make_colorizer(color: str):\n    \"\"\"Creates a function that colorizes text with the given color.\n\n    For example::\n\n        ..codeblock::python"
+    },
+    {
+      "id": "Ed024c30d03940cf4",
+      "line_end": 264,
+      "line_start": 253,
+      "path": "rq/cli/helpers.py",
+      "source_sha256": "54371cbfab221f0a4d8c84bded145e5f29e865b9f5c25b0191f398c019606781",
+      "source_url": "https://github.com/rq/rq/blob/fe134f2bd46148b0375ab6dfc8f93c31d90237a3/rq/cli/helpers.py",
+      "text": "\n\ndef _parse_literal_eval_value(value, keyword, arg_pos):\n    \"\"\"Parse value using literal_eval with error handling.\"\"\"\n    try:\n        return literal_eval(value)\n    except Exception:\n        raise click.BadParameter(\n            'Unable to eval %s as Python object. See '\n            'https://docs.python.org/3/library/ast.html#ast.literal_eval'\n            % (keyword or f'{arg_pos}. non keyword argument')\n        )"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Edc52179bff7a7760",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Edc52179bff7a7760",
+      "proof": "Ede22e9e539704e48",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E9f987d113031da36",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "RQ enqueues Python function calls for background execution using Redis."
+}
+Generate exactly one question.

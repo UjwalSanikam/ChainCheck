@@ -1,0 +1,4 @@
+{
+  "claim_text": "Cosign offers identity-based keyless signing using an external certificate service and a transparency log."
+}
+Generate exactly one question.

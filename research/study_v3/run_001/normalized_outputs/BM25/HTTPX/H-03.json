@@ -1,0 +1,3 @@
+{
+  "question": "How does HTTPX configure and validate the use of HTTP proxies through its transport objects, specifically regarding the supported proxy protocols and their implementation details? [E1], [E2], [E3], [E4]"
+}

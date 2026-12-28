@@ -3,6 +3,18 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
+tmp/
+private/
+
+# Local publication archives are deliverables, not source files.
+output/research/
+output/*.zip
+output/*.sha256
+output/reviewer_packets*/
+output/*verification*.json
+output/publication_*
 
 # Runtime/model/cache artifacts
 .hf_download_ve/

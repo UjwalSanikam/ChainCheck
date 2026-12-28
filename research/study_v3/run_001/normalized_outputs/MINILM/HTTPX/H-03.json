@@ -1,0 +1,3 @@
+{
+  "question": "How is HTTP proxy connection support implemented in HTTPX, specifically through which configurable transport objects as mentioned in the documentation and source code? [E1], [E2], [E4]"
+}

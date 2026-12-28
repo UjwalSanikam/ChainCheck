@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "total_dependencies": 2,
+    "ecosystems": {
+      "PyPI": 2
+    },
+    "category_counts": {
+      "Utility / Other": 2
+    }
+  },
+  "by_category": {
+    "Utility / Other": [
+      "cryptography",
+      "pycryptodome"
+    ]
+  },
+  "all_dependencies": [
+    {
+      "name": "cryptography",
+      "version_spec": ">=42.0",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\requirements.txt"
+    },
+    {
+      "name": "pycryptodome",
+      "version_spec": ">=3.20",
+      "ecosystem": "PyPI",
+      "category": "Utility / Other",
+      "source_file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\requirements.txt"
+    }
+  ]
+}

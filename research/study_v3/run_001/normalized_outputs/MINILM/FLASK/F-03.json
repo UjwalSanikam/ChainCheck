@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask's default session interface ensure that session data is serialized and signed before being stored in browser cookies, as shown in [E1]?"
+}

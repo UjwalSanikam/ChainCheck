@@ -1,0 +1,3 @@
+{
+  "question": "How is the `expire` method implemented to remove items from the cache based on their time-to-live value?"
+}

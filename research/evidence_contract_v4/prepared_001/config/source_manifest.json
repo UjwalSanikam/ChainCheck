@@ -1,0 +1,832 @@
+{
+  "files": [
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "LICENSE.txt",
+      "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "bytes": 1475,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/LICENSE.txt"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "README.md",
+      "sha256": "1f2de14735b1ee9d3a342fa7c5d5e87b95727276c0a56c8a9d77221f37880602",
+      "bytes": 1639,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/README.md"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "pyproject.toml",
+      "sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+      "bytes": 6424,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/__init__.py",
+      "sha256": "2daebda4dc29fed5cb36c912a6115a234e9a4b5f9c33fd795e4bfeffd0cc9386",
+      "bytes": 2072,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/__init__.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "bytes": 30,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/__main__.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/app.py",
+      "sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "bytes": 67780,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/blueprints.py",
+      "sha256": "a79404da5635f0622d6ddaff44a46967c0e8d7b8343ef4062206644940e15f69",
+      "bytes": 4541,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/blueprints.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/cli.py",
+      "sha256": "1f476f816464b4250caaf6cc6fdf3f5fc956456a7da61cb7d0a1e03e3e7e5f3b",
+      "bytes": 36756,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/cli.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/config.py",
+      "sha256": "3e2a85d033da9ba1d6d051f8087d61a574c17b7d0d4b38cf10ec2bcf56fa92dd",
+      "bytes": 13219,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/config.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/ctx.py",
+      "sha256": "e21952d044159438765eb27848b0fe4c75f83faee8645181a09a1eccb1d5cab7",
+      "bytes": 18261,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/ctx.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/debughelpers.py",
+      "sha256": "75c8258dc3487e1d0857dc5d3c7ca471fac1a254282570fa57e56d71aada037e",
+      "bytes": 6070,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/debughelpers.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/globals.py",
+      "sha256": "1abe9a4e0a96c8bb28c232e2b08993fffdfb9bb694be2230755e54a46a40ca4d",
+      "bytes": 2414,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/globals.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/helpers.py",
+      "sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+      "bytes": 24511,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/json/__init__.py",
+      "sha256": "b402bd0b89b87250f932bf4b8e2bec7af7130a8ebdc3ff5a0bba3865e9984173",
+      "bytes": 5583,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/__init__.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/json/provider.py",
+      "sha256": "cefdd0dfdde6bb6f73e7b853aa789de432e2af52a8c920c1c2af17228235b72c",
+      "bytes": 7644,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/provider.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/json/tag.py",
+      "sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+      "bytes": 9281,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/tag.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/logging.py",
+      "sha256": "f2c33758c4ee6e2d5c05bd9cfe53e45a937427c74c02aae029160b2e2d5d0952",
+      "bytes": 2377,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/logging.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/sansio/app.py",
+      "sha256": "cf5df9f2972be7cad9878df7ea321804617d769f47823984abbe0a9b1cbc460b",
+      "bytes": 39534,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/app.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/sansio/blueprints.py",
+      "sha256": "da960c5792daf2f1cef8c14113d9c95c8ce389a9689abb395fe867f4054d0ba1",
+      "bytes": 27017,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/blueprints.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/sansio/scaffold.py",
+      "sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+      "bytes": 30633,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/sessions.py",
+      "sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+      "bytes": 14955,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/signals.py",
+      "sha256": "57b94c530c3b0aa809d93854067d4f89ab59b506a73b2b7b399a6ed86648fb7e",
+      "bytes": 750,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/signals.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/templating.py",
+      "sha256": "3ed7a044a96c911267e855b7359d9f159f06321f75fbe678a6656923d5e0989e",
+      "bytes": 7336,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/templating.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/testing.py",
+      "sha256": "629d481658aaec7076a55913eda38c270ec45d430b34b2f9d38b2eec2b0ad3da",
+      "bytes": 10134,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/testing.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/typing.py",
+      "sha256": "ac3b0f12bf2a89e10c6b8f04d142b6103f9f1495030b8ff2c559d9952e060a00",
+      "bytes": 3114,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/typing.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/views.py",
+      "sha256": "d0d5ceecd117533169c924cdbb01ea5bb0ee74b7b1c4b22855f73f0e4dea0ee7",
+      "bytes": 6971,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/views.py"
+    },
+    {
+      "case_id": "FLASK",
+      "repository": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "path": "src/flask/wrappers.py",
+      "sha256": "e281b742d8067c961dd03dbbbd6dff335641b7e3406ea7f9ac4985df8926b421",
+      "bytes": 9365,
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/wrappers.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "LICENSE.md",
+      "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+      "bytes": 1508,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/LICENSE.md"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "README.md",
+      "sha256": "d58f476c1273c9c06c978467c6596620d3840ea8c99ba9d32300ab3286f0e0c3",
+      "bytes": 4944,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/README.md"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/__init__.py",
+      "sha256": "ee97edea66c8b6e7fa76ac30847e4189dfe114069e86827719e23a7c2e110f40",
+      "bytes": 2191,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/__init__.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/__version__.py",
+      "sha256": "86ebaef373b28f77f2f7c789e103da81f74833fa718dec8c1cfaed9599c257c8",
+      "bytes": 107,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/__version__.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_api.py",
+      "sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+      "bytes": 11743,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_auth.py",
+      "sha256": "60f0aac5d3c7b9b60c0f5a2bc284636e284a4b1e0f65c0028567dc98841f580b",
+      "bytes": 11907,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_auth.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_client.py",
+      "sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "bytes": 65713,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_config.py",
+      "sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+      "bytes": 8547,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_content.py",
+      "sha256": "2c61b3ac94d1dcebcde0c6f519554d2d7917247fbaa0a97002db4ef69e70ff28",
+      "bytes": 8161,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_content.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_decoders.py",
+      "sha256": "a74757f08d0d1077b1b37506a784ac66eb62321b17aeb5a5ebe1a7a956f488a3",
+      "bytes": 12041,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_decoders.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_exceptions.py",
+      "sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "bytes": 8500,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_main.py",
+      "sha256": "0a0f4631a6e24d3fecc1a0df5202118ad4b0c4b44c4b05033a6ecb7521aa940e",
+      "bytes": 15626,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_main.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_models.py",
+      "sha256": "af118b075a5bcece608acbc989b221703935cbea128a4a98ca21a23ff3e860ac",
+      "bytes": 44697,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_models.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_multipart.py",
+      "sha256": "28e1c465997aa28860f663da2b2caedf8e6aab5ac92e0df94d41b7600cd70776",
+      "bytes": 9843,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_multipart.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_status_codes.py",
+      "sha256": "0d89fedae7c180c797cb9b3cc77fd307bc2302e00031ec136a43eb9b9ad712c7",
+      "bytes": 5639,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_status_codes.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/__init__.py",
+      "sha256": "19b52805200ea7bcfe97ef63e5884c851dc3308727e8554b863d3bd8edcd9e7a",
+      "bytes": 275,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/__init__.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/asgi.py",
+      "sha256": "1d17e20d830fb78c101f6805807660e1cfa2dec6e5a3a6cbe464ea7044fec73f",
+      "bytes": 5501,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/asgi.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/base.py",
+      "sha256": "9194bf54c6d58987c5e7bd29a205022756ee973fb26df2f9d4faacf7292d79b5",
+      "bytes": 2523,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/base.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/default.py",
+      "sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+      "bytes": 13984,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/mock.py",
+      "sha256": "3d3a34779ebb4484d7c46ae48ba90deffebbc300317f088c0dcb972626428c4a",
+      "bytes": 1232,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/mock.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_transports/wsgi.py",
+      "sha256": "35c3d7dd76a9fc4c0215958efce692c9036e227098c7540c35b3bc1807a2ea36",
+      "bytes": 4825,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/wsgi.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_types.py",
+      "sha256": "272878d4642aec039ebfc20e58a0c083bcc26ef1c07ee7e65b983f3e24ed12b6",
+      "bytes": 2965,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_types.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_urlparse.py",
+      "sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+      "bytes": 18546,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_urls.py",
+      "sha256": "a9ef05964015f9499a66e55cd0c4e1e0ae7a51f93cd9a1fe9e007d793edb7981",
+      "bytes": 21550,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urls.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "httpx/_utils.py",
+      "sha256": "fd355ea802afc4990a1ddcfb74579be2cd0b66a41781e1645d281f88704aff5a",
+      "bytes": 8285,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_utils.py"
+    },
+    {
+      "case_id": "HTTPX",
+      "repository": "encode/httpx",
+      "commit": "7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016",
+      "path": "pyproject.toml",
+      "sha256": "6879a987747f1d03a2e437ca5cc5111c909bd513db6471dd4dd8f4db8586edfe",
+      "bytes": 3801,
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/pyproject.toml"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "LICENSE",
+      "sha256": "a2d51b7515acfaff2f7a88688650f2fc4fd99561383e72bba2305e3db59a1647",
+      "bytes": 1123,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/LICENSE"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "README.md",
+      "sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+      "bytes": 28381,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "chain.go",
+      "sha256": "8c22d7bbc23f4b4d46ded5ef721a9c3a173031fa2c2c9a7b48c46c2b07e8bd80",
+      "bytes": 1517,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chain.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "chi.go",
+      "sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+      "bytes": 4812,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "context.go",
+      "sha256": "b19edcca252e2fe74e82802c4c7ce1a1c0855728f9ede1288f0224283dfc7e53",
+      "bytes": 5788,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/context.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "go.mod",
+      "sha256": "7eb620f0fce870d93eaba87bf6f8c36284db786108030ca229a5016461797090",
+      "bytes": 149,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/go.mod"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/basic_auth.go",
+      "sha256": "d1cfa0a32e9871cfba478590d1c1010297df20e53bbf83f34b09a4ec76e8b278",
+      "bytes": 852,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/basic_auth.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/clean_path.go",
+      "sha256": "00cf47dd47cf4b6a1fa29dd3d5cdff4f7de8adbea410801128afe8aeaed35f0d",
+      "bytes": 658,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/clean_path.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/client_ip.go",
+      "sha256": "661ffdd7bb1098fd5f5e3e24287010969de1f473941b540484a29563d00aadc0",
+      "bytes": 13089,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/client_ip.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/compress.go",
+      "sha256": "1a54e1cd05a913dd26bc00faab499cddc58a00646a92af5051961100d1532698",
+      "bytes": 12162,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/compress.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/content_charset.go",
+      "sha256": "f1c5edb5908828480b0e7107971912f3ded7f978520140d900318dbb36d2a779",
+      "bytes": 1634,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_charset.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/content_encoding.go",
+      "sha256": "a1b35d124400a423d385eca9d066593c790e867db165af75e25b31b649d37fd8",
+      "bytes": 1087,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_encoding.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/content_type.go",
+      "sha256": "5cedd359e3390edc613557681dda3cbc60faa2e4efb2a8974464876377b3a797",
+      "bytes": 1265,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_type.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/deprecation.go",
+      "sha256": "90eaac15caa65fdec39bfd65a08934165b561b87ad9c2efe5b1b2c667cd316e9",
+      "bytes": 1331,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/deprecation.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/get_head.go",
+      "sha256": "76af2014d2080f597a0205f51265badcad7af64d09652a79ed1a214074f5c582",
+      "bytes": 977,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/get_head.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/heartbeat.go",
+      "sha256": "fc242f8c645cfc7640a36bccccb490cad9136ed07a751b0998f554412c29bca4",
+      "bytes": 755,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/heartbeat.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/logger.go",
+      "sha256": "40e7b7b01eb0363aad9930d3764880e3cf6f1f8aed6ad3fd918866ec34602729",
+      "bytes": 5039,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/logger.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/maybe.go",
+      "sha256": "04d5e832005907e20cd0cba307350cd6f392ec1a081e884f8ecfd56cc6c4ac10",
+      "bytes": 657,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/maybe.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/middleware.go",
+      "sha256": "8789f84814d815185cb5a7bc6c247969b67d0ff9b8045ee1c95f4c9ad59ff4b1",
+      "bytes": 684,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/middleware.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/nocache.go",
+      "sha256": "389eb1e308194561aea139b8d56d49f46b9fb30d84f8da146f5deaea66c5f5cc",
+      "bytes": 1430,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/nocache.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/page_route.go",
+      "sha256": "03f3b50c4a55c345b52ce8f4b6d5da4b977647dd66e2e59b5f3635bda93e779c",
+      "bytes": 519,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/page_route.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/path_rewrite.go",
+      "sha256": "0f3c01a40e320494a093d804376f3be8519b86285b5e24e8937bcee2c13c9279",
+      "bytes": 422,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/path_rewrite.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/profiler.go",
+      "sha256": "5b21bca97731b2df9aff87767ea1325b77a401c823fa6cdcf52ad38616d48faa",
+      "bytes": 1307,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/profiler.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/realip.go",
+      "sha256": "2f837f2213de7074c5c6915dad70f85c4588077291a8563d1cbad6698a757220",
+      "bytes": 1568,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/realip.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/recoverer.go",
+      "sha256": "efc38c7b32bfb29ebbe16b199832d1eff13179a34a025c07b53c733c11a2154c",
+      "bytes": 5162,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/recoverer.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/request_id.go",
+      "sha256": "31b21034dd5cd6393fa9abc9ce1207acc78fea1e162d866edf6bb2a7badd288b",
+      "bytes": 2943,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/request_id.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/request_size.go",
+      "sha256": "81a98f72a81442a01a4353be9833fda6803f585bf768cebde5a34ebc1c44c390",
+      "bytes": 454,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/request_size.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/route_headers.go",
+      "sha256": "cfd320f1a996ac95e29e25ab8a2ffa9606577996d6e001fb3835ede2795a3f69",
+      "bytes": 4167,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/route_headers.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/strip.go",
+      "sha256": "d5a0929e147b8b2a58ee78f0166a67f0949255b698bd5d26983a62643fc8fe10",
+      "bytes": 2199,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/strip.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/sunset.go",
+      "sha256": "c519fcabb10f480397fcc907de3b44ba96758f04465a04e6d0f455c2d6f46192",
+      "bytes": 1239,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/sunset.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/supress_notfound.go",
+      "sha256": "c9f197de94d7f85b59c10ed1dac10825ffe29d33804f75db126da19747177475",
+      "bytes": 869,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/supress_notfound.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/terminal.go",
+      "sha256": "6e663b6ab8e26417198021c226b5aa5bce92648c5bb172d329389c16bef8ca20",
+      "bytes": 1877,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/terminal.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/throttle.go",
+      "sha256": "6f140f6ac687c9bacc68584c1168dcee5a4f7ed0d2efa4ccc969a622966b5ec1",
+      "bytes": 4699,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/throttle.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/timeout.go",
+      "sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+      "bytes": 1222,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/url_format.go",
+      "sha256": "a1ea4ec9039b5a704f8aea7754a9b00d8026b72d18ba98208cd04b182e1b5800",
+      "bytes": 1814,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/url_format.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/value.go",
+      "sha256": "288b19d77e375d2b2f65dbd901f958f3fb7c93c26de0691e70817dd343c9a679",
+      "bytes": 428,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/value.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "middleware/wrap_writer.go",
+      "sha256": "b2011091cccb6a8a805d24bec4df20e631e3649a2812bdf41036fffb05ce3494",
+      "bytes": 6413,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/wrap_writer.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "mux.go",
+      "sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+      "bytes": 17308,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go"
+    },
+    {
+      "case_id": "CHI",
+      "repository": "go-chi/chi",
+      "commit": "c64ed7d6635f33a8b2feaff7dcfa55677023ac7d",
+      "path": "tree.go",
+      "sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+      "bytes": 22069,
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go"
+    }
+  ]
+}

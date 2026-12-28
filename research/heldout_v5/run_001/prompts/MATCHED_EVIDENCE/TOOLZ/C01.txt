@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E066e11d3f48108de",
+      "line_end": 432,
+      "line_start": 421,
+      "path": "toolz/itertoolz.py",
+      "source_sha256": "76d2f50d1e4337cfe6ba3c0ca6b6dd3e460bba5b020a86656680c982cdbc9bba",
+      "source_url": "https://github.com/pytoolz/toolz/blob/451af60dec590a6010e2babdbf391ea8f815122f/toolz/itertoolz.py",
+      "text": "\n    Pass a list to get multiple values\n\n    >>> get([1, 2], 'ABC')  # ('ABC'[1], 'ABC'[2])\n    ('B', 'C')\n\n    Works on any value that supports indexing/getitem\n    For example here we see that it works with dictionaries\n\n    >>> phonebook = {'Alice':  '555-1234',\n    ...              'Bob':    '555-5678',\n    ...              'Charlie':'555-9999'}"
+    },
+    {
+      "id": "E0040bf73fbda086b",
+      "line_end": 8,
+      "line_start": 8,
+      "path": "toolz/itertoolz.py",
+      "source_sha256": "76d2f50d1e4337cfe6ba3c0ca6b6dd3e460bba5b020a86656680c982cdbc9bba",
+      "source_url": "https://github.com/pytoolz/toolz/blob/451af60dec590a6010e2babdbf391ea8f815122f/toolz/itertoolz.py",
+      "text": "from toolz.utils import no_default"
+    },
+    {
+      "id": "Eeff85fd0b4b3108e",
+      "line_end": 9,
+      "line_start": 1,
+      "path": "toolz/utils.py",
+      "source_sha256": "ff08414a4aeb869fb336162eafaf2b5cab7df8f55f72f27f8b91b17c20b70a23",
+      "source_url": "https://github.com/pytoolz/toolz/blob/451af60dec590a6010e2babdbf391ea8f815122f/toolz/utils.py",
+      "text": "def raises(err, lamda):\n    try:\n        lamda()\n        return False\n    except err:\n        return True\n\n\nno_default = '__no__default__'"
+    },
+    {
+      "id": "E6ce27142e718f948",
+      "line_end": 780,
+      "line_start": 769,
+      "path": "toolz/functoolz.py",
+      "source_sha256": "44bfddcae5dcd62d8666bd7bc0ff7d13e0dacea832be0be8b92156ee7c343cb5",
+      "source_url": "https://github.com/pytoolz/toolz/blob/451af60dec590a6010e2babdbf391ea8f815122f/toolz/functoolz.py",
+      "text": "    def __setstate__(self, state):\n        self.funcs = state\n\n\ndef do(func, x):\n    \"\"\" Runs ``func`` on ``x``, returns ``x``\n\n    Because the results of ``func`` are not returned, only the side\n    effects of ``func`` are relevant.\n\n    Logging functions can be made by composing ``do`` with a storage function\n    like ``list.append`` or ``file.write``"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Toolz supports composing multiple functions into a processing pipeline."
+}
+Generate exactly one question.

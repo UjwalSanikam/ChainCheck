@@ -1,0 +1,3 @@
+{
+  "question": "How does Cosign ensure the security and integrity of externally managed keys when using hardware-backed signing, and what specific dependencies or libraries are utilized to support this functionality?"
+}

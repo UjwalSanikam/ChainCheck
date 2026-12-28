@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E359d97216a2c1c6f",
+      "line_end": 168,
+      "line_start": 157,
+      "path": "httpx/_exceptions.py",
+      "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+      "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool."
+}
+Generate exactly one question.

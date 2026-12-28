@@ -1,138 +1,74 @@
-# FINAL_CCBD
+# ChainCheck
 
-AI-powered venture due diligence for technical and IP risk analysis using multi-hop reasoning over pitch decks, code repositories, patents, and licensing signals.
+ChainCheck is a research prototype for evidence-grounded technical due-diligence questions. It connects capability claims to repository excerpts and graph relationships while preserving source provenance and uncertainty.
 
-This project combines a startup's claims, repository evidence, patent corpus, and dependency metadata into a fused knowledge graph to answer critical due-diligence questions and flag hidden risk before investment.
+The project includes a legacy 14-stage pipeline, a presentation replay, separately recorded research studies, and Reliability v6 checks. It is not yet validated for autonomous investment, legal or security decisions.
 
-## What the pipeline does
+## Run locally
 
-- Parses startup pitch or whitepaper content
-- Indexes repository structure, dependencies, and code semantics
-- Extracts patent and legal signals from full-text documents
-- Fuses multiple evidence sources into a unified graph
-- Resolves entities and traces multi-hop reason paths
-- Detects contradictions and risk signals
-- Generates explainable due-diligence questions
-- Produces an audit trail for transparency and evaluation
+From this repository directory:
 
-## Project structure
-
-```text
-.
-├── pipeline.py
-├── Dockerfile
-├── Dockerfile.ollama
-├── docker-compose.yml
-├── requirements.txt
-├── pytest.ini
-├── README.md
-├── data/
-│   ├── raw/
-│   └── processed/
-├── eval/
-├── scripts/
-├── src/
-├── tests/
-├── web/
-└── .gitignore
-```
-
-## Quick start
-
-1. Create a virtual environment and install dependencies:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-2. Run the pipeline in dry-run mode:
-
-```bash
-python pipeline.py \
-  --pitch data/raw/pitch_decks/halcyon_ai_pitch_deck.pdf \
-  --repo data/raw/repositories/open-webui \
-  --patents data/raw/patents \
-  --dry-run
-```
-
-3. Run with an Ollama model:
-
-```bash
-ollama pull phi3
-python pipeline.py \
-  --pitch data/raw/pitch_decks/halcyon_ai_pitch_deck.pdf \
-  --repo data/raw/repositories/open-webui \
-  --patents data/raw/patents \
-  --provider ollama \
-  --model phi3
-```
-
-4. Run the test suite:
-
-```bash
-pytest tests/ -v
-```
-
-## Example commands
-
-```bash
-# Resume from a later stage
-python pipeline.py --start-stage 8
-
-# Stop after graph fusion
-python pipeline.py --end-stage 5
-
-# Limit generated questions
-python pipeline.py --max-questions 10
-
-# Evaluate generated outputs
-python eval/eval_runner.py \
-  --questions data/processed/questions.json \
-  --ground-truth eval/ground_truth.json
-```
-
-## Key outputs
-
-Generated artifacts are stored in `data/processed/`, including:
-
-- `fused_knowledge_graph.json`
-- `fused_knowledge_graph.graphml`
-- `structured_evidence.json`
-- `contradiction_evidence.json`
-- `vc_risk_report.json`
-- `questions.json`
-- `due_diligence_questions.json`
-- `audited_vc_report.json`
-- `eval_results.json`
-
-## Notes
-
-- The project supports deterministic fallback generation when LLM access is unavailable.
-- Local inference can be configured using Ollama or Anthropic API keys.
-- The workflow is designed for explainable validation of technical claims, dependency risk, and patent/IP exposure.
-
-## Web interfaces
-
-The current handover is supported on Python 3.11. The web server binds to
-`127.0.0.1` by default because Developer Mode exposes unauthenticated local
-diagnostic and pipeline-execution endpoints.
-
-Start the local web server:
-
-```bash
+~~~powershell
 python web/server.py
-```
+~~~
 
-Open `http://localhost:8765/` for Presentation Mode. It is the default, read-only Halcyon replay and reads only the stored snapshot under `demo/snapshots/halcyon/`.
+| Page | Purpose | Requirements |
+|---|---|---|
+| [Presentation](http://127.0.0.1:8765/) | Read-only Halcyon replay | Included snapshot; no model |
+| [Evidence review](http://127.0.0.1:8765/evidence) | v6 question review and automated checks of specific claims | Included v6 reports, plus a local Git checkout for claim checks |
+| [Developer](http://127.0.0.1:8765/developer) | Execute and inspect the pipeline | Raw inputs, relevant dependencies and selected provider |
 
-Open `http://localhost:8765/developer` directly for Developer / Operations Mode. This route is intentionally not linked from Presentation Mode. It preserves the operational dashboard and may execute `pipeline.py`, write runtime artifacts under `data/processed/`, and require the raw inputs and configured model provider.
+Python 3.12 is used for current research and reliability checks. The historical pipeline handover targeted Python 3.11. The standard-library web server does not require the full model stack. It binds to localhost; Developer endpoints can execute jobs and write runtime outputs.
 
-Presentation Mode walks through **Overview → Claim → Evidence → Knowledge Graph → Reasoning → Question → Provenance**. It reports unavailable grounding or reasoning as unavailable and does not invoke `/api/run` or `/api/live/run`.
+The evidence page can verify a top-level Python function declaration, an exact project dependency entry, or a passing result recorded in a JUnit report. Each check reads a pinned Git commit. See the [claim verification API and CLI](docs/API.md#verify-a-structured-claim) for inputs and output statuses.
 
-Developer Mode uses the existing operational API contract: `/api/project`, `/api/job`, `/api/artifact`, `/api/questions`, and `/api/run`. Inspect paths, provider settings, and runtime configuration before starting a job.
+## Development checks
 
-## License
+~~~powershell
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+.venv/Scripts/python.exe -m pip check
+.venv/Scripts/python.exe scripts/check_maintenance.py
+.venv/Scripts/python.exe -m pytest -p no:cacheprovider
+~~~
 
-This project is intended for research and technical due-diligence workflows. Please review the repository's licensing and data usage constraints before commercial deployment.
+Use `scripts/check_maintenance.py --format` to format the maintained surface. Frozen study modules are excluded. Historical tests explicitly skip missing archives; `--require-research-artifacts` makes those omissions fail. A passing software suite does not establish research effectiveness.
+
+## Recorded research
+
+| Study | Scope | Operational result |
+|---|---|---|
+| Public pilot v2 | 6 claims, 3 projects, 3 conditions | 18/18 format/provenance checks passed |
+| Transfer v3 | 12 claims, 3 additional projects, 6 conditions | 71/72 successful; strict audit fails |
+| Evidence contracts v4 | Same 12 claims, 3 matched-context conditions | 36/36 successful; one unresolved citation |
+| Repository-held-out v5 | 34 additional Python projects, 3 conditions | 68/68 primary outputs valid; 31/34 removal outputs valid |
+| Reliability v6 | Retrospective v5 checks plus synthetic cases | 73 blocked, 15 evidence requests, 14 eligible for review |
+
+These are operational observations, not usefulness, faithfulness or semantic multi-hop scores. V6 was developed after inspecting v5 outputs; it is not a new held-out effectiveness result. Seven synthetic cases expose two semantic misses. Independent quality judgments remain pending.
+
+The current paper uses a fully automated evaluation of the implemented checks. The structured verifier matched all 36 authored Git cases and retained identical results in all 33 working-tree mutation checks. The evaluation also reports condition-level citation and gate counts for all 102 archived question records. [Reproduce the evaluation](docs/AUTOMATED_EVALUATION.md).
+
+The original historical experiment ZIPs are unavailable. Do not reconstruct them under old names or substitute new studies for them.
+
+## Code map
+
+~~~text
+pipeline.py                 Legacy 14-stage orchestrator
+src/extractors/              Document, repository, patent and license extraction
+src/graph/                  Graph construction and fusion
+src/reasoning/              Path reasoning and contradiction detection
+src/generation/             Legacy question generation
+src/grounding/              Preserved historical grounding methods
+src/eval/                   Study methods and evaluation utilities
+src/reliability_v6.py        Citation/source checks, evidence requests, Git snapshots
+web/                        Local server and three interfaces
+scripts/                    Study, review, packaging and maintenance commands
+research/                   Protocols, frozen sources, results and blank forms
+tests/                      Offline and archive-dependent checks
+paper/                      Development manuscript and bibliography
+docs/                       Operating and research documentation
+~~~
+
+Start with the [documentation index](docs/README.md). See [setup](docs/SETUP.md), [architecture](docs/ARCHITECTURE.md), [API](docs/API.md), [Reliability v6](docs/RELIABILITY_V6.md), [held-out evaluation](docs/HELDOUT_EVALUATION.md), and [contributing](CONTRIBUTING.md).
+
+Authorship, ownership, redistribution terms and venue decisions remain with the owner and supervisor. No project-wide license grant is implied. Public-source license notices accompany the evidence.

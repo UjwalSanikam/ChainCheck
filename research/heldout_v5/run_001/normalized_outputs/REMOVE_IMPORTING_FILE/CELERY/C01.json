@@ -1,0 +1,3 @@
+{
+  "question": "How does Celery ensure that tasks are dispatched to background workers based on the provided code excerpts?"
+}

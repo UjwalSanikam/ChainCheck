@@ -1,0 +1,665 @@
+[
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/FLASK/F-01.txt",
+    "prompt_hash": "fd08eec991821d61e014f2f7b315ebf7c4ecb9080f669f25278ff830e37dd840",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Efa9ddff5f4bd462a",
+      "Edf5e2244f8dc9744",
+      "E6a22c9101b724ad1",
+      "E7a68a78450939a11"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/FLASK/F-01.txt",
+    "prompt_hash": "2998041581e1a70df992fa2bd56ebc841c8fd17866b20fd4bedd977e53005099",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Efa9ddff5f4bd462a",
+      "Edf5e2244f8dc9744",
+      "E6a22c9101b724ad1",
+      "E7a68a78450939a11"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/FLASK/F-01.txt",
+    "prompt_hash": "87fbdfd487418863f3bdff7a438e3099de6fd96a0476172df4defb1334bd7e94",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E6a22c9101b724ad1",
+      "E7a68a78450939a11"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/FLASK/F-02.txt",
+    "prompt_hash": "95a41b268cad17aa3f3473ba4c52b750acb76bd424a2bbb9606b394a44a2af1b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ec13ce826507ecdb9",
+      "E9efd71e435414adf",
+      "E1d8a5f55fad15102",
+      "E6e701bc53c693778"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/FLASK/F-02.txt",
+    "prompt_hash": "e677b7953663a7d8e901bad058c47222e8c22657bdfb6d7955f3fe9e6a7b81ef",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ec13ce826507ecdb9",
+      "E9efd71e435414adf",
+      "E1d8a5f55fad15102",
+      "E6e701bc53c693778"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/FLASK/F-02.txt",
+    "prompt_hash": "ad1a43e05842ea4f0080a56e902b439c3bf14f543deb12436e570cf7021eb94b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1d8a5f55fad15102"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/FLASK/F-03.txt",
+    "prompt_hash": "ebc7d5a714e040295fa69d5f0d17a070a5af7f68ad080a9caf2be4e4a9e6183a",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5cb1c1b28e474d7d",
+      "Edf5e2244f8dc9744",
+      "E136904f785312bf9",
+      "Ea702a251cf7e60ae"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/FLASK/F-03.txt",
+    "prompt_hash": "31c77467c6bcfb4b59b0abc0b16766be0e009d5b9c1b078a8d74acbb8993af3f",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5cb1c1b28e474d7d",
+      "Edf5e2244f8dc9744",
+      "E136904f785312bf9",
+      "Ea702a251cf7e60ae"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/FLASK/F-03.txt",
+    "prompt_hash": "fc741fce8014de5d107e5d2a81f7ff455876040570262ae6cdd9893dc4b33657",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E136904f785312bf9"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/FLASK/F-04.txt",
+    "prompt_hash": "dfdb5e45c9b98a623f6c8f3d5e65820fe3665957a7b1acbcbe8ff0e31a3fc1cc",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E385340d8869c3225",
+      "E3f62b2d85bba1477",
+      "E6b5003c64519d308",
+      "Ee9eb7c68a72f1c0b"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/FLASK/F-04.txt",
+    "prompt_hash": "36caec7f67cd2df62e2b5efce521fd59b0b772e4a03fb0e255aa58d935300097",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E385340d8869c3225",
+      "E3f62b2d85bba1477",
+      "E6b5003c64519d308",
+      "Ee9eb7c68a72f1c0b"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/FLASK/F-04.txt",
+    "prompt_hash": "bc23f146eb3fc163384bbb767ad2acc88f716ca1524bb70f92e5a476e9ef411c",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E6b5003c64519d308",
+      "Ee9eb7c68a72f1c0b"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/HTTPX/H-01.txt",
+    "prompt_hash": "c811033d4252cedd448e62bea433b1c7a92600b8aca1b7c77e35a5f6b0bcf58a",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5ad52a000a6484ec",
+      "E25afb2988eb3e207",
+      "E7fbdf94e683102c8",
+      "E0749e438480f607f"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/HTTPX/H-01.txt",
+    "prompt_hash": "42ccbd4de06fa6c75fc5cc76a2bce67a2fd59eb8578a1be41745bf697ec276c2",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5ad52a000a6484ec",
+      "E25afb2988eb3e207",
+      "E7fbdf94e683102c8",
+      "E0749e438480f607f"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/HTTPX/H-01.txt",
+    "prompt_hash": "c989928936430bcc56e68dad30dae6e86273e22c956eaa0dd7e75c0aa90d93ec",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E7fbdf94e683102c8"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/HTTPX/H-02.txt",
+    "prompt_hash": "3e749aa013155dc5698502bf85587188825f92b537ddc2c42b73c72684759f75",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Efc02b8354db550b5",
+      "E25afb2988eb3e207",
+      "E359d97216a2c1c6f",
+      "E8014435e19c2c7b3"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/HTTPX/H-02.txt",
+    "prompt_hash": "d2d40779be4a4929eef05b5f103bb53801caa42abb46c19cf8d20af043d83289",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Efc02b8354db550b5",
+      "E25afb2988eb3e207",
+      "E359d97216a2c1c6f",
+      "E8014435e19c2c7b3"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/HTTPX/H-02.txt",
+    "prompt_hash": "2848a87481bb40a8c41df8bff436bd9762fd366a609c03cc7c36eb50db97dc40",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E359d97216a2c1c6f"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/HTTPX/H-03.txt",
+    "prompt_hash": "7e5ed8e59623e879e2cfaac7759d29b67658eab650a981f269936de12fd3dc13",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5cd8e756d76a7fa6",
+      "Edfed0be0e2fdd643",
+      "Eff8914352fddba8c",
+      "E1135d52c40b06562"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/HTTPX/H-03.txt",
+    "prompt_hash": "84ce718f727890024fad7dfe17ebfbe7d18e8c125447938ea2ddb1af4c942918",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E5cd8e756d76a7fa6",
+      "Edfed0be0e2fdd643",
+      "Eff8914352fddba8c",
+      "E1135d52c40b06562"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/HTTPX/H-03.txt",
+    "prompt_hash": "eb8ee3d648a47bb297b1e631347938ec129dea3e051a527a2b7834487bfa90c2",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "Eff8914352fddba8c"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/HTTPX/H-04.txt",
+    "prompt_hash": "a94aa536b923718b1e8e1b77584e7754558b5460df3e779940301bf0d1fd6c13",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ed460c71dcfb47d6f",
+      "Ea2045766e92b48ad",
+      "E05ae1871d86402f6",
+      "Edcf63e27f337beae"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/HTTPX/H-04.txt",
+    "prompt_hash": "266c2acd5d69a9287519eeefcfa2006d2ff7bdda421bd0ef125d790d6a7cc488",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ed460c71dcfb47d6f",
+      "Ea2045766e92b48ad",
+      "E05ae1871d86402f6",
+      "Edcf63e27f337beae"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/HTTPX/H-04.txt",
+    "prompt_hash": "cb2cdb1a33b996cabb9b65cbb2b26c645672e275a44b424d8664339d2f6fccb6",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E05ae1871d86402f6",
+      "Edcf63e27f337beae"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/CHI/C-01.txt",
+    "prompt_hash": "2f08ddf898571c2c1196c93474158358919a15b81a371f93beb6c0e751016ee4",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E9d3cc85bae88b14c",
+      "E9ea42c920b124596",
+      "E31dddc235dec1d38",
+      "Ebf0490471fca7c52"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/CHI/C-01.txt",
+    "prompt_hash": "2f08ddf898571c2c1196c93474158358919a15b81a371f93beb6c0e751016ee4",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E9d3cc85bae88b14c",
+      "E9ea42c920b124596",
+      "E31dddc235dec1d38",
+      "Ebf0490471fca7c52"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/CHI/C-01.txt",
+    "prompt_hash": "2f08ddf898571c2c1196c93474158358919a15b81a371f93beb6c0e751016ee4",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E9d3cc85bae88b14c",
+      "E9ea42c920b124596",
+      "E31dddc235dec1d38",
+      "Ebf0490471fca7c52"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/CHI/C-02.txt",
+    "prompt_hash": "04f241218ef119e7a7ece1adfc4612af0eea722f9954df8614b97e6ceb76eccf",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1364fdf6f6b470d1",
+      "E649ca39b477abbef",
+      "Eccd3fa7486e4ae9c",
+      "Ed78351a180cf5321"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/CHI/C-02.txt",
+    "prompt_hash": "04f241218ef119e7a7ece1adfc4612af0eea722f9954df8614b97e6ceb76eccf",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1364fdf6f6b470d1",
+      "E649ca39b477abbef",
+      "Eccd3fa7486e4ae9c",
+      "Ed78351a180cf5321"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/CHI/C-02.txt",
+    "prompt_hash": "04f241218ef119e7a7ece1adfc4612af0eea722f9954df8614b97e6ceb76eccf",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1364fdf6f6b470d1",
+      "E649ca39b477abbef",
+      "Eccd3fa7486e4ae9c",
+      "Ed78351a180cf5321"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/CHI/C-03.txt",
+    "prompt_hash": "e5eedd687de1f0b7955bdec6edeb5ab51f5903270c7a71a0a39bde8ea0412b2d",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ec36489fe2d0c6559",
+      "E4492cb5017f12e41",
+      "Eba8fb0196f425521",
+      "Ea6b83328c822ce4e"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/CHI/C-03.txt",
+    "prompt_hash": "e5eedd687de1f0b7955bdec6edeb5ab51f5903270c7a71a0a39bde8ea0412b2d",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ec36489fe2d0c6559",
+      "E4492cb5017f12e41",
+      "Eba8fb0196f425521",
+      "Ea6b83328c822ce4e"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/CHI/C-03.txt",
+    "prompt_hash": "e5eedd687de1f0b7955bdec6edeb5ab51f5903270c7a71a0a39bde8ea0412b2d",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ec36489fe2d0c6559",
+      "E4492cb5017f12e41",
+      "Eba8fb0196f425521",
+      "Ea6b83328c822ce4e"
+    ]
+  },
+  {
+    "condition": "MATCHED_EVIDENCE",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/MATCHED_EVIDENCE/CHI/C-04.txt",
+    "prompt_hash": "66453ada8630e0abdd861eb19f0165ae085405b0a35d1774e50b23837a1effc6",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ebf0490471fca7c52",
+      "E1e62c4d424d5c041",
+      "Ede1e8191e0225701",
+      "Ed5916451f5eb1818"
+    ]
+  },
+  {
+    "condition": "EXPLICIT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/EXPLICIT_GRAPH/CHI/C-04.txt",
+    "prompt_hash": "66453ada8630e0abdd861eb19f0165ae085405b0a35d1774e50b23837a1effc6",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ebf0490471fca7c52",
+      "E1e62c4d424d5c041",
+      "Ede1e8191e0225701",
+      "Ed5916451f5eb1818"
+    ]
+  },
+  {
+    "condition": "REMOVE_IMPORTING_FILE",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/REMOVE_IMPORTING_FILE/CHI/C-04.txt",
+    "prompt_hash": "66453ada8630e0abdd861eb19f0165ae085405b0a35d1774e50b23837a1effc6",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "evidence-contract-v4",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "Ebf0490471fca7c52",
+      "E1e62c4d424d5c041",
+      "Ede1e8191e0225701",
+      "Ed5916451f5eb1818"
+    ]
+  }
+]

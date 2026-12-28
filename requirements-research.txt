@@ -1,0 +1,11 @@
+# Lightweight replay, static analysis and evaluation environment.
+# Does not install a model, GPU stack, transformer embeddings or OCR tools.
+numpy==2.5.5
+networkx==3.7
+packaging==26.3
+toml==0.10.2
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.1.3
+pytest==9.2.0
+krippendorff==0.9.0

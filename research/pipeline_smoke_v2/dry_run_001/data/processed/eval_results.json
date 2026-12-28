@@ -1,0 +1,16 @@
+{
+  "total_questions": 2,
+  "audit_trail_coverage": 1.0,
+  "question_faithfulness": {
+    "question_faithfulness": 1.0,
+    "faithful": 2,
+    "total": 2,
+    "unfaithful_ids": []
+  },
+  "evidence_precision": {
+    "evidence_precision": 1.0,
+    "verified": 2,
+    "total": 2,
+    "unverified_ids": []
+  }
+}

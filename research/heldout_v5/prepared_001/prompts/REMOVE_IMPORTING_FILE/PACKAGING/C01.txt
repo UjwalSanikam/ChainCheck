@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "Ec91354d69f036000",
+      "line_end": 288,
+      "line_start": 277,
+      "path": "src/packaging/specifiers.py",
+      "source_sha256": "089b4da6ca6264bbaeb0c57b4b0906cef8a349b33801491b17c769d85efc105e",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/specifiers.py",
+      "text": "                          # since versions can be enclosed in them.\n            )\n            |\n            (?:\n                # The (non)equality operators allow for wild card and local\n                # versions to be specified so we have to define these two\n                # operators separately to enable that.\n                (?:==|!=)            # Only match for equals and not equals\n\n                \\s*+\n                v?+\n                (?:[0-9]++!)?+          # epoch"
+    },
+    {
+      "id": "Ee88541d2c7f0a246",
+      "line_end": 730,
+      "line_start": 720,
+      "path": "src/packaging/markers.py",
+      "source_sha256": "747409a30bcd686f490c787d1dbf94cc887b20830115787c2d5a1d59bf2d52ff",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/markers.py",
+      "text": "        canonicalized and ``python_full_version`` is not repaired. The mapping\n        may come from :func:`prepare_environment` or be supplied by the caller.\n        If changing ``extra`` between evaluations, normalize its value with\n        :func:`packaging.utils.canonicalize_name` first.\n\n        :param environment: The environment to evaluate against, normally from\n            :func:`prepare_environment`.\n        :raises UndefinedComparison: If the marker uses a comparison on values\n            that are not valid versions per the :ref:`specification of version\n            specifiers <pypug:version-specifiers>`, or ``extra`` holds\n            something other than a string or a set, or a set of extras is used"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Packaging parses Python package versions and compares them against version specifiers."
+}
+Generate exactly one question.

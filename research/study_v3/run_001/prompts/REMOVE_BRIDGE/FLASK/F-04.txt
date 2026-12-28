@@ -1,0 +1,28 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        13,
+        24
+      ],
+      "path": "src/flask/json/tag.py",
+      "source_sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/tag.py",
+      "text": ".. autoclass:: JSONTag\n    :members:\n\nLet's see an example that adds support for\n:class:`~collections.OrderedDict`. Dicts don't have an order in JSON, so\nto handle this we will dump the items as a list of ``[key, value]``\npairs. Subclass :class:`JSONTag` and give it the new key ``' od'`` to\nidentify the type. The session serializer processes dicts first, so\ninsert the new tag at the front of the order since ``OrderedDict`` must\nbe processed before ``dict``.\n\n.. code-block:: python"
+    },
+    {
+      "id": "E2",
+      "lines": [
+        73,
+        84
+      ],
+      "path": "src/flask/helpers.py",
+      "source_sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py",
+      "text": "        Due to the following caveat, it is often safer to pass the data you\n        need as arguments to the generator, rather than relying on the context\n        objects.\n\n    More headers cannot be sent after the body has begun. Therefore, you must\n    make sure all headers are set before starting the response. In particular,\n    if the generator will access ``session``, be sure to do so in the view as\n    well so that the ``Vary: cookie`` header will be set. Do not modify the\n    session in the generator, as the ``Set-Cookie`` header will already be sent.\n\n    Use it as a decorator on a generator function:\n"
+    }
+  ],
+  "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents."
+}
+Generate exactly one question.

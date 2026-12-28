@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        85,
+        96
+      ],
+      "path": "httpx/_api.py",
+      "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+      "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+    },
+    {
+      "id": "E2",
+      "lines": [
+        121,
+        132
+      ],
+      "path": "README.md",
+      "source_sha256": "d58f476c1273c9c06c978467c6596620d3840ea8c99ba9d32300ab3286f0e0c3",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/README.md",
+      "text": "\n## Dependencies\n\nThe HTTPX project relies on these excellent libraries:\n\n* `httpcore` - The underlying transport implementation for `httpx`.\n  * `h11` - HTTP/1.1 support.\n* `certifi` - SSL certificates.\n* `idna` - Internationalized domain name support.\n* `sniffio` - Async library autodetection.\n\nAs well as these optional installs:"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        721,
+        732
+      ],
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "        cert: CertTypes | None = None,\n        trust_env: bool = True,\n        http1: bool = True,\n        http2: bool = False,\n        limits: Limits = DEFAULT_LIMITS,\n        transport: BaseTransport | None = None,\n    ) -> BaseTransport:\n        if transport is not None:\n            return transport\n\n        return HTTPTransport(\n            verify=verify,"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        49,
+        60
+      ],
+      "path": "httpx/_config.py",
+      "source_sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py",
+      "text": "            \"or `verify=ssl.create_default_context(capath=...)` instead.\"\n        )\n        warnings.warn(message, DeprecationWarning)\n        if os.path.isdir(verify):\n            return ssl.create_default_context(capath=verify)\n        return ssl.create_default_context(cafile=verify)\n    else:\n        ctx = verify\n\n    if cert:  # pragma: nocover\n        message = (\n            \"`cert=...` is deprecated. Use `verify=<ssl_context>` instead,\""
+    }
+  ],
+  "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it."
+}
+Generate exactly one question.

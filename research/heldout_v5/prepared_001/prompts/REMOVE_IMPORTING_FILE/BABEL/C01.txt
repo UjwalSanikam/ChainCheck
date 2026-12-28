@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E2e2a1bc21d7f0f10",
+      "line_end": 1066,
+      "line_start": 1055,
+      "path": "babel/numbers.py",
+      "source_sha256": "e65b3d47879ea1cf0ff1138a846c3e23ba115d42ab940f6a39c10660b064f493",
+      "source_url": "https://github.com/python-babel/babel/blob/aeca9fa259ad50e790b51a8475bfa415888932ee/babel/numbers.py",
+      "text": "    :param locale: the `Locale` object or locale identifier. Defaults to the system numeric locale.\n    :param decimal_quantization: Truncate and round high-precision numbers to\n                                 the format pattern. Defaults to `True`.\n    :param numbering_system: The numbering system used for formatting number symbols. Defaults to \"latn\".\n                             The special value \"default\" will use the default numbering system of the locale.\n    :raise `UnsupportedNumberingSystemError`: If the numbering system is not supported by the locale.\n    \"\"\"\n    locale = Locale.parse(locale or LC_NUMERIC)\n    if not format:\n        format = locale.scientific_formats[None]\n    pattern = parse_pattern(format)\n    return pattern.apply("
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Babel formats numeric values according to a selected locale."
+}
+Generate exactly one question.

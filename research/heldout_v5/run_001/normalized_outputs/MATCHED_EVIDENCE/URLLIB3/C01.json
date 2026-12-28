@@ -1,0 +1,3 @@
+{
+  "question": "How does urllib3 ensure that the same connection pool is reused for requests to the same host and port based on the provided code snippets?"
+}

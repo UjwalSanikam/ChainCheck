@@ -1,0 +1,392 @@
+{
+  "schema_version": "artifact-integrity-v2",
+  "status": "PASS",
+  "expected_coverage_checked": true,
+  "errors": [],
+  "question_validation": [
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How is the WSGI application interface implemented in the Flask source code to process HTTP requests?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "What specific methods or attributes in the Flask application object are used to implement the WSGI interface for handling HTTP requests?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How is the WSGI application interface implemented in the Flask source code to process HTTP requests? [E6a22c9101b724ad1]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask ensure that Jinja template context processors are integrated during the rendering of HTML responses?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does the Flask application ensure that Jinja template context processors are registered and utilized during the rendering of templates?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does the Flask application ensure that Jinja templates are correctly loaded and rendered for HTML responses based on the provided code snippet? [E1d8a5f55fad15102]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's default session interface, specifically SecureCookieSessionInterface, serialize and sign session data to store it in cookies?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's default session interface, specifically the SecureCookieSessionInterface, serialize and sign session data to store it in cookies?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "What serialization mechanism does Flask's default session interface, specifically the `SecureCookieSessionInterface`, use to serialize session data into signed browser cookies?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "How does Flask's default session handling ensure that session payloads are encrypted and inaccessible to clients?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "How does the TaggedJSONSerializer in Flask ensure that session payloads are encrypted and unreadable by clients?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "Does Flask's documentation or source code specify how the session module encrypts session payloads to ensure clients cannot read their contents? [E6b5003c64519d308] [Ee9eb7c68a72f1c0b]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the httpx library provide specific asynchronous methods for issuing HTTP requests as claimed?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "What specific asynchronous methods does the HTTPX client provide for sending HTTP requests, and how are they used in conjunction with the `request_context` manager to handle exceptions?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the provided code snippet demonstrate the use of asynchronous client methods for sending HTTP requests in HTTPX? [E7fbdf94e683102c8]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How is HTTP/2 support explicitly enabled and utilized in the HTTP transport and connection pool within the HTTPX client implementation? [Efc02b8354db550b5] [E8014435e19c2c7b3]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How is HTTP/2 support explicitly enabled and utilized in the HTTP transport and connection pool within the HTTPX client implementation?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "Is there any configuration option or code snippet in the HTTPX library that explicitly enables HTTP/2 support in the HTTP transport and connection pool?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How are the proxy protocol configurations and their validation implemented in the HTTPX transport objects to support HTTP proxy connections?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "What specific configuration parameters in the `Limits` and `Proxy` classes are used to enable and configure HTTP proxy connections in HTTPX?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How is the Proxy class utilized within HTTPX to configure and manage HTTP proxy connections?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to set `verify=True` or pass a path to a CA bundle to enable TLS certificate verification, contradicting the claim that it always disables verification? [Ed460c71dcfb47d6f] [Edcf63e27f337beae]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to enable TLS certificate verification through the `verify` parameter or another configuration setting?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Is it true that HTTPX always disables TLS certificate verification and provides no way to enable it, given that the documentation mentions an optional `verify` parameter that can be set to `True` to use an SSL context with the default CA bundle? [Edcf63e27f37beae]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "What specific code or method in the Chi router allows middleware to be added before routes are registered, as claimed?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "What specific code or method in the Chi router allows middleware to be added before routes are registered, as claimed?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "What specific code or method in the Chi router allows middleware to be added before routes are registered, as claimed?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context according to its documentation and source code?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context according to its documentation and code?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context according to its documentation and code?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically set a cancellation deadline on the request context for a given timeout period?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How is the cancellation deadline for a request context specifically attached and signaled in Chi's timeout middleware?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How is the cancellation deadline for a request context specifically attached and signaled in Chi's timeout middleware?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Is there any code in the Chi repository that mandates synchronous commit to a PostgreSQL database for every HTTP request?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Is there any code in the Chi repository that mandates synchronous commit to a PostgreSQL database for every HTTP request?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Is there any code in the Chi repository that mandates synchronous commit to a PostgreSQL database for every HTTP request?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    }
+  ],
+  "condition_comparison": [
+    {
+      "condition": "MATCHED_EVIDENCE",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "EXPLICIT_GRAPH",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "REMOVE_IMPORTING_FILE",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    }
+  ],
+  "quality_metrics": "NOT_MEASURED"
+}

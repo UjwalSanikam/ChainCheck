@@ -1,0 +1,59 @@
+{
+  "source_file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\synthetic_pitch.pdf",
+  "parsed_at": "2026-11-21T14:23:00.406970+00:00",
+  "total_pages": 1,
+  "pdf_metadata": {},
+  "extraction_method": "pdfplumber",
+  "full_text_preview": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.\n Our security architecture uses AES-256 encryption to protect stored data. \n Our system provides cryptographic hashing for authentication of data.",
+  "technical_claims": [
+    {
+      "claim_id": "claim_0001",
+      "page": 1,
+      "sentence": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "buzzwords": [
+        "military-grade",
+        "in-house"
+      ],
+      "numeric_assertions": [],
+      "entities": []
+    },
+    {
+      "claim_id": "claim_0002",
+      "page": 1,
+      "sentence": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "claim_type": "security",
+      "confidence": 0.25,
+      "buzzwords": [],
+      "numeric_assertions": [],
+      "entities": [
+        "AES-256"
+      ]
+    }
+  ],
+  "feature_assertions": [
+    {
+      "assertion_id": "assertion_0001",
+      "page": 1,
+      "raw_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "normalized": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary AES-256 / FIPS-140 encryption is implemented entirely internally-developed.",
+      "category": "security"
+    }
+  ],
+  "named_entities": [
+    "AES-256"
+  ],
+  "statistics": {
+    "pages_with_text": 1,
+    "total_sentences_scanned": 3,
+    "technical_claims_extracted": 2,
+    "feature_assertions_extracted": 1,
+    "unique_entities_found": 1,
+    "claims_by_type": {
+      "general": 1,
+      "security": 1
+    },
+    "extraction_method": "pdfplumber"
+  }
+}

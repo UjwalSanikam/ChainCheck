@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E6428c3a03cc12fe7",
+      "line_end": 1164,
+      "line_start": 1153,
+      "path": "boltons/iterutils.py",
+      "source_sha256": "9d57a994ab0cd728e94d35bfd94785ce2b4327b746005ca59d3cd753963b4be1",
+      "source_url": "https://github.com/mahmoud/boltons/blob/d31d821d56c8f7756af9c30a864077f2e5855321/boltons/iterutils.py",
+      "text": "def remap(\n        root,\n        visit=default_visit,\n        enter=default_enter,\n        exit=default_exit,\n        cache: bool = True,\n        **kwargs,\n):\n    \"\"\"The remap (\"recursive map\") function is used to traverse and\n    transform nested structures. Lists, tuples, sets, and dictionaries\n    are just a few of the data structures nested into heterogeneous\n    tree-like structures that are so common in programming."
+    },
+    {
+      "id": "Ee93d5520729e40a2",
+      "line_end": 53,
+      "line_start": 53,
+      "path": "boltons/iterutils.py",
+      "source_sha256": "9d57a994ab0cd728e94d35bfd94785ce2b4327b746005ca59d3cd753963b4be1",
+      "source_url": "https://github.com/mahmoud/boltons/blob/d31d821d56c8f7756af9c30a864077f2e5855321/boltons/iterutils.py",
+      "text": "    from .typeutils import make_sentinel"
+    },
+    {
+      "id": "E0478a2b6f1cc5073",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "boltons/typeutils.py",
+      "source_sha256": "41009f150ee60ca745c1d2b24a339d472159b4feb0b6ec8784f1997d0f93a290",
+      "source_url": "https://github.com/mahmoud/boltons/blob/d31d821d56c8f7756af9c30a864077f2e5855321/boltons/typeutils.py",
+      "text": "# LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n# DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n# THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n# (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n# OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n\"\"\"Python's built-in :mod:`functools` module builds several useful\nutilities on top of Python's first-class function support.\n``typeutils`` attempts to do the same for metaprogramming with types\nand instances.\n\"\"\"\nimport sys"
+    },
+    {
+      "id": "E23f5873eb7f3bb31",
+      "line_end": 1452,
+      "line_start": 1441,
+      "path": "boltons/iterutils.py",
+      "source_sha256": "9d57a994ab0cd728e94d35bfd94785ce2b4327b746005ca59d3cd753963b4be1",
+      "source_url": "https://github.com/mahmoud/boltons/blob/d31d821d56c8f7756af9c30a864077f2e5855321/boltons/iterutils.py",
+      "text": "    \"\"\"The :func:`research` function uses :func:`remap` to recurse over\n    any data nested in *root*, and find values which match a given\n    criterion, specified by the *query* callable.\n\n    Results are returned as a list of ``(path, value)`` pairs. The\n    paths are tuples in the same format accepted by\n    :func:`get_path`. This can be useful for comparing values nested\n    in two or more different structures.\n\n    Here's a simple example that finds all integers:\n\n    >>> root = {'a': {'b': 1, 'c': (2, 'd', 3)}, 'e': None}"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E6428c3a03cc12fe7",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E6428c3a03cc12fe7",
+      "proof": "Ee93d5520729e40a2",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E0478a2b6f1cc5073",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Boltons supports recursive transformation of nested data structures."
+}
+Generate exactly one question.

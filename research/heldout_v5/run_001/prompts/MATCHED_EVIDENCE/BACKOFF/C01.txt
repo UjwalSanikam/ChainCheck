@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E2caff536bb8839f3",
+      "line_end": 48,
+      "line_start": 37,
+      "path": "backoff/_decorator.py",
+      "source_sha256": "86073cdf274065588682c348899db33cbd5e299a95f071bcd057aed2ffeaf9a9",
+      "source_url": "https://github.com/litl/backoff/blob/d82b23c42d7a7e2402903e71e7a7f03014a00076/backoff/_decorator.py",
+      "text": "                 backoff_log_level: int = logging.INFO,\n                 giveup_log_level: int = logging.ERROR,\n                 **wait_gen_kwargs: Any) -> Callable[[_CallableT], _CallableT]:\n    \"\"\"Returns decorator for backoff and retry triggered by predicate.\n\n    Args:\n        wait_gen: A generator yielding successive wait times in\n            seconds.\n        predicate: A function which when called on the return value of\n            the target function will trigger backoff when considered\n            truthily. If not specified, the default behavior is to\n            backoff on falsey return values."
+    },
+    {
+      "id": "E329b218d04f07f53",
+      "line_end": 14,
+      "line_start": 14,
+      "path": "backoff/_decorator.py",
+      "source_sha256": "86073cdf274065588682c348899db33cbd5e299a95f071bcd057aed2ffeaf9a9",
+      "source_url": "https://github.com/litl/backoff/blob/d82b23c42d7a7e2402903e71e7a7f03014a00076/backoff/_decorator.py",
+      "text": "from backoff import _async, _sync"
+    },
+    {
+      "id": "E3c0324c3052f3834",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "backoff/__init__.py",
+      "source_sha256": "1d7a63746fbb68c6603fc79d9c31ec68cde71c19a5538e24b248958f97dbbe6b",
+      "source_url": "https://github.com/litl/backoff/blob/d82b23c42d7a7e2402903e71e7a7f03014a00076/backoff/__init__.py",
+      "text": "# coding:utf-8\n\"\"\"\nFunction decoration for backoff and retry\n\nThis module provides function decorators which can be used to wrap a\nfunction such that it will be retried until some condition is met. It\nis meant to be of use when accessing unreliable resources with the\npotential for intermittent failures i.e. network resources and external\nAPIs. Somewhat more generally, it may also be of use for dynamically\npolling resources for externally generated content.\n\nFor examples and full documentation see the README at"
+    },
+    {
+      "id": "Ea0a26f040022bc28",
+      "line_end": 222,
+      "line_start": 215,
+      "path": "backoff/_decorator.py",
+      "source_sha256": "86073cdf274065588682c348899db33cbd5e299a95f071bcd057aed2ffeaf9a9",
+      "source_url": "https://github.com/litl/backoff/blob/d82b23c42d7a7e2402903e71e7a7f03014a00076/backoff/_decorator.py",
+      "text": "            on_backoff=on_backoff,\n            on_giveup=on_giveup,\n            raise_on_giveup=raise_on_giveup,\n            wait_gen_kwargs=wait_gen_kwargs\n        )\n\n    # Return a function which decorates a target with a retry loop.\n    return decorate"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Backoff decorates function calls with retry behavior triggered by exceptions."
+}
+Generate exactly one question.

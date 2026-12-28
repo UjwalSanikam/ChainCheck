@@ -1,0 +1,3 @@
+{
+  "question": "How does the Paramiko library ensure that file transfers over SFTP maintain an active connection, particularly in scenarios where NAT traversal is required?"
+}

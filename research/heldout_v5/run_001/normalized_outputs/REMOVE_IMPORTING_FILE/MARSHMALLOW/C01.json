@@ -1,0 +1,3 @@
+{
+  "question": "How does the URL validator class in Marshmallow handle validation for schemes other than the default ones like http, https, ftp, and ftps?"
+}

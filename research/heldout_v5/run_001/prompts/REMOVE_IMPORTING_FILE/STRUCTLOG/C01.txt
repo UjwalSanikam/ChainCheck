@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E55de5224bcd5627f",
+      "line_end": 456,
+      "line_start": 445,
+      "path": "src/structlog/processors.py",
+      "source_sha256": "53690ce2d343dbe64cbb74dbdcc81a2f5a7d50bf9d98732068a09619341b1817",
+      "source_url": "https://github.com/hynek/structlog/blob/81779f0abe5942018c543e4a7cb047e92d2b5ad8/src/structlog/processors.py",
+      "text": "is analog to the one of the stdlib's logging.\n\n.. seealso::\n    :doc:`exceptions` for a broader explanation of *structlog*'s exception\n    features.\n\"\"\"\n\ndict_tracebacks: Final = ExceptionRenderer(ExceptionDictTransformer())\n\"\"\"\nReplace an ``exc_info`` field with an ``exception`` field containing structured\ntracebacks suitable for, e.g., JSON output.\n"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Structlog processes structured log events through configurable processors."
+}
+Generate exactly one question.

@@ -1,0 +1,8 @@
+{
+  "PACKAGING-C01": [
+    "src/packaging/specifiers.py",
+    "src/packaging/version.py",
+    "src/packaging/ranges.py",
+    "src/packaging/_ranges.py"
+  ]
+}

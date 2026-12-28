@@ -1,0 +1,13 @@
+case_id,claim_id,claim_text,repository_url,reviewer_name,support_status,source_spans_json,rationale
+FLASK,F-01,Flask exposes a WSGI application interface for processing HTTP requests.,https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e,,,,
+FLASK,F-02,Flask integrates Jinja templates when rendering HTML responses.,https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e,,,,
+FLASK,F-03,Flask's default session interface serializes session data into signed browser cookies.,https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e,,,,
+FLASK,F-04,Flask's default session cookies encrypt all session payloads so clients cannot read their contents.,https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e,,,,
+HTTPX,H-01,HTTPX offers asynchronous client methods for sending HTTP requests.,https://github.com/encode/httpx/tree/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016,,,,
+HTTPX,H-02,HTTPX can enable HTTP/2 in its HTTP transport and connection pool.,https://github.com/encode/httpx/tree/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016,,,,
+HTTPX,H-03,HTTPX supports HTTP proxy connections through configurable transport objects.,https://github.com/encode/httpx/tree/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016,,,,
+HTTPX,H-04,HTTPX always disables TLS certificate verification and provides no way to enable it.,https://github.com/encode/httpx/tree/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016,,,,
+CHI,C-01,Chi permits HTTP middleware to be added to its router before routes are registered.,https://github.com/go-chi/chi/tree/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d,,,,
+CHI,C-02,Chi exposes named URL parameters through request routing context.,https://github.com/go-chi/chi/tree/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d,,,,
+CHI,C-03,Chi's timeout middleware attaches a cancellation deadline to a request context.,https://github.com/go-chi/chi/tree/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d,,,,
+CHI,C-04,Every Chi HTTP request must be synchronously committed to a required PostgreSQL database.,https://github.com/go-chi/chi/tree/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d,,,,

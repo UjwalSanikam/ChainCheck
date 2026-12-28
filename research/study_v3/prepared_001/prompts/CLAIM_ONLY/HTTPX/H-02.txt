@@ -1,0 +1,5 @@
+{
+  "evidence": [],
+  "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool."
+}
+Generate exactly one question.

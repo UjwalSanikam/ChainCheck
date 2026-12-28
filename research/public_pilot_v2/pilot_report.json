@@ -1,0 +1,233 @@
+{
+  "schema_version": "public-pilot-report-v2",
+  "status": "FEASIBILITY_COMPLETED_QUALITY_PENDING",
+  "claim_units": 6,
+  "repository_units": 3,
+  "generated_instances": 18,
+  "generation_failures": 0,
+  "recorded_generation_seconds": 67.583,
+  "integrity": {
+    "schema_version": "artifact-integrity-v2",
+    "status": "PASS",
+    "expected_coverage_checked": true,
+    "errors": [],
+    "question_validation": [
+      {
+        "condition": "P0",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-01",
+        "valid": true,
+        "question": "How does Cosign ensure the security and integrity of the signing process when relying on an external certificate service and a transparency log?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-01",
+        "valid": true,
+        "question": "How does Cosign ensure the security and integrity of the signing process when using Fulcio for certificate authority and Rekor for the transparency log?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-01",
+        "valid": true,
+        "question": "How does Cosign ensure the integrity and authenticity of the external certificate service and transparency log used in identity-based keyless signing?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P0",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-02",
+        "valid": true,
+        "question": "Can you provide details on how Cosign ensures the security and integrity of hardware-backed signing and externally managed keys during the signing process?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-02",
+        "valid": true,
+        "question": "How does Cosign ensure the secure management and integration of externally managed keys with hardware-backed signing to prevent unauthorized access or misuse?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "COSIGN",
+        "claim_id": "P2-CS-02",
+        "valid": true,
+        "question": "How does Cosign ensure the security and integrity of externally managed keys when using hardware-backed signing, and what specific dependencies or libraries are utilized to support this functionality?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P0",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-01",
+        "valid": true,
+        "question": "Can you provide details on how Hydra implements the PKCE extension to ensure security for public OAuth clients?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-01",
+        "valid": true,
+        "question": "Can you provide a specific example or code snippet demonstrating how Hydra implements the PKCE extension in its OAuth public client support?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-01",
+        "valid": true,
+        "question": "How does Hydra implement and enforce the Proof Key for Code Exchange (PKCE) extension for OAuth public clients, and what specific dependencies or modules are utilized to support this feature?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P0",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-02",
+        "valid": true,
+        "question": "Can you provide details on how Hydra implements and manages JSON Web Key Sets in accordance with the JSON Web Key (JWK) specification?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-02",
+        "valid": true,
+        "question": "Can you provide specific details on how Hydra implements and manages JSON Web Key Sets (JWKS) in practice, beyond the mention in the README documentation?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "ORY_HYDRA",
+        "claim_id": "P2-OH-02",
+        "valid": true,
+        "question": "How does Hydra specifically implement and manage JSON Web Key Sets (JWKS) in its current version, and what are the underlying dependencies and libraries it uses for this functionality?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P0",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-01",
+        "valid": true,
+        "question": "How does Weaviate ensure the efficient querying and retrieval of data when storing both vector embeddings and ordinary data objects in the same system?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-01",
+        "valid": true,
+        "question": "How does Weaviate ensure the integrity and consistency of data when storing vector embeddings alongside ordinary data objects?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-01",
+        "valid": true,
+        "question": "How does Weaviate ensure the integrity and consistency of data when storing vector embeddings alongside ordinary data objects in the same storage system?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P0",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-02",
+        "valid": true,
+        "question": "Can you provide details on the specific gRPC services and data models that applications use to interact with Weaviate?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P1",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-02",
+        "valid": true,
+        "question": "Can you provide details on the specific gRPC services and methods available for applications to interact with Weaviate, including any required request and response message schemas?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      },
+      {
+        "condition": "P2",
+        "case_id": "WEAVIATE",
+        "claim_id": "P2-WV-02",
+        "valid": true,
+        "question": "How does Weaviate ensure the security and performance of its gRPC interface, given its extensive list of dependencies, some of which are known to have security vulnerabilities or performance overhead?",
+        "raw_matches_normalized": true,
+        "provenance_verified": true,
+        "errors": []
+      }
+    ],
+    "condition_comparison": [
+      {
+        "condition": "P0",
+        "expected": 6,
+        "observed": 6,
+        "valid_question_rate": 1.0,
+        "provenance_coverage": 1.0
+      },
+      {
+        "condition": "P1",
+        "expected": 6,
+        "observed": 6,
+        "valid_question_rate": 1.0,
+        "provenance_coverage": 1.0
+      },
+      {
+        "condition": "P2",
+        "expected": 6,
+        "observed": 6,
+        "valid_question_rate": 1.0,
+        "provenance_coverage": 1.0
+      }
+    ],
+    "quality_metrics": "NOT_MEASURED"
+  },
+  "human_quality_scores": "NOT_AVAILABLE",
+  "historical_experiment_reproduced": false,
+  "multi_hop_effectiveness_evaluated": false,
+  "assistant_qualitative_observations": [
+    {
+      "condition": "P2",
+      "case_id": "WEAVIATE",
+      "claim_id": "P2-WV-02",
+      "type": "UNSUPPORTED_VULNERABILITY_PREMISE",
+      "note": "The generated question asserts known vulnerabilities/performance overhead without a supplied vulnerability report or performance measurement. This is a qualitative assistant observation, not an independent human annotation or an error-rate estimate."
+    }
+  ]
+}

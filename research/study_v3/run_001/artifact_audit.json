@@ -1,0 +1,779 @@
+{
+  "schema_version": "artifact-integrity-v2",
+  "status": "FAIL",
+  "expected_coverage_checked": true,
+  "errors": [
+    "CLAIM_ONLY/CHI/C-04: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "CLAIM_ONLY/CHI/C-04: generation status is not SUCCESS"
+  ],
+  "question_validation": [
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How does Flask expose a WSGI application interface for processing HTTP requests, and can you provide an example or documentation that verifies this claim?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How does Flask ensure that a WSGI application interface is used for processing HTTP requests, based on the provided evidence [E1], [E2], [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How does the Flask application object implement the WSGI application interface as described in [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How does the Flask application object handle WSGI requests according to the provided documentation in [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How does Flask ensure that a WSGI application interface is used for processing HTTP requests, based on the provided evidence [E1], [E2], [E3], [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "FLASK",
+      "claim_id": "F-01",
+      "valid": true,
+      "question": "How is the WSGI application interface implemented in the Flask source code, specifically in the method described in [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask integrate Jinja templates when rendering HTML responses?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask ensure that Jinja templates are integrated during the rendering of HTML responses, given the provided excerpts? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask integrate Jinja templates specifically when rendering HTML responses, based on the provided code excerpts [E1], [E2], [E3], and [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask ensure that Jinja template context processors are integrated during the rendering of HTML responses, given the provided excerpts [E1], [E2], [E3], and [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does Flask ensure that Jinja templates are integrated during the rendering of HTML responses, given the provided excerpts? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "FLASK",
+      "claim_id": "F-02",
+      "valid": true,
+      "question": "How does the provided code in [E1] ensure that Jinja templates are integrated for rendering HTML responses in Flask?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's default session interface serialize and sign session data for storage in browser cookies?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's SecureCookieSessionInterface class ensure that session data is serialized into signed browser cookies? [E1], [E2]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's default session interface ensure that session data is serialized and signed before being stored in browser cookies, as shown in [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's default session interface, specifically the `SecureCookieSessionInterface`, ensure that session data is serialized into signed browser cookies? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "How does Flask's SecureCookieSessionInterface class ensure that session data is serialized into signed browser cookies? [E1], [E2]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "FLASK",
+      "claim_id": "F-03",
+      "valid": true,
+      "question": "What specific serialization and signing mechanisms does Flask's default session interface, as defined in [E1], use for session data stored in browser cookies?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "Does Flask's default session handling actually encrypt session cookies, or do they merely sign them to prevent tampering?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "How does Flask's default session handling ensure that session payloads are encrypted so that clients cannot read their contents?[E1]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "Does Flask's default session implementation in `SecureCookieSession` class actually encrypt session payloads, or does it merely sign them to ensure integrity and prevent tampering? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "How does Flask's default session handling ensure that session payloads are encrypted and inaccessible to clients, given the provided code excerpts?[E1]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "How does Flask's default session handling ensure that session payloads are encrypted so that clients cannot read their contents?[E1]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "FLASK",
+      "claim_id": "F-04",
+      "valid": true,
+      "question": "Does Flask's default session handling mechanism encrypt session payloads to prevent clients from reading their contents, or does it use another method for securing session data? [E1], [E2]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "How does HTTPX provide asynchronous client methods for sending HTTP requests, and what specific features or implementations support this capability?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the provided evidence from the HTTPX library documentation explicitly show the usage or definition of asynchronous client methods for sending HTTP requests? [E3]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "How is the asynchronous functionality of HTTPX implemented and used as described in the documentation and code excerpts [E1], [E2], [E3], [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the provided evidence demonstrate that HTTPX includes asynchronous client methods for sending HTTP requests, or does it only describe synchronous parameters and exceptions? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the provided evidence from the HTTPX library documentation explicitly show the usage or definition of asynchronous client methods for sending HTTP requests? [E3]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "HTTPX",
+      "claim_id": "H-01",
+      "valid": true,
+      "question": "Does the provided code excerpt [E1] demonstrate the initialization of exceptions related to HTTP requests in HTTPX, or is there evidence showing the implementation of asynchronous client methods for sending HTTP requests?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How can HTTPX enable HTTP/2 in its HTTP transport and connection pool, given the lack of specific configuration options or documentation provided [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How is HTTP/2 support specifically enabled and utilized within the HTTP transport and connection pool in HTTPX? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How does HTTPX enable HTTP/2 in its transport and connection pool settings according to its documentation and source code? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How is HTTP/2 support enabled and utilized in the HTTP transport and connection pool within the HTTPX client? [E1], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "How is HTTP/2 support specifically enabled and utilized within the HTTP transport and connection pool in HTTPX? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "HTTPX",
+      "claim_id": "H-02",
+      "valid": true,
+      "question": "Does the HTTPX library provide configuration options or methods to enable HTTP/2 specifically within its connection pool and transport layers, as mentioned in the unverified claim[E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How does HTTPX support configurable transport objects for HTTP proxy connections, and can you provide an example of this configuration?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How does HTTPX configure and validate the use of HTTP proxies through its transport objects, specifically regarding the supported proxy protocols and their implementation details? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How is HTTP proxy connection support implemented in HTTPX, specifically through which configurable transport objects as mentioned in the documentation and source code? [E1], [E2], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How does HTTPX configure and validate the protocol of a proxy connection in its transport objects, specifically for protocols like 'http', 'https', 'socks5', and 'socks5h'? [E1], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How does HTTPX configure and validate the use of HTTP proxies through its transport objects, specifically regarding the supported proxy protocols and their implementation details? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "HTTPX",
+      "claim_id": "H-03",
+      "valid": true,
+      "question": "How does the HTTPX library configure and utilize proxy settings through its transport objects, given the provided code snippet [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "How can HTTPX be configured to enable TLS certificate verification since the claim that it always disables it and provides no way to enable it seems contradictory to the possibility of secure connections [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to enable TLS certificate verification, contrary to the claim that it always disables it? [E2]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library always disable TLS certificate verification, or is there an option to enable it as suggested in the documentation [E1]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to enable TLS certificate verification, and if so, how is it configured based on the provided documentation [E1], [E2], [E3], [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to enable TLS certificate verification, contrary to the claim that it always disables it? [E2]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "HTTPX",
+      "claim_id": "H-04",
+      "valid": true,
+      "question": "Does the HTTPX library provide an option to enable TLS certificate verification through the `verify` parameter or any other means, contrary to the claim that it always disables verification[E1][E2]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi permit HTTP middleware to be added to its router before routes are registered?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi ensure that middleware is defined before routes are registered, as indicated by the panic message in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi's Router interface allow middleware to be added before routes are registered, as shown in the provided code excerpts [E1], [E2], and [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi ensure that middleware is defined before routes are registered, as indicated by the panic message in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi ensure that middleware is defined before routes are registered, as indicated by the panic message in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "CHI",
+      "claim_id": "C-01",
+      "valid": true,
+      "question": "How does Chi ensure that middleware is defined before routes are registered, as indicated by the panic message in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does Chi expose named URL parameters through the request routing context, and can you provide an example of this functionality in action?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context as described in the README.md [E1], [E2], and [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does Chi expose named URL parameters to HTTP handlers through the request context, as shown in [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context as described in the README.md [E1], [E2], and [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context as described in the README.md [E1], [E2], and [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "CHI",
+      "claim_id": "C-02",
+      "valid": true,
+      "question": "How does chi store and make named URL parameters accessible in the request context as described in the README.md [E1], [E2], and [E3]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware attach a cancellation deadline to a request context, and what specific functionality or code demonstrates this behavior?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "BM25",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically attach a cancellation deadline to a request context, as described in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically attach a cancellation deadline to a request context, and what is the exact behavior when the deadline is exceeded? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically attach a cancellation deadline to a request context, as described in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically attach a cancellation deadline to a request context, as described in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "CHI",
+      "claim_id": "C-03",
+      "valid": true,
+      "question": "How does Chi's timeout middleware specifically attach a cancellation deadline to a request context, as described in [E4]?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "CLAIM_ONLY",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": false,
+      "question": null,
+      "raw_matches_normalized": false,
+      "provenance_verified": false,
+      "errors": [
+        "invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+        "generation status is not SUCCESS"
+      ]
+    },
+    {
+      "condition": "BM25",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Does the Chi HTTP request handling framework include functionality that mandates synchronously committing every request to a required PostgreSQL database, and if so, where is this requirement specified in the provided code excerpts? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "MINILM",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Does the Chi HTTP router library explicitly require or mandate that every HTTP request must be synchronously committed to a PostgreSQL database, or is this a configuration or usage pattern that can vary based on the application's implementation? [E1], [E2], [E3], [E4]",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Does the Chi HTTP request handling framework include functionality that mandates synchronous database commits to a PostgreSQL database for every request, and if so, how is this requirement implemented and enforced?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "NO_GRAPH",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Does the Chi HTTP request handling framework include functionality that mandates synchronous database commits to a PostgreSQL database for every request, and if so, how is this requirement implemented and enforced?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "case_id": "CHI",
+      "claim_id": "C-04",
+      "valid": true,
+      "question": "Does the Chi HTTP request handling framework include functionality that mandates synchronous database commits to a PostgreSQL database for every request, and if so, how is this requirement implemented and enforced?",
+      "raw_matches_normalized": true,
+      "provenance_verified": true,
+      "errors": []
+    }
+  ],
+  "condition_comparison": [
+    {
+      "condition": "CLAIM_ONLY",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 0.9166666666666666,
+      "provenance_coverage": 0.9166666666666666
+    },
+    {
+      "condition": "BM25",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "MINILM",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "IMPORT_GRAPH",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "NO_GRAPH",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    },
+    {
+      "condition": "REMOVE_BRIDGE",
+      "expected": 12,
+      "observed": 12,
+      "valid_question_rate": 1.0,
+      "provenance_coverage": 1.0
+    }
+  ],
+  "quality_metrics": "NOT_MEASURED"
+}

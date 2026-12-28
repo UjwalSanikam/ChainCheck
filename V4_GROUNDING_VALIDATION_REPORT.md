@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-Claim→Code Grounding v4 is implemented as a separate multilingual static-evidence component. It does not replace v3, does not emit VERIFIED edges, does not read ground truth, and does not call Ollama. It successfully extracted and grounded conservative evidence for 14 of 20 claims across the six pinned repositories. ClickHouse remains 0/4 because its representative evidence is C++ and the current small v4 registry does not infer vectorized execution from `Block` alone; this is an intentional conservative miss, not a fabricated edge.
+Claim→Code Grounding v4 is implemented as a separate multilingual static-evidence component. It does not replace v3, does not emit VERIFIED edges, does not read ground truth, and does not call Ollama. The historical artifact audit reports 12 of 20 unique claims with conservative evidence, represented by 14 inferred edges across six pinned repositories. This corrects the original claim/edge count confusion; the excluded artifacts have not been independently reproduced in the current checkout. ClickHouse remains 0/4 because its representative evidence is C++ and the current small v4 registry does not infer vectorized execution from `Block` alone; this is an intentional conservative miss, not a fabricated edge.
 
 ## Test results
 
@@ -18,7 +18,7 @@ The final suite reports **64 passed, 0 failed**: the previous 58 tests plus 6 v4
 | HASHICORP_VAULT | 4 | 0 | 3 | 3 | 0 |
 | ORY_HYDRA | 3 | 0 | 2 | 3 | 0 |
 | WEAVIATE | 3 | 0 | 3 | 4 | 0 |
-| **Total** | **20** | **0** | **14** | **14** | **0** |
+| **Total** | **20** | **0** | **12** | **14** | **0** |
 
 Claim-level result: `CH-CLAIM-001/002/003/004` ungrounded; `CS-CLAIM-001/002` grounded and `CS-CLAIM-003` ungrounded; `FL-CLAIM-001/003` grounded and `FL-CLAIM-002` ungrounded; `VLT-CLAIM-001/002/003` grounded and `VLT-CLAIM-004` ungrounded; `OH-CLAIM-001/003` grounded and `OH-CLAIM-002` ungrounded; `WV-CLAIM-001/002/003` grounded.
 

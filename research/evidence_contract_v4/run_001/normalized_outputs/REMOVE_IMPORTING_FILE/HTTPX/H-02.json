@@ -1,0 +1,3 @@
+{
+  "question": "Is there any configuration option or code snippet in the HTTPX library that explicitly enables HTTP/2 support in the HTTP transport and connection pool?"
+}

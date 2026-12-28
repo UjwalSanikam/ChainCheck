@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E77e381460e08cbea",
+      "line_end": 252,
+      "line_start": 241,
+      "path": "tqdm/std.py",
+      "source_sha256": "dd76d965de52c590819dec376644220cb35dc4831e40efb4c30944884fc57d86",
+      "source_url": "https://github.com/tqdm/tqdm/blob/9cf5a12b1f955468a17f0ba3c59092b23e4258ac/tqdm/std.py",
+      "text": "\nclass tqdm(Comparable):\n    \"\"\"\n    Decorate an iterable object, returning an iterator which acts exactly\n    like the original iterable, but prints a dynamically updating\n    progress bar every time a value is requested.\n\n    Parameters\n    ----------\n    iterable  : iterable, optional\n        Iterable to decorate with a progress bar.\n        Leave blank to manually manage the updates."
+    },
+    {
+      "id": "E11134a54f866133e",
+      "line_end": 23,
+      "line_start": 20,
+      "path": "tqdm/std.py",
+      "source_sha256": "dd76d965de52c590819dec376644220cb35dc4831e40efb4c30944884fc57d86",
+      "source_url": "https://github.com/tqdm/tqdm/blob/9cf5a12b1f955468a17f0ba3c59092b23e4258ac/tqdm/std.py",
+      "text": "from .utils import (\n    CallbackIOWrapper, Comparable, DisableOnWriteError, FormatReplace, SimpleTextIOWrapper,\n    _is_ascii, _screen_shape_wrapper, _supports_unicode, _term_move_up, disp_len, disp_trim,\n    envwrap)"
+    },
+    {
+      "id": "E9677ba45b0565b7f",
+      "line_end": 228,
+      "line_start": 217,
+      "path": "tqdm/utils.py",
+      "source_sha256": "a3f7f4577d87ff0ae7d179919e8de3f6927dc65a79c4bd1f1d3de0b6a2fe939f",
+      "source_url": "https://github.com/tqdm/tqdm/blob/9cf5a12b1f955468a17f0ba3c59092b23e4258ac/tqdm/utils.py",
+      "text": "        if method == \"write\":\n            @wraps(func)\n            def write(data, *args, **kwargs):\n                res = func(data, *args, **kwargs)\n                callback(len(data))\n                return res\n            self.wrapper_setattr('write', write)\n        elif method == \"read\":\n            @wraps(func)\n            def read(*args, **kwargs):\n                data = func(*args, **kwargs)\n                callback(len(data))"
+    },
+    {
+      "id": "E234d7f99ef068b14",
+      "line_end": 72,
+      "line_start": 61,
+      "path": "tqdm/contrib/itertools.py",
+      "source_sha256": "300f7e26f6f74e8b1ea69227bdebf6885e1ba2437b190cb84382e08d4c98740e",
+      "source_url": "https://github.com/tqdm/tqdm/blob/9cf5a12b1f955468a17f0ba3c59092b23e4258ac/tqdm/contrib/itertools.py",
+      "text": "                total = 0\n            else:\n                total = math.comb(n, r)\n    return tqdm_class(itertools.combinations(iterable, r), total=total, **kwargs)\n\n\ndef combinations_with_replacement(iterable, r, total=None, tqdm_class=tqdm_auto, **kwargs):\n    \"\"\"Equivalent of `itertools.combinations_with_replacement`.\"\"\"\n    if total is None:\n        try:\n            n = len(iterable)\n        except (TypeError, AttributeError):"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Tqdm wraps iterable processing with progress reporting."
+}
+Generate exactly one question.

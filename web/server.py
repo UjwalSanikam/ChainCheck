@@ -30,7 +30,6 @@ from demo.artifact_adapter import (
     raw_artifact,
 )
 
-
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 DATA_DIR = PROJECT_ROOT / "data"
 PROCESSED_DIR = DATA_DIR / "processed"
@@ -137,8 +136,14 @@ class LiveJob(PipelineJob):
     def snapshot(self) -> dict:
         data = super().snapshot()
         with self.lock:
-            data.update({"run_id": self.run_id, "changed_files": sorted(self.changed_files),
-                         "result": self.result, "error": self.error})
+            data.update(
+                {
+                    "run_id": self.run_id,
+                    "changed_files": sorted(self.changed_files),
+                    "result": self.result,
+                    "error": self.error,
+                }
+            )
         return data
 
     def start_live(self, command: list[str]) -> bool:
@@ -147,8 +152,7 @@ class LiveJob(PipelineJob):
                 return False
             self.run_id = uuid.uuid4().hex[:12]
             self.started_files = {
-                p.name: p.stat().st_mtime_ns
-                for p in PROCESSED_DIR.glob("*.json")
+                p.name: p.stat().st_mtime_ns for p in PROCESSED_DIR.glob("*.json")
             }
             self.changed_files = set()
             self.result = None
@@ -160,7 +164,8 @@ class LiveJob(PipelineJob):
         with self.lock:
             if self.returncode == 0:
                 self.changed_files = {
-                    p.name for p in PROCESSED_DIR.glob("*.json")
+                    p.name
+                    for p in PROCESSED_DIR.glob("*.json")
                     if p.stat().st_mtime_ns > self.started_files.get(p.name, 0)
                 }
                 try:
@@ -229,10 +234,11 @@ def _processed_summary() -> dict:
 
 def _default_inputs() -> dict:
     pitch_files = sorted((DATA_DIR / "raw" / "pitch_decks").glob("*.pdf"))
-    repo_dirs = [
-        p for p in sorted((DATA_DIR / "raw" / "repositories").iterdir())
-        if p.is_dir()
-    ] if (DATA_DIR / "raw" / "repositories").exists() else []
+    repo_dirs = (
+        [p for p in sorted((DATA_DIR / "raw" / "repositories").iterdir()) if p.is_dir()]
+        if (DATA_DIR / "raw" / "repositories").exists()
+        else []
+    )
     return {
         "pitch": str(pitch_files[0]) if pitch_files else "",
         "repo": str(repo_dirs[0]) if repo_dirs else str(PROJECT_ROOT),
@@ -276,11 +282,7 @@ def _ollama_models(timeout: float = 1.0) -> list[str]:
             data = json.loads(response.read().decode("utf-8"))
     except (OSError, urllib.error.URLError, json.JSONDecodeError):
         return []
-    return [
-        item.get("name", "")
-        for item in data.get("models", [])
-        if item.get("name")
-    ]
+    return [item.get("name", "") for item in data.get("models", []) if item.get("name")]
 
 
 def _build_pipeline_command(payload: dict) -> list[str]:
@@ -356,15 +358,31 @@ def _validate_live_payload(payload: dict) -> tuple[dict | None, list[str]]:
             )
     if errors:
         return None, errors
-    return {"pitch": str(pitch), "repo": str(repo), "patents": str(patents),
-            "provider": provider, "model": model,
-            "dry_run": bool(payload.get("dry_run", False))}, errors
+    return {
+        "pitch": str(pitch),
+        "repo": str(repo),
+        "patents": str(patents),
+        "provider": provider,
+        "model": model,
+        "dry_run": bool(payload.get("dry_run", False)),
+    }, errors
 
 
 def _build_live_command(payload: dict) -> list[str]:
-    command = [str(PYTHON_EXECUTABLE), "pipeline.py", "--pitch", payload["pitch"],
-               "--repo", payload["repo"], "--patents", payload["patents"],
-               "--provider", payload["provider"], "--model", payload["model"]]
+    command = [
+        str(PYTHON_EXECUTABLE),
+        "pipeline.py",
+        "--pitch",
+        payload["pitch"],
+        "--repo",
+        payload["repo"],
+        "--patents",
+        payload["patents"],
+        "--provider",
+        payload["provider"],
+        "--model",
+        payload["model"],
+    ]
     if payload.get("dry_run"):
         command.append("--dry-run")
     return command
@@ -385,6 +403,9 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def _send_file(self, path: Path) -> None:
+        if not path.resolve().is_relative_to(STATIC_DIR.resolve()):
+            self.send_error(403)
+            return
         if not path.exists() or not path.is_file():
             self.send_error(404)
             return
@@ -410,20 +431,49 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/developer":
             self._send_file(STATIC_DIR / "developer.html")
             return
+        if path == "/evidence":
+            self._send_file(STATIC_DIR / "evidence.html")
+            return
+        if path == "/api/reliability":
+            report = PROJECT_ROOT / "research/reliability_v6/run_003/validation_report.json"
+            self._send_json(
+                _read_json(report)
+                if report.is_file()
+                else {
+                    "rows": [],
+                    "counts": {},
+                    "status": "Run the v6 validator to prepare evidence",
+                }
+            )
+            return
+        if path == "/api/reliability/benchmark":
+            self._send_json(
+                _read_json(
+                    PROJECT_ROOT / "research/reliability_v6/run_003/hard_negative_benchmark.json"
+                )
+            )
+            return
+        if path == "/api/reliability/changes":
+            self._send_json(
+                _read_json(PROJECT_ROOT / "research/reliability_v6/change_tracking/changes.json")
+            )
+            return
         if path.startswith("/static/"):
             self._send_file(STATIC_DIR / path.removeprefix("/static/"))
             return
         if path == "/api/project":
-            self._send_json({
-                "root": str(PROJECT_ROOT),
-                "runtime": _runtime_info(),
-                "defaults": _default_inputs(),
-                "summary": _processed_summary(),
-                "artifacts": {
-                    key: {"file": filename, **_file_info(PROCESSED_DIR / filename)}
-                    for key, filename in ARTIFACTS.items()
-                },
-            })
+            self._send_json(
+                {
+                    "root": str(PROJECT_ROOT),
+                    "runtime": _runtime_info(),
+                    "defaults": _default_inputs(),
+                    "summary": _processed_summary(),
+                    "artifacts": {
+                        key: {"file": filename, **_file_info(PROCESSED_DIR / filename)}
+                        for key, filename in ARTIFACTS.items()
+                    },
+                }
+            )
             return
         if path == "/api/job":
             self._send_json(JOB.snapshot())
@@ -443,11 +493,13 @@ class Handler(BaseHTTPRequestHandler):
             questions = _read_json(PROCESSED_DIR / "questions.json")
             templates = _read_json(PROCESSED_DIR / "due_diligence_questions.json")
             risks = _read_json(PROCESSED_DIR / "vc_risk_report.json")
-            self._send_json({
-                "questions": questions.get("questions", []),
-                "template_questions": templates.get("questions", []),
-                "risks": risks.get("identified_risks", []),
-            })
+            self._send_json(
+                {
+                    "questions": questions.get("questions", []),
+                    "template_questions": templates.get("questions", []),
+                    "risks": risks.get("identified_risks", []),
+                }
+            )
             return
         if path == "/api/demo":
             try:
@@ -473,12 +525,51 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urlparse(self.path)
-        length = int(self.headers.get("Content-Length", "0"))
-        raw = self.rfile.read(length).decode("utf-8") if length else "{}"
         try:
+            length = int(self.headers.get("Content-Length", "0"))
+            if length < 0:
+                raise ValueError("Invalid content length")
+            if parsed.path == "/api/claims/verify" and length > 65536:
+                self._send_json({"error": "Claim request exceeds 64 KB"}, status=413)
+                return
+            raw = self.rfile.read(length).decode("utf-8") if length else "{}"
             payload = json.loads(raw or "{}")
-        except json.JSONDecodeError:
+        except (ValueError, RecursionError):
             self._send_json({"error": "Invalid JSON body"}, status=400)
+            return
+
+        if parsed.path == "/api/claims/verify":
+            from src.claim_verification import repository_path, verify
+
+            try:
+                repo = payload.get("repository", ".")
+                root = PROJECT_ROOT.resolve()
+                repository = root
+                if repo != ".":
+                    repository = (root / repository_path(repo)).resolve()
+                    if not repository.is_relative_to(root / "data" / "raw"):
+                        raise ValueError("Choose the project repository or a checkout in data/raw.")
+                if not (repository / ".git").exists():
+                    raise ValueError("The selected directory is not a Git checkout.")
+                self._send_json(verify(repository, payload["claim"]))
+            except (KeyError, TypeError, ValueError, AttributeError) as exc:
+                self._send_json({"error": str(exc)}, status=400)
+            return
+
+        if parsed.path == "/api/reliability/validate":
+            from src.reliability_v6 import gate
+
+            try:
+                sources = {
+                    key: {"raw": value["text"].encode("utf-8")}
+                    for key, value in payload["sources"].items()
+                }
+                result = gate(payload["packet"], payload["question"], sources)
+                self._send_json(result)
+            except (KeyError, TypeError, ValueError, AttributeError) as exc:
+                self._send_json(
+                    {"error": "Invalid evidence validation input", "detail": str(exc)}, status=400
+                )
             return
 
         if parsed.path == "/api/run":
@@ -502,8 +593,14 @@ class Handler(BaseHTTPRequestHandler):
             if not LIVE_JOB.start_live(command):
                 self._send_json({"error": "Live analysis is already running."}, status=409)
                 return
-            self._send_json({"started": True, "run_id": LIVE_JOB.run_id,
-                             "provider": normalized["provider"], "model": normalized["model"]})
+            self._send_json(
+                {
+                    "started": True,
+                    "run_id": LIVE_JOB.run_id,
+                    "provider": normalized["provider"],
+                    "model": normalized["model"],
+                }
+            )
             return
 
         self.send_error(404)

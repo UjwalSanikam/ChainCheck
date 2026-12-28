@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "Ec07ff4d484bc4acc",
+      "line_end": 132,
+      "line_start": 121,
+      "path": "fasteners/process_lock.py",
+      "source_sha256": "24b4c39aa30ca3146250638bd2a0ba4dbf76c611d5d741598c91b4f2c181bbb1",
+      "source_url": "https://github.com/harlowja/fasteners/blob/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0/fasteners/process_lock.py",
+      "text": "        \"\"\"Attempt to acquire the lock.\n\n        Args:\n            blocking:\n                Whether to wait to try to acquire the lock.\n            delay:\n                When `blocking`, starting delay as well as the delay increment\n                (in seconds).\n            max_delay:\n                When `blocking` the maximum delay in between attempts to\n                acquire (in seconds).\n            timeout:"
+    },
+    {
+      "id": "Ebba6e096ece4a4f1",
+      "line_end": 30,
+      "line_start": 30,
+      "path": "fasteners/process_lock.py",
+      "source_sha256": "24b4c39aa30ca3146250638bd2a0ba4dbf76c611d5d741598c91b4f2c181bbb1",
+      "source_url": "https://github.com/harlowja/fasteners/blob/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0/fasteners/process_lock.py",
+      "text": "from fasteners import _utils"
+    },
+    {
+      "id": "E2058bdee38d4b72c",
+      "line_end": 60,
+      "line_start": 49,
+      "path": "fasteners/_utils.py",
+      "source_sha256": "20d1724fa6465a80bbf950893758aae1432e1d457913b786986994c3607f659f",
+      "source_url": "https://github.com/harlowja/fasteners/blob/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0/fasteners/_utils.py",
+      "text": "\nclass LockStack(object):\n    \"\"\"Simple lock stack to get and release many locks.\n\n    An instance of this should **not** be used by many threads at the\n    same time, as the stack that is maintained will be corrupted and\n    invalid if that is attempted.\n    \"\"\"\n\n    def __init__(self, logger=None):\n        self._stack = []\n        self._logger = pick_first_not_none(logger, LOG)"
+    },
+    {
+      "id": "E153ae2741c8bc173",
+      "line_end": 312,
+      "line_start": 301,
+      "path": "fasteners/process_lock.py",
+      "source_sha256": "24b4c39aa30ca3146250638bd2a0ba4dbf76c611d5d741598c91b4f2c181bbb1",
+      "source_url": "https://github.com/harlowja/fasteners/blob/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0/fasteners/process_lock.py",
+      "text": "                Whether to wait to try to acquire the lock.\n            delay:\n                When `blocking`, starting delay as well as the delay increment\n                (in seconds).\n            max_delay:\n                When `blocking` the maximum delay in between attempts to\n                acquire (in seconds).\n            timeout:\n                When `blocking`, maximal waiting time (in seconds).\n\n        Returns:\n            whether or not the acquisition succeeded"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Fasteners provides interprocess locks to coordinate access between processes."
+}
+Generate exactly one question.

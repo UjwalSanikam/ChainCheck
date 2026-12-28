@@ -1,0 +1,441 @@
+{
+  "study_id": "repository-heldout-v5",
+  "status": "PROSPECTIVE_PROJECT_HELDOUT_NOT_EXTERNALLY_PREREGISTERED",
+  "selection": "Fixed purposive list of 34 Python repositories, one capability hypothesis each; no replacement based on retrieval, paths or generated output. Frozen before acquisition. No source code execution.",
+  "claim_origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+  "development_repositories": [
+    "pallets/flask",
+    "encode/httpx",
+    "go-chi/chi",
+    "ClickHouse/ClickHouse",
+    "weaviate/weaviate",
+    "sigstore/cosign",
+    "formancehq/ledger",
+    "ory/hydra",
+    "hashicorp/vault",
+    "open-webui/open-webui"
+  ],
+  "conditions": [
+    "MATCHED_EVIDENCE",
+    "EXPLICIT_GRAPH",
+    "REMOVE_IMPORTING_FILE"
+  ],
+  "primary_comparison": "EXPLICIT_GRAPH minus MATCHED_EVIDENCE",
+  "primary_outcome": "Independent human usefulness; not measured by this automated run",
+  "automated_outcomes": [
+    "request completion",
+    "format validity",
+    "artifact provenance",
+    "source-span integrity",
+    "citation-ID resolution",
+    "candidate import-path coverage"
+  ],
+  "sample_size": {
+    "repositories": 34,
+    "claims_per_repository": 1,
+    "model_calls": 102,
+    "unit": "repository, not generation",
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "planning_mean_difference": 0.5,
+    "assumed_sd_paired_repository_difference": 1.0,
+    "justification": "Normal paired-mean approximation gives 32 repositories; 34 allows a small-sample margin. Assumed effect and SD are planning assumptions, not estimates. Actual human-outcome power is unverified until independent ratings. Purposive sampling limits population inference regardless of n."
+  },
+  "retrieval": {
+    "lines_per_chunk": 12,
+    "max_chunk_characters": 800,
+    "max_evidence_items": 4,
+    "max_context_characters": 6000,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "graph_seed_candidates": 2,
+    "method": "Frozen BM25 graph-context selector; dense retrieval is not part of this matched-evidence experiment"
+  },
+  "generation": {
+    "model": "qwen2.5:14b",
+    "expected_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "seed": 20261121,
+    "max_tokens": 256,
+    "num_ctx": 8192,
+    "retry_policy": "none",
+    "questions_per_claim_condition": 1
+  },
+  "repositories": [
+    {
+      "case_id": "ATTRS",
+      "repository": "python-attrs/attrs",
+      "prefixes": [
+        "src/attr/",
+        "src/attrs/"
+      ],
+      "claim": "Attrs generates initialization methods for Python classes from declared attributes.",
+      "commit": "2a1fb86d44816afcc60e86d57956ce3604820326",
+      "checkout": "data/raw/heldout_v5/ATTRS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "DACITE",
+      "repository": "konradhalas/dacite",
+      "prefixes": [
+        "dacite/"
+      ],
+      "claim": "Dacite constructs Python dataclass instances from dictionary data.",
+      "commit": "9898ccbb783e7e6a35ae165e7deb9fa84edfe21c",
+      "checkout": "data/raw/heldout_v5/DACITE",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "PYDANTIC",
+      "repository": "pydantic/pydantic",
+      "prefixes": [
+        "pydantic/"
+      ],
+      "claim": "Pydantic validates input data against declared Python type annotations.",
+      "commit": "1aaef01805ae0bc436954a4e863cc0b64a827193",
+      "checkout": "data/raw/heldout_v5/PYDANTIC",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "MARSHMALLOW",
+      "repository": "marshmallow-code/marshmallow",
+      "prefixes": [
+        "src/marshmallow/"
+      ],
+      "claim": "Marshmallow schemas serialize objects and validate deserialized input.",
+      "commit": "f268f0c4d12c4edb43743ca5703eed7954320245",
+      "checkout": "data/raw/heldout_v5/MARSHMALLOW",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "DATEUTIL",
+      "repository": "dateutil/dateutil",
+      "prefixes": [
+        "src/dateutil/"
+      ],
+      "claim": "Dateutil parses date and time strings into Python datetime values.",
+      "commit": "261e2913961865300032cf30df1d59f4f0ff6f1a",
+      "checkout": "data/raw/heldout_v5/DATEUTIL",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "ARROW",
+      "repository": "arrow-py/arrow",
+      "prefixes": [
+        "arrow/"
+      ],
+      "claim": "Arrow supports shifting date and time values by relative time intervals.",
+      "commit": "2224255c4acc594d734cef0bbc83360452a67983",
+      "checkout": "data/raw/heldout_v5/ARROW",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "PENDULUM",
+      "repository": "python-pendulum/pendulum",
+      "prefixes": [
+        "src/pendulum/"
+      ],
+      "claim": "Pendulum provides timezone-aware datetime operations.",
+      "commit": "e06dacedc4cdea90fa1286b3965d180ab94cf251",
+      "checkout": "data/raw/heldout_v5/PENDULUM",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "BABEL",
+      "repository": "python-babel/babel",
+      "prefixes": [
+        "babel/"
+      ],
+      "claim": "Babel formats numeric values according to a selected locale.",
+      "commit": "aeca9fa259ad50e790b51a8475bfa415888932ee",
+      "checkout": "data/raw/heldout_v5/BABEL",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "PACKAGING",
+      "repository": "pypa/packaging",
+      "prefixes": [
+        "src/packaging/"
+      ],
+      "claim": "Packaging parses Python package versions and compares them against version specifiers.",
+      "commit": "3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a",
+      "checkout": "data/raw/heldout_v5/PACKAGING",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "PLATFORMDIRS",
+      "repository": "tox-dev/platformdirs",
+      "prefixes": [
+        "src/platformdirs/"
+      ],
+      "claim": "Platformdirs resolves platform-specific user application data directories.",
+      "commit": "0eb91ada2febafcddab5ecd99ece8b7b5a4baf1f",
+      "checkout": "data/raw/heldout_v5/PLATFORMDIRS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "FASTENERS",
+      "repository": "harlowja/fasteners",
+      "prefixes": [
+        "fasteners/"
+      ],
+      "claim": "Fasteners provides interprocess locks to coordinate access between processes.",
+      "commit": "2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0",
+      "checkout": "data/raw/heldout_v5/FASTENERS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "CACHETOOLS",
+      "repository": "tkem/cachetools",
+      "prefixes": [
+        "src/cachetools/"
+      ],
+      "claim": "Cachetools provides a cache whose items expire after a time-to-live interval.",
+      "commit": "c5de5137153b301933922e47bc70b598970e0627",
+      "checkout": "data/raw/heldout_v5/CACHETOOLS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "TENACITY",
+      "repository": "jd/tenacity",
+      "prefixes": [
+        "tenacity/"
+      ],
+      "claim": "Tenacity retries function calls with configurable stop and wait policies.",
+      "commit": "aac059c906170ee7b6ce1aa086a226f3aded5c99",
+      "checkout": "data/raw/heldout_v5/TENACITY",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "BACKOFF",
+      "repository": "litl/backoff",
+      "prefixes": [
+        "backoff/"
+      ],
+      "claim": "Backoff decorates function calls with retry behavior triggered by exceptions.",
+      "commit": "d82b23c42d7a7e2402903e71e7a7f03014a00076",
+      "checkout": "data/raw/heldout_v5/BACKOFF",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "MORE_ITERTOOLS",
+      "repository": "more-itertools/more-itertools",
+      "prefixes": [
+        "more_itertools/"
+      ],
+      "claim": "More-itertools divides iterable inputs into consecutive chunks.",
+      "commit": "e3f79f4fde5f7c107f70a20730b17240a05ba99b",
+      "checkout": "data/raw/heldout_v5/MORE_ITERTOOLS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "BOLTONS",
+      "repository": "mahmoud/boltons",
+      "prefixes": [
+        "boltons/"
+      ],
+      "claim": "Boltons supports recursive transformation of nested data structures.",
+      "commit": "d31d821d56c8f7756af9c30a864077f2e5855321",
+      "checkout": "data/raw/heldout_v5/BOLTONS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "TOOLZ",
+      "repository": "pytoolz/toolz",
+      "prefixes": [
+        "toolz/"
+      ],
+      "claim": "Toolz supports composing multiple functions into a processing pipeline.",
+      "commit": "451af60dec590a6010e2babdbf391ea8f815122f",
+      "checkout": "data/raw/heldout_v5/TOOLZ",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "TQDM",
+      "repository": "tqdm/tqdm",
+      "prefixes": [
+        "tqdm/"
+      ],
+      "claim": "Tqdm wraps iterable processing with progress reporting.",
+      "commit": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+      "checkout": "data/raw/heldout_v5/TQDM",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "RICH",
+      "repository": "Textualize/rich",
+      "prefixes": [
+        "rich/"
+      ],
+      "claim": "Rich renders tabular data in a terminal console.",
+      "commit": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+      "checkout": "data/raw/heldout_v5/RICH",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "LOGURU",
+      "repository": "Delgan/loguru",
+      "prefixes": [
+        "loguru/"
+      ],
+      "claim": "Loguru routes logged messages to configurable output sinks.",
+      "commit": "2072dd03ed4cc43aa820adab9d434019552771dd",
+      "checkout": "data/raw/heldout_v5/LOGURU",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "STRUCTLOG",
+      "repository": "hynek/structlog",
+      "prefixes": [
+        "src/structlog/"
+      ],
+      "claim": "Structlog processes structured log events through configurable processors.",
+      "commit": "81779f0abe5942018c543e4a7cb047e92d2b5ad8",
+      "checkout": "data/raw/heldout_v5/STRUCTLOG",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "COLORAMA",
+      "repository": "tartley/colorama",
+      "prefixes": [
+        "colorama/"
+      ],
+      "claim": "Colorama adapts ANSI terminal escape sequences for Windows console output.",
+      "commit": "841634ed2a0da5d5ac2d867db533da8131266cb2",
+      "checkout": "data/raw/heldout_v5/COLORAMA",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "REQUESTS",
+      "repository": "psf/requests",
+      "prefixes": [
+        "src/requests/"
+      ],
+      "claim": "Requests maintains cookies across HTTP requests through a session object.",
+      "commit": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+      "checkout": "data/raw/heldout_v5/REQUESTS",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "URLLIB3",
+      "repository": "urllib3/urllib3",
+      "prefixes": [
+        "src/urllib3/"
+      ],
+      "claim": "Urllib3 reuses HTTP connections through connection pools.",
+      "commit": "d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d",
+      "checkout": "data/raw/heldout_v5/URLLIB3",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "AIOHTTP",
+      "repository": "aio-libs/aiohttp",
+      "prefixes": [
+        "aiohttp/"
+      ],
+      "claim": "Aiohttp supports asynchronous HTTP client requests.",
+      "commit": "b60c6125c1039152013aa130ab4c2005ba52ccd1",
+      "checkout": "data/raw/heldout_v5/AIOHTTP",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "TORNADO",
+      "repository": "tornadoweb/tornado",
+      "prefixes": [
+        "tornado/"
+      ],
+      "claim": "Tornado provides an asynchronous HTTP client.",
+      "commit": "a6d0b2e7fcfc70d29b06d3e7ae8ae799981774f3",
+      "checkout": "data/raw/heldout_v5/TORNADO",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "SCRAPY",
+      "repository": "scrapy/scrapy",
+      "prefixes": [
+        "scrapy/"
+      ],
+      "claim": "Scrapy processes downloaded responses through spider callbacks.",
+      "commit": "00acf3f31a322871a47aead5fec610d900263103",
+      "checkout": "data/raw/heldout_v5/SCRAPY",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "CELERY",
+      "repository": "celery/celery",
+      "prefixes": [
+        "celery/"
+      ],
+      "claim": "Celery dispatches tasks for execution by background workers.",
+      "commit": "a2d470f198444db889608537a5792216b447429e",
+      "checkout": "data/raw/heldout_v5/CELERY",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "RQ",
+      "repository": "rq/rq",
+      "prefixes": [
+        "rq/"
+      ],
+      "claim": "RQ enqueues Python function calls for background execution using Redis.",
+      "commit": "fe134f2bd46148b0375ab6dfc8f93c31d90237a3",
+      "checkout": "data/raw/heldout_v5/RQ",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "DRAMATIQ",
+      "repository": "Bogdanp/dramatiq",
+      "prefixes": [
+        "dramatiq/"
+      ],
+      "claim": "Dramatiq sends actor messages to a broker for worker execution.",
+      "commit": "f9fa7da726262619e7d9d4569c5275d555ef5912",
+      "checkout": "data/raw/heldout_v5/DRAMATIQ",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "SCHEDULE",
+      "repository": "dbader/schedule",
+      "prefixes": [
+        "schedule/"
+      ],
+      "claim": "Schedule runs jobs at configured recurring time intervals.",
+      "commit": "82a43db1b938d8fdf60103bd41f329e06c8d3651",
+      "checkout": "data/raw/heldout_v5/SCHEDULE",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "APSCHEDULER",
+      "repository": "agronholm/apscheduler",
+      "prefixes": [
+        "src/apscheduler/"
+      ],
+      "claim": "APScheduler schedules task execution using configurable triggers.",
+      "commit": "a37e6c970419a29588818dd91bd2052776849b2b",
+      "checkout": "data/raw/heldout_v5/APSCHEDULER",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "WATCHDOG",
+      "repository": "gorakhargosh/watchdog",
+      "prefixes": [
+        "src/watchdog/"
+      ],
+      "claim": "Watchdog dispatches filesystem change events to registered handlers.",
+      "commit": "1b8499d4e10cad037f59fc3a6761704a18e5f124",
+      "checkout": "data/raw/heldout_v5/WATCHDOG",
+      "status": "ACQUIRED"
+    },
+    {
+      "case_id": "PARAMIKO",
+      "repository": "paramiko/paramiko",
+      "prefixes": [
+        "paramiko/"
+      ],
+      "claim": "Paramiko supports transferring files over SFTP on an SSH connection.",
+      "commit": "0e9ccb91e0f9a68f2587233d523ad7fe46e730fe",
+      "checkout": "data/raw/heldout_v5/PARAMIKO",
+      "status": "ACQUIRED"
+    }
+  ]
+}

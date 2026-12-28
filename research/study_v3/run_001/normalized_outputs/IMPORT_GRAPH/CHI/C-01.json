@@ -1,0 +1,3 @@
+{
+  "question": "How does Chi ensure that middleware is defined before routes are registered, as indicated by the panic message in [E4]?"
+}

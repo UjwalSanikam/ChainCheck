@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E09d06735e641a69e",
+      "line_end": 60,
+      "line_start": 49,
+      "path": "src/apscheduler/_enums.py",
+      "source_sha256": "d2d853f1731608c3a6149f68f912b88909040c30ddd7dec4b65cb3a7c6c27451",
+      "source_url": "https://github.com/agronholm/apscheduler/blob/a37e6c970419a29588818dd91bd2052776849b2b/src/apscheduler/_enums.py",
+      "text": "    starting = auto()\n    started = auto()\n    stopping = auto()\n    stopped = auto()\n\n\nclass JobOutcome(Enum):\n    \"\"\"\n    Used to indicate how the execution of a job ended.\n\n    .. attribute:: success\n"
+    },
+    {
+      "id": "E1cc7bf011e18d122",
+      "line_end": 36,
+      "line_start": 25,
+      "path": "src/apscheduler/datastores/base.py",
+      "source_sha256": "17176d4306e52bd03ff27343b934ff6379d3a9a05e25d2cd6b6da9e8a783a4d1",
+      "source_url": "https://github.com/agronholm/apscheduler/blob/a37e6c970419a29588818dd91bd2052776849b2b/src/apscheduler/datastores/base.py",
+      "text": "\n\n@attrs.define(kw_only=True)\nclass BaseExternalDataStore(BaseDataStore, RetryMixin):\n    \"\"\"\n    Base class for data stores using an external service such as a database.\n\n    :param serializer: the serializer used to (de)serialize tasks, schedules and jobs\n        for storage\n    :param start_from_scratch: erase all existing data during startup (useful for test\n        suites)\n    \"\"\""
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "APScheduler schedules task execution using configurable triggers."
+}
+Generate exactly one question.

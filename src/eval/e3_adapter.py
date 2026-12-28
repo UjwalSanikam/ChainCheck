@@ -10,7 +10,7 @@ import hashlib
 import json
 import shutil
 import sys
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -194,7 +194,7 @@ def build_case(spec: CaseSpec, output_root: Path) -> dict[str, Any]:
             "claim_to_code_grounding": [e for e in grounding_edges if e.get("claim_id") == cid],
             "knowledge_graph_edges": [e for e in graph_edges
                                       if e.get("source") == cid or e.get("target") == cid],
-            "multi_hop_reasoning_traces": [c for c in chains if c.get("start_node") == cid],
+            "multi_hop_reasoning_traces": [asdict(c) for c in chains if c.start_node == cid],
             "provenance_metadata": {"case_id": spec.case_id, "repository_commit_sha": spec.commit_sha},
         })
     _write_json(processed / "e3_context.json", {

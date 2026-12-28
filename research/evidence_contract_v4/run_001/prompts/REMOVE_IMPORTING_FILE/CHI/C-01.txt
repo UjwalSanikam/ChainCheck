@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E9d3cc85bae88b14c",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "middleware/supress_notfound.go",
+      "source_sha256": "c9f197de94d7f85b59c10ed1dac10825ffe29d33804f75db126da19747177475",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/supress_notfound.go",
+      "text": "// processing of requests that are not going to match any routes anyway. For\n// example its super annoying to see a bunch of 404's in your logs from bots.\nfunc SupressNotFound(router *chi.Mux) func(next http.Handler) http.Handler {\n\treturn func(next http.Handler) http.Handler {\n\t\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\tmatch := rctx.Routes.Match(chi.NewRouteContext(), r.Method, r.URL.Path)\n\t\t\tif !match {\n\t\t\t\trouter.NotFoundHandler().ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\tnext.ServeHTTP(w, r)"
+    },
+    {
+      "id": "E9ea42c920b124596",
+      "line_end": 180,
+      "line_start": 169,
+      "path": "middleware/compress.go",
+      "source_sha256": "1a54e1cd05a913dd26bc00faab499cddc58a00646a92af5051961100d1532698",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/compress.go",
+      "text": "\tif encoding == \"\" {\n\t\tpanic(\"the encoding can not be empty\")\n\t}\n\tif fn == nil {\n\t\tpanic(\"attempted to set a nil encoder function\")\n\t}\n\n\t// If we are adding a new encoder that is already registered, we have to\n\t// clear that one out first.\n\tdelete(c.pooledEncoders, encoding)\n\tdelete(c.encoders, encoding)\n"
+    },
+    {
+      "id": "E31dddc235dec1d38",
+      "line_end": 252,
+      "line_start": 241,
+      "path": "tree.go",
+      "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+      "text": "// For a URL router like chi's, we split the static, param, regexp and wildcard segments\n// into different nodes. In addition, addChild will recursively call itself until every\n// pattern segment is added to the url pattern tree as individual nodes, depending on type.\nfunc (n *node) addChild(child *node, prefix string) *node {\n\tsearch := prefix\n\n\t// handler leaf node added to the tree is the child.\n\t// this may be overridden later down the flow\n\thn := child\n\n\t// Parse next segment\n\tsegTyp, _, segRexpat, segTail, segStartIdx, segEndIdx := patNextSegment(search)"
+    },
+    {
+      "id": "Ebf0490471fca7c52",
+      "line_end": 108,
+      "line_start": 97,
+      "path": "mux.go",
+      "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+      "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+      "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Chi permits HTTP middleware to be added to its router before routes are registered."
+}
+Generate exactly one question.

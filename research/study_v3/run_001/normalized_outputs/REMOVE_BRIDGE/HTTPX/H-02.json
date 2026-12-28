@@ -1,0 +1,3 @@
+{
+  "question": "Does the HTTPX library provide configuration options or methods to enable HTTP/2 specifically within its connection pool and transport layers, as mentioned in the unverified claim[E1]?"
+}

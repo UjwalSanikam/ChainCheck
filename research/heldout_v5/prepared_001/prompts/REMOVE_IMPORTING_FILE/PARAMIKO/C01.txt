@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E443725223c791d4e",
+      "line_end": 1200,
+      "line_start": 1189,
+      "path": "paramiko/transport.py",
+      "source_sha256": "8530969e3339fb0177a701f76963399385eb6d7182eac83fb7ac2d35882f9008",
+      "source_url": "https://github.com/paramiko/paramiko/blob/0e9ccb91e0f9a68f2587233d523ad7fe46e730fe/paramiko/transport.py",
+      "text": "                raise SSHException(\"Negotiation failed.\")\n            if self.completion_event.is_set():\n                break\n        return\n\n    def set_keepalive(self, interval):\n        \"\"\"\n        Turn on/off keepalive packets (default is off).  If this is set, after\n        ``interval`` seconds without sending any data over the connection, a\n        \"keepalive\" packet will be sent (and ignored by the remote host).  This\n        can be useful to keep connections alive over a NAT, for example.\n"
+    },
+    {
+      "id": "E1893fdc83062a8e8",
+      "line_end": 168,
+      "line_start": 157,
+      "path": "paramiko/sftp_si.py",
+      "source_sha256": "182383aba69664c4aba5fcb7c09128710d6dac077a7de1ba62fb51b7dce70708",
+      "source_url": "https://github.com/paramiko/paramiko/blob/0e9ccb91e0f9a68f2587233d523ad7fe46e730fe/paramiko/sftp_si.py",
+      "text": "\n    def lstat(self, path):\n        \"\"\"\n        Return an `.SFTPAttributes` object for a path on the server, or an\n        error code.  If your server supports symbolic links (also known as\n        \"aliases\"), you should not follow them -- instead, you should\n        return data on the symlink or alias itself.  (`stat` is the\n        corresponding call that follows symlinks/aliases.)\n\n        :param str path:\n            the requested path (relative or absolute) to fetch file statistics\n            for."
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Paramiko supports transferring files over SFTP on an SSH connection."
+}
+Generate exactly one question.

@@ -1,0 +1,4 @@
+{
+  "claim_text": "Hydra advertises support for the PKCE extension used by public OAuth clients."
+}
+Generate exactly one question.

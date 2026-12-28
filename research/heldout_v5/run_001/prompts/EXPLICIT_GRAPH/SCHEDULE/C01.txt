@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "E6d22b9ab991c5be2",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "schedule/__init__.py",
+      "source_sha256": "a08bca2887aea78bad3deda335883bb7791b194d07f7ef251d73e5719cf9f0ca",
+      "source_url": "https://github.com/dbader/schedule/blob/82a43db1b938d8fdf60103bd41f329e06c8d3651/schedule/__init__.py",
+      "text": "\"\"\"\nPython job scheduling for humans.\n\ngithub.com/dbader/schedule\n\nAn in-process scheduler for periodic jobs that uses the builder pattern\nfor configuration. Schedule lets you run Python functions (or any other\ncallable) periodically at pre-determined intervals using a simple,\nhuman-friendly syntax.\n\nInspired by Addam Wiggins' article \"Rethinking Cron\" [1] and the\n\"clockwork\" Ruby module [2][3]."
+    },
+    {
+      "id": "E89d339de82a5f083",
+      "line_end": 240,
+      "line_start": 229,
+      "path": "schedule/__init__.py",
+      "source_sha256": "a08bca2887aea78bad3deda335883bb7791b194d07f7ef251d73e5719cf9f0ca",
+      "source_url": "https://github.com/dbader/schedule/blob/82a43db1b938d8fdf60103bd41f329e06c8d3651/schedule/__init__.py",
+      "text": "        self.latest: Optional[int] = None  # upper limit to the interval\n        self.job_func: Optional[functools.partial] = None  # the job job_func to run\n\n        # time units, e.g. 'minutes', 'hours', ...\n        self.unit: Optional[str] = None\n\n        # optional time at which this job runs\n        self.at_time: Optional[datetime.time] = None\n\n        # optional time zone of the self.at_time field. Only relevant when at_time is not None\n        self.at_time_zone = None\n"
+    },
+    {
+      "id": "Ec073791910d47e2c",
+      "line_end": 228,
+      "line_start": 217,
+      "path": "schedule/__init__.py",
+      "source_sha256": "a08bca2887aea78bad3deda335883bb7791b194d07f7ef251d73e5719cf9f0ca",
+      "source_url": "https://github.com/dbader/schedule/blob/82a43db1b938d8fdf60103bd41f329e06c8d3651/schedule/__init__.py",
+      "text": "\n    Every job runs at a given fixed time interval that is defined by:\n\n    * a :meth:`time unit <Job.second>`\n    * a quantity of `time units` defined by `interval`\n\n    A job is usually created and returned by :meth:`Scheduler.every`\n    method, which also defines its `interval`.\n    \"\"\"\n\n    def __init__(self, interval: int, scheduler: Optional[Scheduler] = None):\n        self.interval: int = interval  # pause interval * unit between runs"
+    },
+    {
+      "id": "E5c28b79e02a8040a",
+      "line_end": 480,
+      "line_start": 469,
+      "path": "schedule/__init__.py",
+      "source_sha256": "a08bca2887aea78bad3deda335883bb7791b194d07f7ef251d73e5719cf9f0ca",
+      "source_url": "https://github.com/dbader/schedule/blob/82a43db1b938d8fdf60103bd41f329e06c8d3651/schedule/__init__.py",
+      "text": "        return self\n\n    def at(self, time_str: str, tz: Optional[str] = None):\n        \"\"\"\n        Specify a particular time that the job should be run at.\n\n        :param time_str: A string in one of the following formats:\n\n            - For daily jobs -> `HH:MM:SS` or `HH:MM`\n            - For hourly jobs -> `MM:SS` or `:MM`\n            - For minute jobs -> `:SS`\n"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Schedule runs jobs at configured recurring time intervals."
+}
+Generate exactly one question.

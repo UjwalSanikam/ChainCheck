@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask's SecureCookieSessionInterface class ensure that session data is serialized into signed browser cookies? [E1], [E2]"
+}

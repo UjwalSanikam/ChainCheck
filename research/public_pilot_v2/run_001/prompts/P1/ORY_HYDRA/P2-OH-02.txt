@@ -1,0 +1,11 @@
+{
+  "claim_text": "Hydra lists management of JSON Web Key Sets among its capabilities.",
+  "public_documentation": [
+    {
+      "quote": "JWKS management",
+      "source_sha256": "b39b115faba1bf21718d7e7772c6024dce46906c1fa3e2e531b5a6e322f7ff4e",
+      "source_url": "https://raw.githubusercontent.com/ory/hydra/4174065ffb052799890f7480f5360a877a67ffc1/README.md"
+    }
+  ]
+}
+Generate exactly one question.

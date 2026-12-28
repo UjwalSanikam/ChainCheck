@@ -1,0 +1,12 @@
+{
+  "schema_version": "synthetic-pipeline-smoke-v2",
+  "synthetic_inputs": true,
+  "research_accuracy_evidence": false,
+  "mode": "dry_run",
+  "pipeline_exit_code": 0,
+  "questions": 2,
+  "ollama_questions": 0,
+  "patent_corpus": "ABSENT_TESTS_EMPTY_INPUT_BEHAVIOR",
+  "ground_truth": "NONE",
+  "original_processed_directory_used": false
+}

@@ -1,0 +1,3 @@
+{
+  "question": "How does Scrapy ensure that downloaded responses are processed through spider callbacks, given the provided code excerpts?"
+}

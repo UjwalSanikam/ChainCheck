@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask's default session interface, specifically SecureCookieSessionInterface, serialize and sign session data to store it in cookies?"
+}

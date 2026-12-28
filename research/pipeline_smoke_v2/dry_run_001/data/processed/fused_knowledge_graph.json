@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "total_nodes": 6,
+    "total_edges": 3,
+    "threshold": 0.4,
+    "node_type_counts": {
+      "Marketing_Claim": 2,
+      "Software_Dependency": 2,
+      "Code_Module": 2,
+      "Patent_Concept": 0,
+      "OpenSource_License": 0
+    },
+    "claim_grounding_edges_added": 1,
+    "claim_grounding_edges_upgraded": 0
+  },
+  "nodes": [
+    {
+      "id": "claim_0001",
+      "label": "Marketing_Claim",
+      "node_type": "Claim",
+      "text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "full_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "claim_type": "general",
+      "confidence": 0.0,
+      "page": 1
+    },
+    {
+      "id": "claim_0002",
+      "label": "Marketing_Claim",
+      "node_type": "Claim",
+      "text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "full_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "claim_type": "security",
+      "confidence": 0.25,
+      "page": 1
+    },
+    {
+      "id": "cryptography",
+      "label": "Software_Dependency",
+      "node_type": "Library",
+      "category": "Utility / Other",
+      "ecosystem": "PyPI"
+    },
+    {
+      "id": "pycryptodome",
+      "label": "Software_Dependency",
+      "node_type": "Library",
+      "category": "Utility / Other",
+      "ecosystem": "PyPI"
+    },
+    {
+      "id": "crypto_auth",
+      "label": "Code_Module",
+      "node_type": "Library",
+      "module_type": "internal"
+    },
+    {
+      "id": "Crypto",
+      "label": "Code_Module",
+      "node_type": "Library",
+      "module_type": "third_party"
+    }
+  ],
+  "links": [
+    {
+      "source": "crypto_auth",
+      "target": "cryptography",
+      "relationship": "IMPORTS",
+      "edge_type": "IMPORTS"
+    },
+    {
+      "source": "crypto_auth",
+      "target": "Crypto",
+      "relationship": "IMPORTS",
+      "edge_type": "IMPORTS"
+    },
+    {
+      "source": "claim_0002",
+      "target": "crypto_auth",
+      "edge_type": "IMPLEMENTED_BY_API_CALL",
+      "relationship": "inferred",
+      "confidence": 0.9,
+      "weight": 0.9,
+      "provenance": {
+        "repo_path": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\crypto_auth.py",
+        "file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\crypto_auth.py",
+        "line": 5,
+        "snippet": "return AES.new(data, AES.MODE_GCM)",
+        "matched_technical_anchor": "AES",
+        "matched_api_call": "AES.new"
+      },
+      "evidence_source": "repository_static_scan",
+      "grounding_method": "api_call_evidence",
+      "validation_status": "INFERRED"
+    }
+  ],
+  "edges": [
+    {
+      "source": "crypto_auth",
+      "target": "cryptography",
+      "relationship": "IMPORTS",
+      "edge_type": "IMPORTS"
+    },
+    {
+      "source": "crypto_auth",
+      "target": "Crypto",
+      "relationship": "IMPORTS",
+      "edge_type": "IMPORTS"
+    },
+    {
+      "source": "claim_0002",
+      "target": "crypto_auth",
+      "edge_type": "IMPLEMENTED_BY_API_CALL",
+      "relationship": "inferred",
+      "confidence": 0.9,
+      "weight": 0.9,
+      "provenance": {
+        "repo_path": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\crypto_auth.py",
+        "file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\crypto_auth.py",
+        "line": 5,
+        "snippet": "return AES.new(data, AES.MODE_GCM)",
+        "matched_technical_anchor": "AES",
+        "matched_api_call": "AES.new"
+      },
+      "evidence_source": "repository_static_scan",
+      "grounding_method": "api_call_evidence",
+      "validation_status": "INFERRED"
+    }
+  ]
+}

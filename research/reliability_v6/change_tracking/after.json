@@ -1,0 +1,31 @@
+{
+  "version": "reliability-v6",
+  "commit": "3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a",
+  "files": {
+    "src/packaging/_ranges.py": {
+      "sha256": "c7eb7943fb03aebd4d66080e85c314002f57d6bf55f7df1f38c0118f5273a283",
+      "bytes": 32411
+    },
+    "src/packaging/ranges.py": {
+      "sha256": "49691174602c10de55a2f0502539a4493b62fa7200047de5b6d1f7752488c0ab",
+      "bytes": 97220
+    },
+    "src/packaging/specifiers.py": {
+      "sha256": "759230370282f3fcb33587f085e50bd06c84fe5c09dfd79e944d64f13f2e3457",
+      "bytes": 57496
+    },
+    "src/packaging/version.py": {
+      "sha256": "d3cd6d9d4b20aa3e85e6a768a3fdc4c799862055d3e16ad3c544e9495e54f859",
+      "bytes": 39799
+    }
+  },
+  "scope": "Only the explicitly tracked evidence files; unchanged hashes do not prove unchanged runtime behavior",
+  "claims": {
+    "PACKAGING-C01": [
+      "src/packaging/specifiers.py",
+      "src/packaging/version.py",
+      "src/packaging/ranges.py",
+      "src/packaging/_ranges.py"
+    ]
+  }
+}

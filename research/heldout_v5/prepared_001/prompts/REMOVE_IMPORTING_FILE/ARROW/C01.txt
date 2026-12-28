@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E873a614a4407ed60",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "arrow/parser.py",
+      "source_sha256": "ca54b001adfe8689e9c51bc5b1920813274ff6d4a530edf6e06608d20eb1142f",
+      "source_url": "https://github.com/arrow-py/arrow/blob/2224255c4acc594d734cef0bbc83360452a67983/arrow/parser.py",
+      "text": "    Literal,\n    Match,\n    Optional,\n    Pattern,\n    SupportsFloat,\n    SupportsInt,\n    Tuple,\n    TypedDict,\n    Union,\n    cast,\n    overload,\n)"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Arrow supports shifting date and time values by relative time intervals."
+}
+Generate exactly one question.

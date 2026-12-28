@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask expose a WSGI application interface for processing HTTP requests, and can you provide an example or documentation that verifies this claim?"
+}

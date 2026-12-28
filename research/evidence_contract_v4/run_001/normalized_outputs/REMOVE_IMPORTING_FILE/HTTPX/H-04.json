@@ -1,0 +1,3 @@
+{
+  "question": "Is it true that HTTPX always disables TLS certificate verification and provides no way to enable it, given that the documentation mentions an optional `verify` parameter that can be set to `True` to use an SSL context with the default CA bundle? [Edcf63e27f37beae]"
+}

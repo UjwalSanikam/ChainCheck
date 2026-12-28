@@ -1,0 +1,3 @@
+{
+  "question": "How does the `winapi_test` function determine if the Windows API is supported for ANSI sequence conversion in the Colorama library? [E9499157581d39ed8] [E1913307fc1ee0c55]"
+}

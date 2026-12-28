@@ -1,0 +1,3 @@
+{
+  "question": "How does the Flask application ensure that Jinja template context processors are registered and utilized during the rendering of templates?"
+}

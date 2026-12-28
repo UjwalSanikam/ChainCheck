@@ -1,0 +1,4 @@
+{
+  "claim_text": "Applications can access Weaviate through a gRPC interface."
+}
+Generate exactly one question.

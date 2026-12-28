@@ -1,0 +1,3 @@
+{
+  "question": "How does Weaviate ensure the integrity and consistency of data when storing vector embeddings alongside ordinary data objects in the same storage system?"
+}

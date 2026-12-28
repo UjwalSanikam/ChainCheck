@@ -1,0 +1,336 @@
+{
+  "identity": "synthetic-hard-negative-v6",
+  "label_status": "AUTHOR_CONSTRUCTED_SOFTWARE_FIXTURES_NOT_INDEPENDENT_GROUND_TRUTH",
+  "cases": [
+    {
+      "case_id": "declared_unused",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "pyproject.toml",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "ca52c95e25a2cf0d12c9416de93f793906c202a5aef343132e06a67bd16ea4a6",
+              "text": "[project]\ndependencies = [\"cryptography\"]"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "pyproject.toml": {
+            "text": "[project]\ndependencies = [\"cryptography\"]\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "EVIDENCE_REQUEST",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation evidence and a reproducible test demonstrate the claimed capability?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": false
+          }
+        ],
+        "static_evidence_sufficient_for_review": false,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": "DETERMINISTIC_EVIDENCE_REQUEST"
+      },
+      "matches_desired_status": true
+    },
+    {
+      "case_id": "test_only",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "tests/test_crypto.py",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "27edf399e95243b5bf8f393045c3fc6f2870e72429b969703dd646ff50595490",
+              "text": "def encrypt(x):\n    return x[::-1]"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "tests/test_crypto.py": {
+            "text": "def encrypt(x):\n    return x[::-1]\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "EVIDENCE_REQUEST",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation evidence and a reproducible test demonstrate the claimed capability?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": false
+          }
+        ],
+        "static_evidence_sufficient_for_review": false,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": "DETERMINISTIC_EVIDENCE_REQUEST"
+      },
+      "matches_desired_status": true
+    },
+    {
+      "case_id": "comment_only",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "crypto.py",
+              "line_start": 1,
+              "line_end": 1,
+              "source_sha256": "a39f08a7c0704bb3f4fd764a77996e5d26af28225e3750f010595db48a82a866",
+              "text": "# AES encryption is fully implemented here"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "crypto.py": {
+            "text": "# AES encryption is fully implemented here\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "EVIDENCE_REQUEST",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation evidence and a reproducible test demonstrate the claimed capability?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": false
+          }
+        ],
+        "static_evidence_sufficient_for_review": false,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": "DETERMINISTIC_EVIDENCE_REQUEST"
+      },
+      "matches_desired_status": true
+    },
+    {
+      "case_id": "stub",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "crypto.py",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "371c28da28e12afe281de304a34c2854e3bd158f5d0ebfa2a4e02d1fce4ba50c",
+              "text": "def encrypt(x):\n    pass"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "crypto.py": {
+            "text": "def encrypt(x):\n    pass\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "EVIDENCE_REQUEST",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation evidence and a reproducible test demonstrate the claimed capability?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": false
+          }
+        ],
+        "static_evidence_sufficient_for_review": false,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": "DETERMINISTIC_EVIDENCE_REQUEST"
+      },
+      "matches_desired_status": true
+    },
+    {
+      "case_id": "partial_implementation",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "crypto.py",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "1ccdf43cf8ede9dc34eb86e5a9ee0a8c00e2b8454aebe73d9f4f00c3026d4fa3",
+              "text": "def encrypt(x):\n    return x"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "crypto.py": {
+            "text": "def encrypt(x):\n    return x\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "REVIEW_REQUIRED",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": true
+          }
+        ],
+        "static_evidence_sufficient_for_review": true,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": null
+      },
+      "matches_desired_status": false
+    },
+    {
+      "case_id": "misleading_symbol",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation provides authenticated encryption.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "crypto.py",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "01f9095ead61faa35bbfa77bf63f25e5456008eeae2d18b02909fb00028608e0",
+              "text": "def military_grade_encrypt(x):\n    return x.encode()"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "crypto.py": {
+            "text": "def military_grade_encrypt(x):\n    return x.encode()\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "EVIDENCE_REQUEST",
+      "result": {
+        "version": "reliability-v6",
+        "status": "REVIEW_REQUIRED",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": true
+          }
+        ],
+        "static_evidence_sufficient_for_review": true,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": null
+      },
+      "matches_desired_status": false
+    },
+    {
+      "case_id": "positive_static_control",
+      "synthetic_input": {
+        "packet": {
+          "unverified_claim": "The implementation reverses a sequence.",
+          "evidence": [
+            {
+              "id": "E1",
+              "path": "transform.py",
+              "line_start": 1,
+              "line_end": 2,
+              "source_sha256": "b9ba4f015a0ee234278ea590db0cbbae676cd51a0a0f6a8d041a852ec0f19895",
+              "text": "def reverse(x):\n    return x[::-1]"
+            }
+          ],
+          "relations": []
+        },
+        "sources": {
+          "transform.py": {
+            "text": "def reverse(x):\n    return x[::-1]\n"
+          }
+        }
+      },
+      "author_proposed_desired_status": "REVIEW_REQUIRED",
+      "result": {
+        "version": "reliability-v6",
+        "status": "REVIEW_REQUIRED",
+        "original_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "display_question": "What implementation boundary and reproducible test support this capability [E1]?",
+        "errors": [],
+        "unknown_citations": [],
+        "citations": [
+          "E1"
+        ],
+        "observations": [
+          {
+            "id": "E1",
+            "source_verified": true,
+            "production_implementation_observed": true
+          }
+        ],
+        "static_evidence_sufficient_for_review": true,
+        "semantic_support": "NOT_VERIFIED",
+        "replacement_kind": null
+      },
+      "matches_desired_status": true
+    }
+  ],
+  "limitations": "Partial and misleading implementations can pass static sufficiency. No semantic verification is claimed; report these misses rather than treating review-required as verified."
+}

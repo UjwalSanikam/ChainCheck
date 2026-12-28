@@ -1,0 +1,1541 @@
+[
+  {
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests.",
+        "evidence": [
+          {
+            "id": "Efa9ddff5f4bd462a",
+            "path": "src/flask/sessions.py",
+            "line_start": 121,
+            "line_end": 132,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    To replace the session interface on an application all you have to do\n    is to assign :attr:`flask.Flask.session_interface`::\n\n        app = Flask(__name__)\n        app.session_interface = MySessionInterface()\n\n    Multiple requests with the same session may be sent and handled\n    concurrently. When implementing a new session interface, consider\n    whether reads or writes to the backing store must be synchronized.\n    There is no guarantee on the order in which the session for each\n    request is opened or saved, it will occur in the order that requests\n    begin and end processing."
+          },
+          {
+            "id": "Edf5e2244f8dc9744",
+            "path": "src/flask/sessions.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    from .app import Flask"
+          },
+          {
+            "id": "E6a22c9101b724ad1",
+            "path": "src/flask/app.py",
+            "line_start": 1681,
+            "line_end": 1686,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+          },
+          {
+            "id": "E7a68a78450939a11",
+            "path": "pyproject.toml",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+            "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+            "text": "    \"Intended Audience :: Developers\",\n    \"Operating System :: OS Independent\",\n    \"Programming Language :: Python\",\n    \"Topic :: Internet :: WWW/HTTP :: Dynamic Content\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI :: Application\",\n    \"Topic :: Software Development :: Libraries :: Application Frameworks\",\n    \"Typing :: Typed\",\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"blinker>=1.9.0\","
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests.",
+        "evidence": [
+          {
+            "id": "Efa9ddff5f4bd462a",
+            "path": "src/flask/sessions.py",
+            "line_start": 121,
+            "line_end": 132,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    To replace the session interface on an application all you have to do\n    is to assign :attr:`flask.Flask.session_interface`::\n\n        app = Flask(__name__)\n        app.session_interface = MySessionInterface()\n\n    Multiple requests with the same session may be sent and handled\n    concurrently. When implementing a new session interface, consider\n    whether reads or writes to the backing store must be synchronized.\n    There is no guarantee on the order in which the session for each\n    request is opened or saved, it will occur in the order that requests\n    begin and end processing."
+          },
+          {
+            "id": "Edf5e2244f8dc9744",
+            "path": "src/flask/sessions.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    from .app import Flask"
+          },
+          {
+            "id": "E6a22c9101b724ad1",
+            "path": "src/flask/app.py",
+            "line_start": 1681,
+            "line_end": 1686,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+          },
+          {
+            "id": "E7a68a78450939a11",
+            "path": "pyproject.toml",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+            "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+            "text": "    \"Intended Audience :: Developers\",\n    \"Operating System :: OS Independent\",\n    \"Programming Language :: Python\",\n    \"Topic :: Internet :: WWW/HTTP :: Dynamic Content\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI :: Application\",\n    \"Topic :: Software Development :: Libraries :: Application Frameworks\",\n    \"Typing :: Typed\",\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"blinker>=1.9.0\","
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "Efa9ddff5f4bd462a",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "Efa9ddff5f4bd462a",
+            "to": "E6a22c9101b724ad1",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "Edf5e2244f8dc9744",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests.",
+        "evidence": [
+          {
+            "id": "E6a22c9101b724ad1",
+            "path": "src/flask/app.py",
+            "line_start": 1681,
+            "line_end": 1686,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+          },
+          {
+            "id": "E7a68a78450939a11",
+            "path": "pyproject.toml",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+            "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+            "text": "    \"Intended Audience :: Developers\",\n    \"Operating System :: OS Independent\",\n    \"Programming Language :: Python\",\n    \"Topic :: Internet :: WWW/HTTP :: Dynamic Content\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI :: Application\",\n    \"Topic :: Software Development :: Libraries :: Application Frameworks\",\n    \"Typing :: Typed\",\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"blinker>=1.9.0\","
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Flask integrates Jinja templates when rendering HTML responses.",
+        "evidence": [
+          {
+            "id": "Ec13ce826507ecdb9",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 169,
+            "line_end": 180,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "        ] = defaultdict(list)\n\n        #: A data structure of functions to call to pass extra context\n        #: values when rendering templates, in the format\n        #: ``{scope: [functions]}``. The ``scope`` key is the name of a\n        #: blueprint the functions are active for, or ``None`` for all\n        #: requests.\n        #:\n        #: To register a function, use the :meth:`context_processor`\n        #: decorator.\n        #:\n        #: This data structure is internal. It should not be modified"
+          },
+          {
+            "id": "E9efd71e435414adf",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "from ..templating import _default_template_ctx_processor"
+          },
+          {
+            "id": "E1d8a5f55fad15102",
+            "path": "src/flask/templating.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/templating.py",
+            "source_sha256": "3ed7a044a96c911267e855b7359d9f159f06321f75fbe678a6656923d5e0989e",
+            "text": "        result = set()\n        loader = self.app.jinja_loader\n        if loader is not None:\n            result.update(loader.list_templates())\n\n        for blueprint in self.app.iter_blueprints():\n            loader = blueprint.jinja_loader\n            if loader is not None:\n                for template in loader.list_templates():\n                    result.add(template)\n\n        return list(result)"
+          },
+          {
+            "id": "E6e701bc53c693778",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 553,
+            "line_end": 564,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "    ) -> T_template_context_processor:\n        \"\"\"Registers a template context processor function. These functions run before\n        rendering a template. The keys of the returned dict are added as variables\n        available in the template.\n\n        This is available on both app and blueprint objects. When used on an app, this\n        is called for every rendered template. When used on a blueprint, this is called\n        for templates rendered from the blueprint's views. To register with a blueprint\n        and affect every template, use :meth:`.Blueprint.app_context_processor`.\n        \"\"\"\n        self.template_context_processors[None].append(f)\n        return f"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Flask integrates Jinja templates when rendering HTML responses.",
+        "evidence": [
+          {
+            "id": "Ec13ce826507ecdb9",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 169,
+            "line_end": 180,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "        ] = defaultdict(list)\n\n        #: A data structure of functions to call to pass extra context\n        #: values when rendering templates, in the format\n        #: ``{scope: [functions]}``. The ``scope`` key is the name of a\n        #: blueprint the functions are active for, or ``None`` for all\n        #: requests.\n        #:\n        #: To register a function, use the :meth:`context_processor`\n        #: decorator.\n        #:\n        #: This data structure is internal. It should not be modified"
+          },
+          {
+            "id": "E9efd71e435414adf",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "from ..templating import _default_template_ctx_processor"
+          },
+          {
+            "id": "E1d8a5f55fad15102",
+            "path": "src/flask/templating.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/templating.py",
+            "source_sha256": "3ed7a044a96c911267e855b7359d9f159f06321f75fbe678a6656923d5e0989e",
+            "text": "        result = set()\n        loader = self.app.jinja_loader\n        if loader is not None:\n            result.update(loader.list_templates())\n\n        for blueprint in self.app.iter_blueprints():\n            loader = blueprint.jinja_loader\n            if loader is not None:\n                for template in loader.list_templates():\n                    result.add(template)\n\n        return list(result)"
+          },
+          {
+            "id": "E6e701bc53c693778",
+            "path": "src/flask/sansio/scaffold.py",
+            "line_start": 553,
+            "line_end": 564,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sansio/scaffold.py",
+            "source_sha256": "d6578d2b5f06d227482e4110f8b750d04c8d94c9525c8857f9183f727ee2858b",
+            "text": "    ) -> T_template_context_processor:\n        \"\"\"Registers a template context processor function. These functions run before\n        rendering a template. The keys of the returned dict are added as variables\n        available in the template.\n\n        This is available on both app and blueprint objects. When used on an app, this\n        is called for every rendered template. When used on a blueprint, this is called\n        for templates rendered from the blueprint's views. To register with a blueprint\n        and affect every template, use :meth:`.Blueprint.app_context_processor`.\n        \"\"\"\n        self.template_context_processors[None].append(f)\n        return f"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "Ec13ce826507ecdb9",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "Ec13ce826507ecdb9",
+            "to": "E1d8a5f55fad15102",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "E9efd71e435414adf",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Flask integrates Jinja templates when rendering HTML responses.",
+        "evidence": [
+          {
+            "id": "E1d8a5f55fad15102",
+            "path": "src/flask/templating.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/templating.py",
+            "source_sha256": "3ed7a044a96c911267e855b7359d9f159f06321f75fbe678a6656923d5e0989e",
+            "text": "        result = set()\n        loader = self.app.jinja_loader\n        if loader is not None:\n            result.update(loader.list_templates())\n\n        for blueprint in self.app.iter_blueprints():\n            loader = blueprint.jinja_loader\n            if loader is not None:\n                for template in loader.list_templates():\n                    result.add(template)\n\n        return list(result)"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Flask's default session interface serializes session data into signed browser cookies.",
+        "evidence": [
+          {
+            "id": "E5cb1c1b28e474d7d",
+            "path": "src/flask/sessions.py",
+            "line_start": 277,
+            "line_end": 288,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    \"\"\"Don't access ``hashlib.sha1`` until runtime. FIPS builds may not include\n    SHA-1, in which case the import and use as a default would fail before the\n    developer can configure something else.\n    \"\"\"\n    return hashlib.sha1(string)\n\n\nclass SecureCookieSessionInterface(SessionInterface):\n    \"\"\"The default session interface that stores sessions in signed cookies\n    through the :mod:`itsdangerous` module.\n    \"\"\"\n"
+          },
+          {
+            "id": "Edf5e2244f8dc9744",
+            "path": "src/flask/sessions.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    from .app import Flask"
+          },
+          {
+            "id": "E136904f785312bf9",
+            "path": "src/flask/app.py",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    #: The class that is used for response objects.  See\n    #: :class:`~flask.Response` for more information.\n    response_class: type[Response] = Response\n\n    #: the session interface to use.  By default an instance of\n    #: :class:`~flask.sessions.SecureCookieSessionInterface` is used here.\n    #:\n    #: .. versionadded:: 0.8\n    session_interface: SessionInterface = SecureCookieSessionInterface()\n\n    def __init_subclass__(cls, **kwargs: t.Any) -> None:\n        import warnings"
+          },
+          {
+            "id": "Ea702a251cf7e60ae",
+            "path": "src/flask/sessions.py",
+            "line_start": 49,
+            "line_end": 60,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    including the global :data:`.session` proxy. A ``Vary: cookie`` header will\n    be added if this is ``True``.\n\n    .. versionchanged:: 3.1.3\n        This is tracked by the request context.\n    \"\"\"\n\n\nclass SecureCookieSession(CallbackDict[str, t.Any], SessionMixin):\n    \"\"\"Base class for sessions based on signed cookies.\n\n    This session backend will set the :attr:`modified` and"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Flask's default session interface serializes session data into signed browser cookies.",
+        "evidence": [
+          {
+            "id": "E5cb1c1b28e474d7d",
+            "path": "src/flask/sessions.py",
+            "line_start": 277,
+            "line_end": 288,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    \"\"\"Don't access ``hashlib.sha1`` until runtime. FIPS builds may not include\n    SHA-1, in which case the import and use as a default would fail before the\n    developer can configure something else.\n    \"\"\"\n    return hashlib.sha1(string)\n\n\nclass SecureCookieSessionInterface(SessionInterface):\n    \"\"\"The default session interface that stores sessions in signed cookies\n    through the :mod:`itsdangerous` module.\n    \"\"\"\n"
+          },
+          {
+            "id": "Edf5e2244f8dc9744",
+            "path": "src/flask/sessions.py",
+            "line_start": 19,
+            "line_end": 19,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    from .app import Flask"
+          },
+          {
+            "id": "E136904f785312bf9",
+            "path": "src/flask/app.py",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    #: The class that is used for response objects.  See\n    #: :class:`~flask.Response` for more information.\n    response_class: type[Response] = Response\n\n    #: the session interface to use.  By default an instance of\n    #: :class:`~flask.sessions.SecureCookieSessionInterface` is used here.\n    #:\n    #: .. versionadded:: 0.8\n    session_interface: SessionInterface = SecureCookieSessionInterface()\n\n    def __init_subclass__(cls, **kwargs: t.Any) -> None:\n        import warnings"
+          },
+          {
+            "id": "Ea702a251cf7e60ae",
+            "path": "src/flask/sessions.py",
+            "line_start": 49,
+            "line_end": 60,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "    including the global :data:`.session` proxy. A ``Vary: cookie`` header will\n    be added if this is ``True``.\n\n    .. versionchanged:: 3.1.3\n        This is tracked by the request context.\n    \"\"\"\n\n\nclass SecureCookieSession(CallbackDict[str, t.Any], SessionMixin):\n    \"\"\"Base class for sessions based on signed cookies.\n\n    This session backend will set the :attr:`modified` and"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "E5cb1c1b28e474d7d",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "E5cb1c1b28e474d7d",
+            "to": "E136904f785312bf9",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "Edf5e2244f8dc9744",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Flask's default session interface serializes session data into signed browser cookies.",
+        "evidence": [
+          {
+            "id": "E136904f785312bf9",
+            "path": "src/flask/app.py",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+            "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+            "text": "    #: The class that is used for response objects.  See\n    #: :class:`~flask.Response` for more information.\n    response_class: type[Response] = Response\n\n    #: the session interface to use.  By default an instance of\n    #: :class:`~flask.sessions.SecureCookieSessionInterface` is used here.\n    #:\n    #: .. versionadded:: 0.8\n    session_interface: SessionInterface = SecureCookieSessionInterface()\n\n    def __init_subclass__(cls, **kwargs: t.Any) -> None:\n        import warnings"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents.",
+        "evidence": [
+          {
+            "id": "E385340d8869c3225",
+            "path": "src/flask/sessions.py",
+            "line_start": 325,
+            "line_end": 336,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "        if s is None:\n            return None\n        val = request.cookies.get(self.get_cookie_name(app))\n        if not val:\n            return self.session_class()\n        max_age = int(app.permanent_session_lifetime.total_seconds())\n        try:\n            data = s.loads(val, max_age=max_age)\n            return self.session_class(data)\n        except BadSignature:\n            return self.session_class()\n"
+          },
+          {
+            "id": "E3f62b2d85bba1477",
+            "path": "src/flask/sessions.py",
+            "line_start": 14,
+            "line_end": 14,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "from .json.tag import TaggedJSONSerializer"
+          },
+          {
+            "id": "E6b5003c64519d308",
+            "path": "src/flask/json/tag.py",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/tag.py",
+            "source_sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+            "text": ".. autoclass:: JSONTag\n    :members:\n\nLet's see an example that adds support for\n:class:`~collections.OrderedDict`. Dicts don't have an order in JSON, so\nto handle this we will dump the items as a list of ``[key, value]``\npairs. Subclass :class:`JSONTag` and give it the new key ``' od'`` to\nidentify the type. The session serializer processes dicts first, so\ninsert the new tag at the front of the order since ``OrderedDict`` must\nbe processed before ``dict``.\n\n.. code-block:: python"
+          },
+          {
+            "id": "Ee9eb7c68a72f1c0b",
+            "path": "src/flask/helpers.py",
+            "line_start": 73,
+            "line_end": 84,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py",
+            "source_sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+            "text": "        Due to the following caveat, it is often safer to pass the data you\n        need as arguments to the generator, rather than relying on the context\n        objects.\n\n    More headers cannot be sent after the body has begun. Therefore, you must\n    make sure all headers are set before starting the response. In particular,\n    if the generator will access ``session``, be sure to do so in the view as\n    well so that the ``Vary: cookie`` header will be set. Do not modify the\n    session in the generator, as the ``Set-Cookie`` header will already be sent.\n\n    Use it as a decorator on a generator function:\n"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents.",
+        "evidence": [
+          {
+            "id": "E385340d8869c3225",
+            "path": "src/flask/sessions.py",
+            "line_start": 325,
+            "line_end": 336,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "        if s is None:\n            return None\n        val = request.cookies.get(self.get_cookie_name(app))\n        if not val:\n            return self.session_class()\n        max_age = int(app.permanent_session_lifetime.total_seconds())\n        try:\n            data = s.loads(val, max_age=max_age)\n            return self.session_class(data)\n        except BadSignature:\n            return self.session_class()\n"
+          },
+          {
+            "id": "E3f62b2d85bba1477",
+            "path": "src/flask/sessions.py",
+            "line_start": 14,
+            "line_end": 14,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+            "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+            "text": "from .json.tag import TaggedJSONSerializer"
+          },
+          {
+            "id": "E6b5003c64519d308",
+            "path": "src/flask/json/tag.py",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/tag.py",
+            "source_sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+            "text": ".. autoclass:: JSONTag\n    :members:\n\nLet's see an example that adds support for\n:class:`~collections.OrderedDict`. Dicts don't have an order in JSON, so\nto handle this we will dump the items as a list of ``[key, value]``\npairs. Subclass :class:`JSONTag` and give it the new key ``' od'`` to\nidentify the type. The session serializer processes dicts first, so\ninsert the new tag at the front of the order since ``OrderedDict`` must\nbe processed before ``dict``.\n\n.. code-block:: python"
+          },
+          {
+            "id": "Ee9eb7c68a72f1c0b",
+            "path": "src/flask/helpers.py",
+            "line_start": 73,
+            "line_end": 84,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py",
+            "source_sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+            "text": "        Due to the following caveat, it is often safer to pass the data you\n        need as arguments to the generator, rather than relying on the context\n        objects.\n\n    More headers cannot be sent after the body has begun. Therefore, you must\n    make sure all headers are set before starting the response. In particular,\n    if the generator will access ``session``, be sure to do so in the view as\n    well so that the ``Vary: cookie`` header will be set. Do not modify the\n    session in the generator, as the ``Set-Cookie`` header will already be sent.\n\n    Use it as a decorator on a generator function:\n"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "E385340d8869c3225",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "E385340d8869c3225",
+            "to": "E6b5003c64519d308",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "E3f62b2d85bba1477",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents.",
+        "evidence": [
+          {
+            "id": "E6b5003c64519d308",
+            "path": "src/flask/json/tag.py",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/json/tag.py",
+            "source_sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+            "text": ".. autoclass:: JSONTag\n    :members:\n\nLet's see an example that adds support for\n:class:`~collections.OrderedDict`. Dicts don't have an order in JSON, so\nto handle this we will dump the items as a list of ``[key, value]``\npairs. Subclass :class:`JSONTag` and give it the new key ``' od'`` to\nidentify the type. The session serializer processes dicts first, so\ninsert the new tag at the front of the order since ``OrderedDict`` must\nbe processed before ``dict``.\n\n.. code-block:: python"
+          },
+          {
+            "id": "Ee9eb7c68a72f1c0b",
+            "path": "src/flask/helpers.py",
+            "line_start": 73,
+            "line_end": 84,
+            "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py",
+            "source_sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+            "text": "        Due to the following caveat, it is often safer to pass the data you\n        need as arguments to the generator, rather than relying on the context\n        objects.\n\n    More headers cannot be sent after the body has begun. Therefore, you must\n    make sure all headers are set before starting the response. In particular,\n    if the generator will access ``session``, be sure to do so in the view as\n    well so that the ``Vary: cookie`` header will be set. Do not modify the\n    session in the generator, as the ``Set-Cookie`` header will already be sent.\n\n    Use it as a decorator on a generator function:\n"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "HTTPX offers asynchronous client methods for sending HTTP requests.",
+        "evidence": [
+          {
+            "id": "E5ad52a000a6484ec",
+            "path": "httpx/_client.py",
+            "line_start": 1321,
+            "line_end": 1332,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    **Parameters:**\n\n    * **auth** - *(optional)* An authentication class to use when sending\n    requests.\n    * **params** - *(optional)* Query parameters to include in request URLs, as\n    a string, dictionary, or sequence of two-tuples.\n    * **headers** - *(optional)* Dictionary of HTTP headers to include when\n    sending requests.\n    * **cookies** - *(optional)* Dictionary of Cookie items to include when\n    sending requests.\n    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of"
+          },
+          {
+            "id": "E25afb2988eb3e207",
+            "path": "httpx/_client.py",
+            "line_start": 23,
+            "line_end": 28,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "from ._exceptions import (\n    InvalidURL,\n    RemoteProtocolError,\n    TooManyRedirects,\n    request_context,\n)"
+          },
+          {
+            "id": "E7fbdf94e683102c8",
+            "path": "httpx/_exceptions.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    Base class for all exceptions that may occur when issuing a `.request()`.\n    \"\"\"\n\n    def __init__(self, message: str, *, request: Request | None = None) -> None:\n        super().__init__(message)\n        # At the point an exception is raised we won't typically have a request\n        # instance to associate it with.\n        #\n        # The 'request_context' context manager is used within the Client and\n        # Response methods in order to ensure that any raised exceptions\n        # have a `.request` property set on them.\n        self._request = request"
+          },
+          {
+            "id": "E0749e438480f607f",
+            "path": "httpx/_client.py",
+            "line_start": 613,
+            "line_end": 624,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    * **headers** - *(optional)* Dictionary of HTTP headers to include when\n    sending requests.\n    * **cookies** - *(optional)* Dictionary of Cookie items to include when\n    sending requests.\n    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **http2** - *(optional)* A boolean indicating if HTTP/2 support should be\n    enabled. Defaults to `False`.\n    * **proxy** - *(optional)* A proxy URL where all the traffic should be routed.\n    * **timeout** - *(optional)* The timeout configuration to use when sending\n    requests."
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "HTTPX offers asynchronous client methods for sending HTTP requests.",
+        "evidence": [
+          {
+            "id": "E5ad52a000a6484ec",
+            "path": "httpx/_client.py",
+            "line_start": 1321,
+            "line_end": 1332,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    **Parameters:**\n\n    * **auth** - *(optional)* An authentication class to use when sending\n    requests.\n    * **params** - *(optional)* Query parameters to include in request URLs, as\n    a string, dictionary, or sequence of two-tuples.\n    * **headers** - *(optional)* Dictionary of HTTP headers to include when\n    sending requests.\n    * **cookies** - *(optional)* Dictionary of Cookie items to include when\n    sending requests.\n    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of"
+          },
+          {
+            "id": "E25afb2988eb3e207",
+            "path": "httpx/_client.py",
+            "line_start": 23,
+            "line_end": 28,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "from ._exceptions import (\n    InvalidURL,\n    RemoteProtocolError,\n    TooManyRedirects,\n    request_context,\n)"
+          },
+          {
+            "id": "E7fbdf94e683102c8",
+            "path": "httpx/_exceptions.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    Base class for all exceptions that may occur when issuing a `.request()`.\n    \"\"\"\n\n    def __init__(self, message: str, *, request: Request | None = None) -> None:\n        super().__init__(message)\n        # At the point an exception is raised we won't typically have a request\n        # instance to associate it with.\n        #\n        # The 'request_context' context manager is used within the Client and\n        # Response methods in order to ensure that any raised exceptions\n        # have a `.request` property set on them.\n        self._request = request"
+          },
+          {
+            "id": "E0749e438480f607f",
+            "path": "httpx/_client.py",
+            "line_start": 613,
+            "line_end": 624,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    * **headers** - *(optional)* Dictionary of HTTP headers to include when\n    sending requests.\n    * **cookies** - *(optional)* Dictionary of Cookie items to include when\n    sending requests.\n    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **http2** - *(optional)* A boolean indicating if HTTP/2 support should be\n    enabled. Defaults to `False`.\n    * **proxy** - *(optional)* A proxy URL where all the traffic should be routed.\n    * **timeout** - *(optional)* The timeout configuration to use when sending\n    requests."
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "E5ad52a000a6484ec",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "E5ad52a000a6484ec",
+            "to": "E7fbdf94e683102c8",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "E25afb2988eb3e207",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "HTTPX offers asynchronous client methods for sending HTTP requests.",
+        "evidence": [
+          {
+            "id": "E7fbdf94e683102c8",
+            "path": "httpx/_exceptions.py",
+            "line_start": 109,
+            "line_end": 120,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    Base class for all exceptions that may occur when issuing a `.request()`.\n    \"\"\"\n\n    def __init__(self, message: str, *, request: Request | None = None) -> None:\n        super().__init__(message)\n        # At the point an exception is raised we won't typically have a request\n        # instance to associate it with.\n        #\n        # The 'request_context' context manager is used within the Client and\n        # Response methods in order to ensure that any raised exceptions\n        # have a `.request` property set on them.\n        self._request = request"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool.",
+        "evidence": [
+          {
+            "id": "Efc02b8354db550b5",
+            "path": "httpx/_client.py",
+            "line_start": 1309,
+            "line_end": 1320,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    An asynchronous HTTP client, with connection pooling, HTTP/2, redirects,\n    cookie persistence, etc.\n\n    It can be shared between tasks.\n\n    Usage:\n\n    ```python\n    >>> async with httpx.AsyncClient() as client:\n    >>>     response = await client.get('https://example.org')\n    ```\n"
+          },
+          {
+            "id": "E25afb2988eb3e207",
+            "path": "httpx/_client.py",
+            "line_start": 23,
+            "line_end": 28,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "from ._exceptions import (\n    InvalidURL,\n    RemoteProtocolError,\n    TooManyRedirects,\n    request_context,\n)"
+          },
+          {
+            "id": "E359d97216a2c1c6f",
+            "path": "httpx/_exceptions.py",
+            "line_start": 157,
+            "line_end": 168,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+          },
+          {
+            "id": "E8014435e19c2c7b3",
+            "path": "httpx/_client.py",
+            "line_start": 589,
+            "line_end": 600,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "                else Timeout(self.timeout)\n            )\n            request.extensions = dict(**request.extensions, timeout=timeout.as_dict())\n\n\nclass Client(BaseClient):\n    \"\"\"\n    An HTTP client, with connection pooling, HTTP/2, redirects, cookie persistence, etc.\n\n    It can be shared between threads.\n\n    Usage:"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool.",
+        "evidence": [
+          {
+            "id": "Efc02b8354db550b5",
+            "path": "httpx/_client.py",
+            "line_start": 1309,
+            "line_end": 1320,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "    An asynchronous HTTP client, with connection pooling, HTTP/2, redirects,\n    cookie persistence, etc.\n\n    It can be shared between tasks.\n\n    Usage:\n\n    ```python\n    >>> async with httpx.AsyncClient() as client:\n    >>>     response = await client.get('https://example.org')\n    ```\n"
+          },
+          {
+            "id": "E25afb2988eb3e207",
+            "path": "httpx/_client.py",
+            "line_start": 23,
+            "line_end": 28,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "from ._exceptions import (\n    InvalidURL,\n    RemoteProtocolError,\n    TooManyRedirects,\n    request_context,\n)"
+          },
+          {
+            "id": "E359d97216a2c1c6f",
+            "path": "httpx/_exceptions.py",
+            "line_start": 157,
+            "line_end": 168,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+          },
+          {
+            "id": "E8014435e19c2c7b3",
+            "path": "httpx/_client.py",
+            "line_start": 589,
+            "line_end": 600,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+            "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+            "text": "                else Timeout(self.timeout)\n            )\n            request.extensions = dict(**request.extensions, timeout=timeout.as_dict())\n\n\nclass Client(BaseClient):\n    \"\"\"\n    An HTTP client, with connection pooling, HTTP/2, redirects, cookie persistence, etc.\n\n    It can be shared between threads.\n\n    Usage:"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "Efc02b8354db550b5",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "Efc02b8354db550b5",
+            "to": "E359d97216a2c1c6f",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "E25afb2988eb3e207",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool.",
+        "evidence": [
+          {
+            "id": "E359d97216a2c1c6f",
+            "path": "httpx/_exceptions.py",
+            "line_start": 157,
+            "line_end": 168,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "HTTPX supports HTTP proxy connections through configurable transport objects.",
+        "evidence": [
+          {
+            "id": "E5cd8e756d76a7fa6",
+            "path": "httpx/_transports/default.py",
+            "line_start": 205,
+            "line_end": 216,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "                max_connections=limits.max_connections,\n                max_keepalive_connections=limits.max_keepalive_connections,\n                keepalive_expiry=limits.keepalive_expiry,\n                http1=http1,\n                http2=http2,\n            )\n        else:  # pragma: no cover\n            raise ValueError(\n                \"Proxy protocol must be either 'http', 'https', 'socks5', or 'socks5h',\"\n                f\" but got {proxy.url.scheme!r}.\"\n            )\n"
+          },
+          {
+            "id": "Edfed0be0e2fdd643",
+            "path": "httpx/_transports/default.py",
+            "line_start": 38,
+            "line_end": 38,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "from .._config import DEFAULT_LIMITS, Limits, Proxy, create_ssl_context"
+          },
+          {
+            "id": "Eff8914352fddba8c",
+            "path": "httpx/_config.py",
+            "line_start": 193,
+            "line_end": 204,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py",
+            "source_sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+            "text": "        class_name = self.__class__.__name__\n        return (\n            f\"{class_name}(max_connections={self.max_connections}, \"\n            f\"max_keepalive_connections={self.max_keepalive_connections}, \"\n            f\"keepalive_expiry={self.keepalive_expiry})\"\n        )\n\n\nclass Proxy:\n    def __init__(\n        self,\n        url: URL | str,"
+          },
+          {
+            "id": "E1135d52c40b06562",
+            "path": "httpx/_transports/default.py",
+            "line_start": 349,
+            "line_end": 360,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "                max_connections=limits.max_connections,\n                max_keepalive_connections=limits.max_keepalive_connections,\n                keepalive_expiry=limits.keepalive_expiry,\n                http1=http1,\n                http2=http2,\n            )\n        else:  # pragma: no cover\n            raise ValueError(\n                \"Proxy protocol must be either 'http', 'https', 'socks5', or 'socks5h',\"\n                f\" but got {proxy.url.scheme!r}.\"\n            )\n"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "HTTPX supports HTTP proxy connections through configurable transport objects.",
+        "evidence": [
+          {
+            "id": "E5cd8e756d76a7fa6",
+            "path": "httpx/_transports/default.py",
+            "line_start": 205,
+            "line_end": 216,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "                max_connections=limits.max_connections,\n                max_keepalive_connections=limits.max_keepalive_connections,\n                keepalive_expiry=limits.keepalive_expiry,\n                http1=http1,\n                http2=http2,\n            )\n        else:  # pragma: no cover\n            raise ValueError(\n                \"Proxy protocol must be either 'http', 'https', 'socks5', or 'socks5h',\"\n                f\" but got {proxy.url.scheme!r}.\"\n            )\n"
+          },
+          {
+            "id": "Edfed0be0e2fdd643",
+            "path": "httpx/_transports/default.py",
+            "line_start": 38,
+            "line_end": 38,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "from .._config import DEFAULT_LIMITS, Limits, Proxy, create_ssl_context"
+          },
+          {
+            "id": "Eff8914352fddba8c",
+            "path": "httpx/_config.py",
+            "line_start": 193,
+            "line_end": 204,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py",
+            "source_sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+            "text": "        class_name = self.__class__.__name__\n        return (\n            f\"{class_name}(max_connections={self.max_connections}, \"\n            f\"max_keepalive_connections={self.max_keepalive_connections}, \"\n            f\"keepalive_expiry={self.keepalive_expiry})\"\n        )\n\n\nclass Proxy:\n    def __init__(\n        self,\n        url: URL | str,"
+          },
+          {
+            "id": "E1135d52c40b06562",
+            "path": "httpx/_transports/default.py",
+            "line_start": 349,
+            "line_end": 360,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_transports/default.py",
+            "source_sha256": "bfb106716ce33f4c29583cc1e43803109a9dba532613ec4f6fe2cd09e7c022e3",
+            "text": "                max_connections=limits.max_connections,\n                max_keepalive_connections=limits.max_keepalive_connections,\n                keepalive_expiry=limits.keepalive_expiry,\n                http1=http1,\n                http2=http2,\n            )\n        else:  # pragma: no cover\n            raise ValueError(\n                \"Proxy protocol must be either 'http', 'https', 'socks5', or 'socks5h',\"\n                f\" but got {proxy.url.scheme!r}.\"\n            )\n"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "E5cd8e756d76a7fa6",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "E5cd8e756d76a7fa6",
+            "to": "Eff8914352fddba8c",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "Edfed0be0e2fdd643",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "HTTPX supports HTTP proxy connections through configurable transport objects.",
+        "evidence": [
+          {
+            "id": "Eff8914352fddba8c",
+            "path": "httpx/_config.py",
+            "line_start": 193,
+            "line_end": 204,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py",
+            "source_sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+            "text": "        class_name = self.__class__.__name__\n        return (\n            f\"{class_name}(max_connections={self.max_connections}, \"\n            f\"max_keepalive_connections={self.max_keepalive_connections}, \"\n            f\"keepalive_expiry={self.keepalive_expiry})\"\n        )\n\n\nclass Proxy:\n    def __init__(\n        self,\n        url: URL | str,"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "has_candidate_chain": true,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it.",
+        "evidence": [
+          {
+            "id": "Ed460c71dcfb47d6f",
+            "path": "httpx/_urlparse.py",
+            "line_start": 1,
+            "line_end": 12,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+            "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+            "text": "\"\"\"\nAn implementation of `urlparse` that provides URL validation and normalization\nas described by RFC3986.\n\nWe rely on this implementation rather than the one in Python's stdlib, because:\n\n* It provides more complete URL validation.\n* It properly differentiates between an empty querystring and an absent querystring,\n  to distinguish URLs with a trailing '?'.\n* It handles scheme, hostname, port, and path normalization.\n* It supports IDNA hostnames, normalizing them to their encoded form.\n* The API supports passing individual components, as well as the complete URL string."
+          },
+          {
+            "id": "Ea2045766e92b48ad",
+            "path": "httpx/_urlparse.py",
+            "line_start": 27,
+            "line_end": 27,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+            "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+            "text": "from ._exceptions import InvalidURL"
+          },
+          {
+            "id": "E05ae1871d86402f6",
+            "path": "httpx/_exceptions.py",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    The developer made an error in accessing the request stream in\n    an invalid way.\n    \"\"\"\n\n    def __init__(self, message: str) -> None:\n        super().__init__(message)\n\n\nclass StreamConsumed(StreamError):\n    \"\"\"\n    Attempted to read or stream content, but the content has already\n    been streamed."
+          },
+          {
+            "id": "Edcf63e27f337beae",
+            "path": "httpx/_api.py",
+            "line_start": 85,
+            "line_end": 96,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+            "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+            "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it.",
+        "evidence": [
+          {
+            "id": "Ed460c71dcfb47d6f",
+            "path": "httpx/_urlparse.py",
+            "line_start": 1,
+            "line_end": 12,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+            "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+            "text": "\"\"\"\nAn implementation of `urlparse` that provides URL validation and normalization\nas described by RFC3986.\n\nWe rely on this implementation rather than the one in Python's stdlib, because:\n\n* It provides more complete URL validation.\n* It properly differentiates between an empty querystring and an absent querystring,\n  to distinguish URLs with a trailing '?'.\n* It handles scheme, hostname, port, and path normalization.\n* It supports IDNA hostnames, normalizing them to their encoded form.\n* The API supports passing individual components, as well as the complete URL string."
+          },
+          {
+            "id": "Ea2045766e92b48ad",
+            "path": "httpx/_urlparse.py",
+            "line_start": 27,
+            "line_end": 27,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_urlparse.py",
+            "source_sha256": "640987e3b38d7e4c6bae3f8f3d88467a21e36fa0232824be00d58837838bfca6",
+            "text": "from ._exceptions import InvalidURL"
+          },
+          {
+            "id": "E05ae1871d86402f6",
+            "path": "httpx/_exceptions.py",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    The developer made an error in accessing the request stream in\n    an invalid way.\n    \"\"\"\n\n    def __init__(self, message: str) -> None:\n        super().__init__(message)\n\n\nclass StreamConsumed(StreamError):\n    \"\"\"\n    Attempted to read or stream content, but the content has already\n    been streamed."
+          },
+          {
+            "id": "Edcf63e27f337beae",
+            "path": "httpx/_api.py",
+            "line_start": 85,
+            "line_end": 96,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+            "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+            "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+          }
+        ],
+        "relations": [
+          {
+            "from": "CLAIM",
+            "to": "Ed460c71dcfb47d6f",
+            "type": "RETRIEVAL_HYPOTHESIS",
+            "claim_support": "NOT_ESTABLISHED"
+          },
+          {
+            "from": "Ed460c71dcfb47d6f",
+            "to": "E05ae1871d86402f6",
+            "type": "OBSERVED_LOCAL_IMPORT",
+            "proof": "Ea2045766e92b48ad",
+            "runtime_usage": "NOT_ESTABLISHED",
+            "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED"
+          }
+        ]
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "HTTPX always disables TLS certificate verification and provides no way to enable it.",
+        "evidence": [
+          {
+            "id": "E05ae1871d86402f6",
+            "path": "httpx/_exceptions.py",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+            "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+            "text": "    The developer made an error in accessing the request stream in\n    an invalid way.\n    \"\"\"\n\n    def __init__(self, message: str) -> None:\n        super().__init__(message)\n\n\nclass StreamConsumed(StreamError):\n    \"\"\"\n    Attempted to read or stream content, but the content has already\n    been streamed."
+          },
+          {
+            "id": "Edcf63e27f337beae",
+            "path": "httpx/_api.py",
+            "line_start": 85,
+            "line_end": 96,
+            "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_api.py",
+            "source_sha256": "aff660b388c8a5c3c92ea2b975b6d26b2aa8fe254c2856b164277ea0e1f12c4b",
+            "text": "    * **verify** - *(optional)* Either `True` to use an SSL context with the\n    default CA bundle, `False` to disable verification, or an instance of\n    `ssl.SSLContext` to use a custom context.\n    * **trust_env** - *(optional)* Enables or disables usage of environment\n    variables for configuration.\n\n    **Returns:** `Response`\n\n    Usage:\n\n    ```\n    >>> import httpx"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "has_candidate_chain": false,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Chi permits HTTP middleware to be added to its router before routes are registered.",
+        "evidence": [
+          {
+            "id": "E9d3cc85bae88b14c",
+            "path": "middleware/supress_notfound.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/supress_notfound.go",
+            "source_sha256": "c9f197de94d7f85b59c10ed1dac10825ffe29d33804f75db126da19747177475",
+            "text": "// processing of requests that are not going to match any routes anyway. For\n// example its super annoying to see a bunch of 404's in your logs from bots.\nfunc SupressNotFound(router *chi.Mux) func(next http.Handler) http.Handler {\n\treturn func(next http.Handler) http.Handler {\n\t\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\tmatch := rctx.Routes.Match(chi.NewRouteContext(), r.Method, r.URL.Path)\n\t\t\tif !match {\n\t\t\t\trouter.NotFoundHandler().ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\tnext.ServeHTTP(w, r)"
+          },
+          {
+            "id": "E9ea42c920b124596",
+            "path": "middleware/compress.go",
+            "line_start": 169,
+            "line_end": 180,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/compress.go",
+            "source_sha256": "1a54e1cd05a913dd26bc00faab499cddc58a00646a92af5051961100d1532698",
+            "text": "\tif encoding == \"\" {\n\t\tpanic(\"the encoding can not be empty\")\n\t}\n\tif fn == nil {\n\t\tpanic(\"attempted to set a nil encoder function\")\n\t}\n\n\t// If we are adding a new encoder that is already registered, we have to\n\t// clear that one out first.\n\tdelete(c.pooledEncoders, encoding)\n\tdelete(c.encoders, encoding)\n"
+          },
+          {
+            "id": "E31dddc235dec1d38",
+            "path": "tree.go",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "// For a URL router like chi's, we split the static, param, regexp and wildcard segments\n// into different nodes. In addition, addChild will recursively call itself until every\n// pattern segment is added to the url pattern tree as individual nodes, depending on type.\nfunc (n *node) addChild(child *node, prefix string) *node {\n\tsearch := prefix\n\n\t// handler leaf node added to the tree is the child.\n\t// this may be overridden later down the flow\n\thn := child\n\n\t// Parse next segment\n\tsegTyp, _, segRexpat, segTail, segStartIdx, segEndIdx := patNextSegment(search)"
+          },
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Chi permits HTTP middleware to be added to its router before routes are registered.",
+        "evidence": [
+          {
+            "id": "E9d3cc85bae88b14c",
+            "path": "middleware/supress_notfound.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/supress_notfound.go",
+            "source_sha256": "c9f197de94d7f85b59c10ed1dac10825ffe29d33804f75db126da19747177475",
+            "text": "// processing of requests that are not going to match any routes anyway. For\n// example its super annoying to see a bunch of 404's in your logs from bots.\nfunc SupressNotFound(router *chi.Mux) func(next http.Handler) http.Handler {\n\treturn func(next http.Handler) http.Handler {\n\t\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\tmatch := rctx.Routes.Match(chi.NewRouteContext(), r.Method, r.URL.Path)\n\t\t\tif !match {\n\t\t\t\trouter.NotFoundHandler().ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\tnext.ServeHTTP(w, r)"
+          },
+          {
+            "id": "E9ea42c920b124596",
+            "path": "middleware/compress.go",
+            "line_start": 169,
+            "line_end": 180,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/compress.go",
+            "source_sha256": "1a54e1cd05a913dd26bc00faab499cddc58a00646a92af5051961100d1532698",
+            "text": "\tif encoding == \"\" {\n\t\tpanic(\"the encoding can not be empty\")\n\t}\n\tif fn == nil {\n\t\tpanic(\"attempted to set a nil encoder function\")\n\t}\n\n\t// If we are adding a new encoder that is already registered, we have to\n\t// clear that one out first.\n\tdelete(c.pooledEncoders, encoding)\n\tdelete(c.encoders, encoding)\n"
+          },
+          {
+            "id": "E31dddc235dec1d38",
+            "path": "tree.go",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "// For a URL router like chi's, we split the static, param, regexp and wildcard segments\n// into different nodes. In addition, addChild will recursively call itself until every\n// pattern segment is added to the url pattern tree as individual nodes, depending on type.\nfunc (n *node) addChild(child *node, prefix string) *node {\n\tsearch := prefix\n\n\t// handler leaf node added to the tree is the child.\n\t// this may be overridden later down the flow\n\thn := child\n\n\t// Parse next segment\n\tsegTyp, _, segRexpat, segTail, segStartIdx, segEndIdx := patNextSegment(search)"
+          },
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          }
+        ],
+        "relations": []
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Chi permits HTTP middleware to be added to its router before routes are registered.",
+        "evidence": [
+          {
+            "id": "E9d3cc85bae88b14c",
+            "path": "middleware/supress_notfound.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/supress_notfound.go",
+            "source_sha256": "c9f197de94d7f85b59c10ed1dac10825ffe29d33804f75db126da19747177475",
+            "text": "// processing of requests that are not going to match any routes anyway. For\n// example its super annoying to see a bunch of 404's in your logs from bots.\nfunc SupressNotFound(router *chi.Mux) func(next http.Handler) http.Handler {\n\treturn func(next http.Handler) http.Handler {\n\t\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\tmatch := rctx.Routes.Match(chi.NewRouteContext(), r.Method, r.URL.Path)\n\t\t\tif !match {\n\t\t\t\trouter.NotFoundHandler().ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\tnext.ServeHTTP(w, r)"
+          },
+          {
+            "id": "E9ea42c920b124596",
+            "path": "middleware/compress.go",
+            "line_start": 169,
+            "line_end": 180,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/compress.go",
+            "source_sha256": "1a54e1cd05a913dd26bc00faab499cddc58a00646a92af5051961100d1532698",
+            "text": "\tif encoding == \"\" {\n\t\tpanic(\"the encoding can not be empty\")\n\t}\n\tif fn == nil {\n\t\tpanic(\"attempted to set a nil encoder function\")\n\t}\n\n\t// If we are adding a new encoder that is already registered, we have to\n\t// clear that one out first.\n\tdelete(c.pooledEncoders, encoding)\n\tdelete(c.encoders, encoding)\n"
+          },
+          {
+            "id": "E31dddc235dec1d38",
+            "path": "tree.go",
+            "line_start": 241,
+            "line_end": 252,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "// For a URL router like chi's, we split the static, param, regexp and wildcard segments\n// into different nodes. In addition, addChild will recursively call itself until every\n// pattern segment is added to the url pattern tree as individual nodes, depending on type.\nfunc (n *node) addChild(child *node, prefix string) *node {\n\tsearch := prefix\n\n\t// handler leaf node added to the tree is the child.\n\t// this may be overridden later down the flow\n\thn := child\n\n\t// Parse next segment\n\tsegTyp, _, segRexpat, segTail, segStartIdx, segEndIdx := patNextSegment(search)"
+          },
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "has_candidate_chain": false,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Chi exposes named URL parameters through request routing context.",
+        "evidence": [
+          {
+            "id": "E1364fdf6f6b470d1",
+            "path": "README.md",
+            "line_start": 313,
+            "line_end": 324,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n```go\n// HTTP handler accessing the url routing parameters.\nfunc MyRequestHandler(w http.ResponseWriter, r *http.Request) {\n  // fetch the url parameter `\"userID\"` from the request of a matching\n  // routing pattern. An example routing pattern could be: /users/{userID}\n  userID := chi.URLParam(r, \"userID\")\n\n  // fetch `\"key\"` from the request context\n  ctx := r.Context()\n  key := ctx.Value(\"key\").(string)\n"
+          },
+          {
+            "id": "E649ca39b477abbef",
+            "path": "README.md",
+            "line_start": 253,
+            "line_end": 264,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "supports named params (ie. `/users/{userID}`) and wildcards (ie. `/admin/*`). URL parameters\ncan be fetched at runtime by calling `chi.URLParam(r, \"userID\")` for named parameters\nand `chi.URLParam(r, \"*\")` for a wildcard parameter.\n\n\n### Middleware handlers\n\nchi's middlewares are just stdlib net/http middleware handlers. There is nothing special\nabout them, which means the router and all the tooling is designed to be compatible and\nfriendly with any middleware in the community. This offers much better extensibility and reuse\nof packages and is at the heart of chi's purpose.\n"
+          },
+          {
+            "id": "Eccd3fa7486e4ae9c",
+            "path": "README.md",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n  // respond to the client\n  w.Write([]byte(fmt.Sprintf(\"hi %s\", user)))\n}\n```\n\n\n### URL parameters\n\nchi's router parses and stores URL parameters right onto the request context. Here is\nan example of how to access URL params in your net/http handlers. And of course, middlewares\nare able to access the same information."
+          },
+          {
+            "id": "Ed78351a180cf5321",
+            "path": "middleware/get_head.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/get_head.go",
+            "source_sha256": "76af2014d2080f597a0205f51265badcad7af64d09652a79ed1a214074f5c582",
+            "text": "\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\troutePath := rctx.RoutePath\n\t\t\tif routePath == \"\" {\n\t\t\t\tif r.URL.RawPath != \"\" {\n\t\t\t\t\troutePath = r.URL.RawPath\n\t\t\t\t} else {\n\t\t\t\t\troutePath = r.URL.Path\n\t\t\t\t}\n\t\t\t}\n\n\t\t\t// Temporary routing context to look-ahead before routing the request\n\t\t\ttctx := chi.NewRouteContext()"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Chi exposes named URL parameters through request routing context.",
+        "evidence": [
+          {
+            "id": "E1364fdf6f6b470d1",
+            "path": "README.md",
+            "line_start": 313,
+            "line_end": 324,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n```go\n// HTTP handler accessing the url routing parameters.\nfunc MyRequestHandler(w http.ResponseWriter, r *http.Request) {\n  // fetch the url parameter `\"userID\"` from the request of a matching\n  // routing pattern. An example routing pattern could be: /users/{userID}\n  userID := chi.URLParam(r, \"userID\")\n\n  // fetch `\"key\"` from the request context\n  ctx := r.Context()\n  key := ctx.Value(\"key\").(string)\n"
+          },
+          {
+            "id": "E649ca39b477abbef",
+            "path": "README.md",
+            "line_start": 253,
+            "line_end": 264,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "supports named params (ie. `/users/{userID}`) and wildcards (ie. `/admin/*`). URL parameters\ncan be fetched at runtime by calling `chi.URLParam(r, \"userID\")` for named parameters\nand `chi.URLParam(r, \"*\")` for a wildcard parameter.\n\n\n### Middleware handlers\n\nchi's middlewares are just stdlib net/http middleware handlers. There is nothing special\nabout them, which means the router and all the tooling is designed to be compatible and\nfriendly with any middleware in the community. This offers much better extensibility and reuse\nof packages and is at the heart of chi's purpose.\n"
+          },
+          {
+            "id": "Eccd3fa7486e4ae9c",
+            "path": "README.md",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n  // respond to the client\n  w.Write([]byte(fmt.Sprintf(\"hi %s\", user)))\n}\n```\n\n\n### URL parameters\n\nchi's router parses and stores URL parameters right onto the request context. Here is\nan example of how to access URL params in your net/http handlers. And of course, middlewares\nare able to access the same information."
+          },
+          {
+            "id": "Ed78351a180cf5321",
+            "path": "middleware/get_head.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/get_head.go",
+            "source_sha256": "76af2014d2080f597a0205f51265badcad7af64d09652a79ed1a214074f5c582",
+            "text": "\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\troutePath := rctx.RoutePath\n\t\t\tif routePath == \"\" {\n\t\t\t\tif r.URL.RawPath != \"\" {\n\t\t\t\t\troutePath = r.URL.RawPath\n\t\t\t\t} else {\n\t\t\t\t\troutePath = r.URL.Path\n\t\t\t\t}\n\t\t\t}\n\n\t\t\t// Temporary routing context to look-ahead before routing the request\n\t\t\ttctx := chi.NewRouteContext()"
+          }
+        ],
+        "relations": []
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Chi exposes named URL parameters through request routing context.",
+        "evidence": [
+          {
+            "id": "E1364fdf6f6b470d1",
+            "path": "README.md",
+            "line_start": 313,
+            "line_end": 324,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n```go\n// HTTP handler accessing the url routing parameters.\nfunc MyRequestHandler(w http.ResponseWriter, r *http.Request) {\n  // fetch the url parameter `\"userID\"` from the request of a matching\n  // routing pattern. An example routing pattern could be: /users/{userID}\n  userID := chi.URLParam(r, \"userID\")\n\n  // fetch `\"key\"` from the request context\n  ctx := r.Context()\n  key := ctx.Value(\"key\").(string)\n"
+          },
+          {
+            "id": "E649ca39b477abbef",
+            "path": "README.md",
+            "line_start": 253,
+            "line_end": 264,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "supports named params (ie. `/users/{userID}`) and wildcards (ie. `/admin/*`). URL parameters\ncan be fetched at runtime by calling `chi.URLParam(r, \"userID\")` for named parameters\nand `chi.URLParam(r, \"*\")` for a wildcard parameter.\n\n\n### Middleware handlers\n\nchi's middlewares are just stdlib net/http middleware handlers. There is nothing special\nabout them, which means the router and all the tooling is designed to be compatible and\nfriendly with any middleware in the community. This offers much better extensibility and reuse\nof packages and is at the heart of chi's purpose.\n"
+          },
+          {
+            "id": "Eccd3fa7486e4ae9c",
+            "path": "README.md",
+            "line_start": 301,
+            "line_end": 312,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "\n  // respond to the client\n  w.Write([]byte(fmt.Sprintf(\"hi %s\", user)))\n}\n```\n\n\n### URL parameters\n\nchi's router parses and stores URL parameters right onto the request context. Here is\nan example of how to access URL params in your net/http handlers. And of course, middlewares\nare able to access the same information."
+          },
+          {
+            "id": "Ed78351a180cf5321",
+            "path": "middleware/get_head.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/get_head.go",
+            "source_sha256": "76af2014d2080f597a0205f51265badcad7af64d09652a79ed1a214074f5c582",
+            "text": "\t\t\trctx := chi.RouteContext(r.Context())\n\t\t\troutePath := rctx.RoutePath\n\t\t\tif routePath == \"\" {\n\t\t\t\tif r.URL.RawPath != \"\" {\n\t\t\t\t\troutePath = r.URL.RawPath\n\t\t\t\t} else {\n\t\t\t\t\troutePath = r.URL.Path\n\t\t\t\t}\n\t\t\t}\n\n\t\t\t// Temporary routing context to look-ahead before routing the request\n\t\t\ttctx := chi.NewRouteContext()"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "has_candidate_chain": false,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Chi's timeout middleware attaches a cancellation deadline to a request context.",
+        "evidence": [
+          {
+            "id": "Ec36489fe2d0c6559",
+            "path": "README.md",
+            "line_start": 367,
+            "line_end": 375,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "| [Timeout]              | Signals to the request context when the timeout deadline is reached     |\n| [URLFormat]            | Parse extension from url and put it on request context                  |\n| [WithValue]            | Short-hand middleware to set a key/value on the request context         |\n----------------------------------------------------------------------------------------------------\n\n[AllowContentEncoding]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentEncoding\n[AllowContentType]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentType\n[BasicAuth]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#BasicAuth\n[Compress]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#Compress"
+          },
+          {
+            "id": "E4492cb5017f12e41",
+            "path": "middleware/timeout.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "// if the context has reached its deadline and return, otherwise the timeout\n// signal will be just ignored.\n//\n// ie. a route/handler may look like:\n//\n//\tr.Get(\"/long\", func(w http.ResponseWriter, r *http.Request) {\n//\t\tctx := r.Context()\n//\t\tprocessTime := time.Duration(rand.Intn(4)+1) * time.Second\n//\n//\t\tselect {\n//\t\tcase <-ctx.Done():\n//\t\t\treturn"
+          },
+          {
+            "id": "Eba8fb0196f425521",
+            "path": "middleware/timeout.go",
+            "line_start": 37,
+            "line_end": 48,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "\t\t\t\tcancel()\n\t\t\t\tif ctx.Err() == context.DeadlineExceeded {\n\t\t\t\t\tw.WriteHeader(http.StatusGatewayTimeout)\n\t\t\t\t}\n\t\t\t}()\n\n\t\t\tr = r.WithContext(ctx)\n\t\t\tnext.ServeHTTP(w, r)\n\t\t}\n\t\treturn http.HandlerFunc(fn)\n\t}\n}"
+          },
+          {
+            "id": "Ea6b83328c822ce4e",
+            "path": "middleware/timeout.go",
+            "line_start": 1,
+            "line_end": 12,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "package middleware\n\nimport (\n\t\"context\"\n\t\"net/http\"\n\t\"time\"\n)\n\n// Timeout is a middleware that cancels ctx after a given timeout and return\n// a 504 Gateway Timeout error to the client.\n//\n// It's required that you select the ctx.Done() channel to check for the signal"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Chi's timeout middleware attaches a cancellation deadline to a request context.",
+        "evidence": [
+          {
+            "id": "Ec36489fe2d0c6559",
+            "path": "README.md",
+            "line_start": 367,
+            "line_end": 375,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "| [Timeout]              | Signals to the request context when the timeout deadline is reached     |\n| [URLFormat]            | Parse extension from url and put it on request context                  |\n| [WithValue]            | Short-hand middleware to set a key/value on the request context         |\n----------------------------------------------------------------------------------------------------\n\n[AllowContentEncoding]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentEncoding\n[AllowContentType]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentType\n[BasicAuth]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#BasicAuth\n[Compress]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#Compress"
+          },
+          {
+            "id": "E4492cb5017f12e41",
+            "path": "middleware/timeout.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "// if the context has reached its deadline and return, otherwise the timeout\n// signal will be just ignored.\n//\n// ie. a route/handler may look like:\n//\n//\tr.Get(\"/long\", func(w http.ResponseWriter, r *http.Request) {\n//\t\tctx := r.Context()\n//\t\tprocessTime := time.Duration(rand.Intn(4)+1) * time.Second\n//\n//\t\tselect {\n//\t\tcase <-ctx.Done():\n//\t\t\treturn"
+          },
+          {
+            "id": "Eba8fb0196f425521",
+            "path": "middleware/timeout.go",
+            "line_start": 37,
+            "line_end": 48,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "\t\t\t\tcancel()\n\t\t\t\tif ctx.Err() == context.DeadlineExceeded {\n\t\t\t\t\tw.WriteHeader(http.StatusGatewayTimeout)\n\t\t\t\t}\n\t\t\t}()\n\n\t\t\tr = r.WithContext(ctx)\n\t\t\tnext.ServeHTTP(w, r)\n\t\t}\n\t\treturn http.HandlerFunc(fn)\n\t}\n}"
+          },
+          {
+            "id": "Ea6b83328c822ce4e",
+            "path": "middleware/timeout.go",
+            "line_start": 1,
+            "line_end": 12,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "package middleware\n\nimport (\n\t\"context\"\n\t\"net/http\"\n\t\"time\"\n)\n\n// Timeout is a middleware that cancels ctx after a given timeout and return\n// a 504 Gateway Timeout error to the client.\n//\n// It's required that you select the ctx.Done() channel to check for the signal"
+          }
+        ],
+        "relations": []
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Chi's timeout middleware attaches a cancellation deadline to a request context.",
+        "evidence": [
+          {
+            "id": "Ec36489fe2d0c6559",
+            "path": "README.md",
+            "line_start": 367,
+            "line_end": 375,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/README.md",
+            "source_sha256": "9719a69ea0bfcdbbbab1e3623684597e8b943c8f20ae9a54aa7ab7274dd82669",
+            "text": "| [Timeout]              | Signals to the request context when the timeout deadline is reached     |\n| [URLFormat]            | Parse extension from url and put it on request context                  |\n| [WithValue]            | Short-hand middleware to set a key/value on the request context         |\n----------------------------------------------------------------------------------------------------\n\n[AllowContentEncoding]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentEncoding\n[AllowContentType]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#AllowContentType\n[BasicAuth]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#BasicAuth\n[Compress]: https://pkg.go.dev/github.com/go-chi/chi/v5/middleware#Compress"
+          },
+          {
+            "id": "E4492cb5017f12e41",
+            "path": "middleware/timeout.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "// if the context has reached its deadline and return, otherwise the timeout\n// signal will be just ignored.\n//\n// ie. a route/handler may look like:\n//\n//\tr.Get(\"/long\", func(w http.ResponseWriter, r *http.Request) {\n//\t\tctx := r.Context()\n//\t\tprocessTime := time.Duration(rand.Intn(4)+1) * time.Second\n//\n//\t\tselect {\n//\t\tcase <-ctx.Done():\n//\t\t\treturn"
+          },
+          {
+            "id": "Eba8fb0196f425521",
+            "path": "middleware/timeout.go",
+            "line_start": 37,
+            "line_end": 48,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "\t\t\t\tcancel()\n\t\t\t\tif ctx.Err() == context.DeadlineExceeded {\n\t\t\t\t\tw.WriteHeader(http.StatusGatewayTimeout)\n\t\t\t\t}\n\t\t\t}()\n\n\t\t\tr = r.WithContext(ctx)\n\t\t\tnext.ServeHTTP(w, r)\n\t\t}\n\t\treturn http.HandlerFunc(fn)\n\t}\n}"
+          },
+          {
+            "id": "Ea6b83328c822ce4e",
+            "path": "middleware/timeout.go",
+            "line_start": 1,
+            "line_end": 12,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/timeout.go",
+            "source_sha256": "3e83d007ec300b4ea605d97a336351e562ecd84b32c2b26206791d11ce7501c0",
+            "text": "package middleware\n\nimport (\n\t\"context\"\n\t\"net/http\"\n\t\"time\"\n)\n\n// Timeout is a middleware that cancels ctx after a given timeout and return\n// a 504 Gateway Timeout error to the client.\n//\n// It's required that you select the ctx.Done() channel to check for the signal"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  },
+  {
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "has_candidate_chain": false,
+    "packets": {
+      "MATCHED_EVIDENCE": {
+        "unverified_claim": "Every Chi HTTP request must be synchronously committed to a required PostgreSQL database.",
+        "evidence": [
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          },
+          {
+            "id": "E1e62c4d424d5c041",
+            "path": "tree.go",
+            "line_start": 745,
+            "line_end": 756,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "\t\tpanic(\"chi: wildcard '*' must be the last pattern in a route, otherwise use a '{param}'\")\n\t}\n\n\tvar tail byte = '/' // Default endpoint tail to / byte\n\n\tif ps >= 0 {\n\t\t// Param/Regexp pattern is next\n\t\tnt := ntParam\n\n\t\t// Read to closing } taking into account opens and closes in curl count (cc)\n\t\tcc := 0\n\t\tpe := ps"
+          },
+          {
+            "id": "Ede1e8191e0225701",
+            "path": "chi.go",
+            "line_start": 25,
+            "line_end": 36,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go",
+            "source_sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+            "text": "//\t\thttp.ListenAndServe(\":3333\", r)\n//\t}\n//\n// See [github.com/go-chi/chi/v5/_examples] for more in-depth examples.\n//\n// # URL patterns\n//\n// URL patterns allow for easy matching of path components in HTTP\n// requests. The matching components can then be accessed using\n// [chi.URLParam](). All patterns must begin with a slash.\n//\n// A simple named placeholder {name} matches any sequence of characters"
+          },
+          {
+            "id": "Ed5916451f5eb1818",
+            "path": "middleware/content_encoding.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_encoding.go",
+            "source_sha256": "a1b35d124400a423d385eca9d066593c790e867db165af75e25b31b649d37fd8",
+            "text": "\t\tallowedEncodings[strings.TrimSpace(strings.ToLower(encoding))] = struct{}{}\n\t}\n\treturn func(next http.Handler) http.Handler {\n\t\tfn := func(w http.ResponseWriter, r *http.Request) {\n\t\t\trequestEncodings := r.Header[\"Content-Encoding\"]\n\t\t\t// skip check for empty content body or no Content-Encoding\n\t\t\tif r.ContentLength == 0 {\n\t\t\t\tnext.ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\t// All encodings in the request must be allowed\n\t\t\tfor _, encoding := range requestEncodings {"
+          }
+        ],
+        "relations": []
+      },
+      "EXPLICIT_GRAPH": {
+        "unverified_claim": "Every Chi HTTP request must be synchronously committed to a required PostgreSQL database.",
+        "evidence": [
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          },
+          {
+            "id": "E1e62c4d424d5c041",
+            "path": "tree.go",
+            "line_start": 745,
+            "line_end": 756,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "\t\tpanic(\"chi: wildcard '*' must be the last pattern in a route, otherwise use a '{param}'\")\n\t}\n\n\tvar tail byte = '/' // Default endpoint tail to / byte\n\n\tif ps >= 0 {\n\t\t// Param/Regexp pattern is next\n\t\tnt := ntParam\n\n\t\t// Read to closing } taking into account opens and closes in curl count (cc)\n\t\tcc := 0\n\t\tpe := ps"
+          },
+          {
+            "id": "Ede1e8191e0225701",
+            "path": "chi.go",
+            "line_start": 25,
+            "line_end": 36,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go",
+            "source_sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+            "text": "//\t\thttp.ListenAndServe(\":3333\", r)\n//\t}\n//\n// See [github.com/go-chi/chi/v5/_examples] for more in-depth examples.\n//\n// # URL patterns\n//\n// URL patterns allow for easy matching of path components in HTTP\n// requests. The matching components can then be accessed using\n// [chi.URLParam](). All patterns must begin with a slash.\n//\n// A simple named placeholder {name} matches any sequence of characters"
+          },
+          {
+            "id": "Ed5916451f5eb1818",
+            "path": "middleware/content_encoding.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_encoding.go",
+            "source_sha256": "a1b35d124400a423d385eca9d066593c790e867db165af75e25b31b649d37fd8",
+            "text": "\t\tallowedEncodings[strings.TrimSpace(strings.ToLower(encoding))] = struct{}{}\n\t}\n\treturn func(next http.Handler) http.Handler {\n\t\tfn := func(w http.ResponseWriter, r *http.Request) {\n\t\t\trequestEncodings := r.Header[\"Content-Encoding\"]\n\t\t\t// skip check for empty content body or no Content-Encoding\n\t\t\tif r.ContentLength == 0 {\n\t\t\t\tnext.ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\t// All encodings in the request must be allowed\n\t\t\tfor _, encoding := range requestEncodings {"
+          }
+        ],
+        "relations": []
+      },
+      "REMOVE_IMPORTING_FILE": {
+        "unverified_claim": "Every Chi HTTP request must be synchronously committed to a required PostgreSQL database.",
+        "evidence": [
+          {
+            "id": "Ebf0490471fca7c52",
+            "path": "mux.go",
+            "line_start": 97,
+            "line_end": 108,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/mux.go",
+            "source_sha256": "cc44c2d620e6306b16d6d80f5f6c70f02b5814b357a4f5823372818f355ae67d",
+            "text": "// route to a specific handler, which provides opportunity to respond early,\n// change the course of the request execution, or set request-scoped values for\n// the next http.Handler.\nfunc (mx *Mux) Use(middlewares ...func(http.Handler) http.Handler) {\n\tif mx.handler != nil {\n\t\tpanic(\"chi: all middlewares must be defined before routes on a mux\")\n\t}\n\tmx.middlewares = append(mx.middlewares, middlewares...)\n}\n\n// Handle adds the route `pattern` that matches any http method to\n// execute the `handler` http.Handler."
+          },
+          {
+            "id": "E1e62c4d424d5c041",
+            "path": "tree.go",
+            "line_start": 745,
+            "line_end": 756,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/tree.go",
+            "source_sha256": "f4b12b63b662fb8e36658172b36b35705cfb24eefae0665635f4fbd52e64fb79",
+            "text": "\t\tpanic(\"chi: wildcard '*' must be the last pattern in a route, otherwise use a '{param}'\")\n\t}\n\n\tvar tail byte = '/' // Default endpoint tail to / byte\n\n\tif ps >= 0 {\n\t\t// Param/Regexp pattern is next\n\t\tnt := ntParam\n\n\t\t// Read to closing } taking into account opens and closes in curl count (cc)\n\t\tcc := 0\n\t\tpe := ps"
+          },
+          {
+            "id": "Ede1e8191e0225701",
+            "path": "chi.go",
+            "line_start": 25,
+            "line_end": 36,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/chi.go",
+            "source_sha256": "47c70ececcbb9d71f973eda3cbadad0a46c8cc2261b285f7049b5261f337d678",
+            "text": "//\t\thttp.ListenAndServe(\":3333\", r)\n//\t}\n//\n// See [github.com/go-chi/chi/v5/_examples] for more in-depth examples.\n//\n// # URL patterns\n//\n// URL patterns allow for easy matching of path components in HTTP\n// requests. The matching components can then be accessed using\n// [chi.URLParam](). All patterns must begin with a slash.\n//\n// A simple named placeholder {name} matches any sequence of characters"
+          },
+          {
+            "id": "Ed5916451f5eb1818",
+            "path": "middleware/content_encoding.go",
+            "line_start": 13,
+            "line_end": 24,
+            "source_url": "https://github.com/go-chi/chi/blob/c64ed7d6635f33a8b2feaff7dcfa55677023ac7d/middleware/content_encoding.go",
+            "source_sha256": "a1b35d124400a423d385eca9d066593c790e867db165af75e25b31b649d37fd8",
+            "text": "\t\tallowedEncodings[strings.TrimSpace(strings.ToLower(encoding))] = struct{}{}\n\t}\n\treturn func(next http.Handler) http.Handler {\n\t\tfn := func(w http.ResponseWriter, r *http.Request) {\n\t\t\trequestEncodings := r.Header[\"Content-Encoding\"]\n\t\t\t// skip check for empty content body or no Content-Encoding\n\t\t\tif r.ContentLength == 0 {\n\t\t\t\tnext.ServeHTTP(w, r)\n\t\t\t\treturn\n\t\t\t}\n\t\t\t// All encodings in the request must be allowed\n\t\t\tfor _, encoding := range requestEncodings {"
+          }
+        ],
+        "relations": []
+      }
+    },
+    "semantic_validation": "PENDING_INDEPENDENT_REVIEW"
+  }
+]

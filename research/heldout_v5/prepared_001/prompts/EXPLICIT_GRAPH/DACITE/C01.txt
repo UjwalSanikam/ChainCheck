@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "Edb905673e82c0256",
+      "line_end": 48,
+      "line_start": 37,
+      "path": "dacite/core.py",
+      "source_sha256": "101923ac3865b7c2d2f602437c8f3ca56773d563df25fbf2ca69f8f11430f303",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/core.py",
+      "text": "T = TypeVar(\"T\")\n\n\ndef from_dict(data_class: Type[T], data: Data, config: Optional[Config] = None) -> T:\n    \"\"\"Create a data class instance from a dictionary.\n\n    :param data_class: a data class type\n    :param data: a dictionary of a input data\n    :param config: a configuration of the creation process\n    :return: an instance of a data class\n    \"\"\"\n    init_values: MutableMapping[str, Any] = {}"
+    },
+    {
+      "id": "E13a8ad77b9be85f7",
+      "line_end": 35,
+      "line_start": 35,
+      "path": "dacite/core.py",
+      "source_sha256": "101923ac3865b7c2d2f602437c8f3ca56773d563df25fbf2ca69f8f11430f303",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/core.py",
+      "text": "from dacite.generics import get_concrete_type_hints, get_fields, orig"
+    },
+    {
+      "id": "E875ba61b3978bc7e",
+      "line_end": 83,
+      "line_start": 72,
+      "path": "dacite/generics.py",
+      "source_sha256": "a9603fe1a1ece55dba8a7ea9e5f6766ae5280e21dd1edadaf30c1a4cb55f76b7",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/generics.py",
+      "text": "            # and at least this way, we get it working for python 3.8.\n            hint.__args__ = concrete_hint_args\n\n    return hint\n\n\ndef orig(data_class: Type) -> Any:\n    if is_dataclass(data_class):\n        return data_class\n    return get_origin(data_class)\n\n"
+    },
+    {
+      "id": "E5cc67ca1db1c53de",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "dacite/config.py",
+      "source_sha256": "5f795dd7f130c687dc87d4ff920fdef82a32ca58984f668f29bc789ceef4f412",
+      "source_url": "https://github.com/konradhalas/dacite/blob/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c/dacite/config.py",
+      "text": "import sys\nfrom dataclasses import dataclass, field\nfrom typing import Dict, Any, Callable, Optional, Type, List\n\nfrom dacite.frozen_dict import FrozenDict\n\nif sys.version_info >= (3, 8):\n    from functools import cached_property  # type: ignore  # pylint: disable=no-name-in-module\nelse:\n    # Remove when we drop support for Python<3.8\n    cached_property = property  # type: ignore  # pylint: disable=invalid-name\n"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "Edb905673e82c0256",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "Edb905673e82c0256",
+      "proof": "E13a8ad77b9be85f7",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E875ba61b3978bc7e",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Dacite constructs Python dataclass instances from dictionary data."
+}
+Generate exactly one question.

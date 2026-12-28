@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "Efb65fdb91b537ddc",
+      "line_end": 12,
+      "line_start": 1,
+      "path": "loguru/_simple_sinks.py",
+      "source_sha256": "7585e5a59c744ca62ad8c864678e2b934d054dc2dcb39573d3d2344048355590",
+      "source_url": "https://github.com/Delgan/loguru/blob/2072dd03ed4cc43aa820adab9d434019552771dd/loguru/_simple_sinks.py",
+      "text": "import inspect\nimport logging\nimport weakref\n\nfrom ._asyncio_loop import get_running_loop, get_task_loop\n\n\nclass StreamSink:\n    \"\"\"A sink that writes log messages to a stream object.\n\n    Parameters\n    ----------"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Loguru routes logged messages to configurable output sinks."
+}
+Generate exactly one question.

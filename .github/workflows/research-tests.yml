@@ -1,0 +1,42 @@
+name: Reproducible offline checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      CHAINCHECK_USE_TRANSFORMER: '0'
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements-research.txt
+            requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pip check
+      - run: python scripts/check_maintenance.py
+      - run: python scripts/check_documentation.py
+      - name: Offline tests (external archives explicitly skipped)
+        run: python -m pytest -p no:cacheprovider --junitxml=offline-tests.xml
+      - name: Verify committed public-pilot outputs without model access
+        run: python -m src.eval.publication_readiness --check-pilot
+      - name: Evaluate claim conformance and recorded question outcomes
+        run: python -m scripts.evaluate_automated --output automated-evaluation.json

@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E74b83be3fb8766d1",
+      "line_end": 252,
+      "line_start": 241,
+      "path": "src/urllib3/connectionpool.py",
+      "source_sha256": "aa301463b0c5e9dc3d11a155ccdb08ceefdcd8b08cc55e086e0764284d63d314",
+      "source_url": "https://github.com/urllib3/urllib3/blob/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d/src/urllib3/connectionpool.py",
+      "text": "\n    def _new_conn(self) -> BaseHTTPConnection:\n        \"\"\"\n        Return a fresh :class:`HTTPConnection`.\n        \"\"\"\n        self.num_connections += 1\n        log.debug(\n            \"Starting new HTTP connection (%d): %s:%s\",\n            self.num_connections,\n            self.host,\n            self.port or \"80\",\n        )"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Urllib3 reuses HTTP connections through connection pools."
+}
+Generate exactly one question.

@@ -1,0 +1,3 @@
+{
+  "question": "Does the HTTPX library always disable TLS certificate verification, or is there an option to enable it as suggested in the documentation [E1]?"
+}

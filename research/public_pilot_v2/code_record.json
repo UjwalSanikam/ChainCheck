@@ -1,0 +1,14 @@
+{
+  "schema_version": "research-code-record-v2",
+  "recorded_at": "2026-11-21",
+  "code_sha256": {
+    "src/eval/public_pilot.py": "d14f05f12b6851e03c7d6e5cf886bc2997e46788a4730e3b7816642636d2117f",
+    "src/eval/experiment_generation.py": "c0c416880c744b4c53a08172d22f44e96eb961bc23c0acd242a71878d0f7793d",
+    "src/eval/artifact_integrity.py": "6c54dc18a3b35db6fac1a472a87b6bf8b45b15388ea58afba76ff067afb064e4",
+    "src/eval/human_analysis.py": "13caa71626f27b956f4a19ad32644ed297701ebb423fd065d99ca6fe284e4907",
+    "src/eval/formal_evaluation.py": "5f25cd928d7758170d78e81b45b0bcb81b7e93e90c2cd21dc285e06161964242",
+    "scripts/smoke_pipeline.py": "078bf183dc8b04380552c5541428d2f3c64e3cf950df0137c3ea1a9a17ef93db"
+  },
+  "generation_runner": "src/eval/public_pilot.py",
+  "note": "Post-run source/environment record; exact prompts and pre-generation model/source configuration are preserved in run_001. Evaluator and smoke-reporting code were improved after generation; outputs were not regenerated."
+}

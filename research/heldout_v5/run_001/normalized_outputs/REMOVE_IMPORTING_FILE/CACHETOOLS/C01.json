@@ -1,0 +1,3 @@
+{
+  "question": "How is the time-to-live (TTL) functionality implemented for cache items in the `ttl_cache` decorator?"
+}

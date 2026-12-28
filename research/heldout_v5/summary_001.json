@@ -1,0 +1,360 @@
+{
+  "study_id": "repository-heldout-v5",
+  "project_repository_disjoint": true,
+  "model_pretraining_disjoint": "UNKNOWN_NOT_CLAIMED",
+  "repositories": 34,
+  "claims": 34,
+  "planned_generations": 102,
+  "successful_generations": 99,
+  "artifact_integrity": "FAIL",
+  "artifact_errors": [
+    "REMOVE_IMPORTING_FILE/BABEL/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/BABEL/C01: generation status is not SUCCESS",
+    "REMOVE_IMPORTING_FILE/BACKOFF/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/BACKOFF/C01: generation status is not SUCCESS",
+    "REMOVE_IMPORTING_FILE/COLORAMA/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/COLORAMA/C01: generation status is not SUCCESS"
+  ],
+  "repository_complete_generations": 31,
+  "repository_completion_wilson_95": [
+    0.7703951343719114,
+    0.9695340563253515
+  ],
+  "interval_scope": "Descriptive binomial working-model interval; purposive/related projects limit population interpretation",
+  "path_repositories": 33,
+  "questions_with_unknown_citations": 1,
+  "sample_size_plan": {
+    "repositories": 34,
+    "claims_per_repository": 1,
+    "model_calls": 102,
+    "unit": "repository, not generation",
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "planning_mean_difference": 0.5,
+    "assumed_sd_paired_repository_difference": 1.0,
+    "justification": "Normal paired-mean approximation gives 32 repositories; 34 allows a small-sample margin. Assumed effect and SD are planning assumptions, not estimates. Actual human-outcome power is unverified until independent ratings. Purposive sampling limits population inference regardless of n."
+  },
+  "human_usefulness": "AWAITING_INDEPENDENT_RATINGS",
+  "semantic_grounding": "AWAITING_INDEPENDENT_LABELS",
+  "diagnostics": {
+    "planned": 102,
+    "recorded": 102,
+    "successful": 99,
+    "pairs": [
+      {
+        "case_id": "ATTRS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "DACITE",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "PYDANTIC",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "MARSHMALLOW",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "DATEUTIL",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "ARROW",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "PENDULUM",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "BABEL",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": false,
+        "graph_changes_text": null,
+        "removal_changes_text": null,
+        "citation_errors": []
+      },
+      {
+        "case_id": "PACKAGING",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "PLATFORMDIRS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "FASTENERS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "CACHETOOLS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "TENACITY",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "BACKOFF",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": false,
+        "graph_changes_text": null,
+        "removal_changes_text": null,
+        "citation_errors": [
+          {
+            "condition": "MATCHED_EVIDENCE",
+            "unknown_id": "E2caff536bb88"
+          }
+        ]
+      },
+      {
+        "case_id": "MORE_ITERTOOLS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "BOLTONS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "TOOLZ",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "TQDM",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "RICH",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "LOGURU",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "STRUCTLOG",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "COLORAMA",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": false,
+        "graph_changes_text": null,
+        "removal_changes_text": null,
+        "citation_errors": []
+      },
+      {
+        "case_id": "REQUESTS",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "URLLIB3",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "AIOHTTP",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "TORNADO",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "SCRAPY",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "CELERY",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "RQ",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "DRAMATIQ",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "SCHEDULE",
+        "claim_id": "C01",
+        "has_candidate_chain": false,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": false,
+        "citation_errors": []
+      },
+      {
+        "case_id": "APSCHEDULER",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "WATCHDOG",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      },
+      {
+        "case_id": "PARAMIKO",
+        "claim_id": "C01",
+        "has_candidate_chain": true,
+        "complete_pair": true,
+        "graph_changes_text": true,
+        "removal_changes_text": true,
+        "citation_errors": []
+      }
+    ],
+    "quality_effect": "NOT_MEASURED",
+    "semantic_necessity": "NOT_MEASURED"
+  },
+  "conclusion": "Completed automated held-out transfer test; no quality improvement or validated human-outcome power claim"
+}

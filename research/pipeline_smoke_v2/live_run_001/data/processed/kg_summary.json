@@ -1,0 +1,11 @@
+{
+  "total_nodes": 0,
+  "total_edges": 0,
+  "node_types": {},
+  "edge_types": {},
+  "high_risk_libraries": [],
+  "hub_nodes_by_in_degree": [],
+  "hub_nodes_by_out_degree": [],
+  "is_weakly_connected": false,
+  "weakly_connected_components": 0
+}

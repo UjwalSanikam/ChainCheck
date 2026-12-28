@@ -1,0 +1,3 @@
+{
+  "question": "How does Pendulum handle and validate timezone inputs to ensure they are valid before performing datetime operations?"
+}

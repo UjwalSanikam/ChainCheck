@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E85ba6980bf9b5bd5",
+      "line_end": 804,
+      "line_start": 793,
+      "path": "src/packaging/pylock.py",
+      "source_sha256": "a82067c8acbaf9c93b8bf24c1dd0ffe909b97f47bbf18f1fc5524aaf2e797c75",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/pylock.py",
+      "text": "            # #. If :ref:`pylock-packages-requires-python` is specified, check if it is\n            #    satisfied; an error MUST be raised if it isn't.\n            if package.requires_python and not package.requires_python.contains(\n                env_python_full_version,\n            ):\n                raise PylockSelectError(\n                    f\"python_full_version {env_python_full_version!r} \"\n                    f\"in provided environment does not satisfy the Python version \"\n                    f\"requirement {str(package.requires_python)!r} for package \"\n                    f\"{package.name!r} at packages[{package_index}]\"\n                )\n"
+    },
+    {
+      "id": "E61d7bef421dd57e8",
+      "line_end": 43,
+      "line_start": 43,
+      "path": "src/packaging/pylock.py",
+      "source_sha256": "a82067c8acbaf9c93b8bf24c1dd0ffe909b97f47bbf18f1fc5524aaf2e797c75",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/pylock.py",
+      "text": "from .specifiers import SpecifierSet"
+    },
+    {
+      "id": "Ec91354d69f036000",
+      "line_end": 288,
+      "line_start": 277,
+      "path": "src/packaging/specifiers.py",
+      "source_sha256": "089b4da6ca6264bbaeb0c57b4b0906cef8a349b33801491b17c769d85efc105e",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/specifiers.py",
+      "text": "                          # since versions can be enclosed in them.\n            )\n            |\n            (?:\n                # The (non)equality operators allow for wild card and local\n                # versions to be specified so we have to define these two\n                # operators separately to enable that.\n                (?:==|!=)            # Only match for equals and not equals\n\n                \\s*+\n                v?+\n                (?:[0-9]++!)?+          # epoch"
+    },
+    {
+      "id": "Ee88541d2c7f0a246",
+      "line_end": 730,
+      "line_start": 720,
+      "path": "src/packaging/markers.py",
+      "source_sha256": "747409a30bcd686f490c787d1dbf94cc887b20830115787c2d5a1d59bf2d52ff",
+      "source_url": "https://github.com/pypa/packaging/blob/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a/src/packaging/markers.py",
+      "text": "        canonicalized and ``python_full_version`` is not repaired. The mapping\n        may come from :func:`prepare_environment` or be supplied by the caller.\n        If changing ``extra`` between evaluations, normalize its value with\n        :func:`packaging.utils.canonicalize_name` first.\n\n        :param environment: The environment to evaluate against, normally from\n            :func:`prepare_environment`.\n        :raises UndefinedComparison: If the marker uses a comparison on values\n            that are not valid versions per the :ref:`specification of version\n            specifiers <pypug:version-specifiers>`, or ``extra`` holds\n            something other than a string or a set, or a set of extras is used"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E85ba6980bf9b5bd5",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E85ba6980bf9b5bd5",
+      "proof": "E61d7bef421dd57e8",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "Ec91354d69f036000",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Packaging parses Python package versions and compares them against version specifiers."
+}
+Generate exactly one question.

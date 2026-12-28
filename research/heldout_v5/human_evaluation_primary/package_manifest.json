@@ -1,0 +1,22 @@
+{
+  "status": "AWAITING_REAL_INDEPENDENT_RATINGS",
+  "items": 68,
+  "repositories": 34,
+  "conditions": [
+    "MATCHED_EVIDENCE",
+    "EXPLICIT_GRAPH"
+  ],
+  "annotators": 3,
+  "comparison_scope": "Predeclared primary comparison; every selected repository included",
+  "full_three_condition_artifact_status": "FAIL",
+  "secondary_failures_hidden": false,
+  "full_audit_errors": [
+    "REMOVE_IMPORTING_FILE/BABEL/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/BABEL/C01: generation status is not SUCCESS",
+    "REMOVE_IMPORTING_FILE/BACKOFF/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/BACKOFF/C01: generation status is not SUCCESS",
+    "REMOVE_IMPORTING_FILE/COLORAMA/C01: invalid question artifacts: 'NoneType' object has no attribute 'strip'",
+    "REMOVE_IMPORTING_FILE/COLORAMA/C01: generation status is not SUCCESS"
+  ],
+  "quality_scores_generated": false
+}

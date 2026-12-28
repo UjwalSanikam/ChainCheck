@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask's default session handling ensure that session payloads are encrypted and inaccessible to clients?"
+}

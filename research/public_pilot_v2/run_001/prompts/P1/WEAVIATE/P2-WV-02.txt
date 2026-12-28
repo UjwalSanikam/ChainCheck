@@ -1,0 +1,11 @@
+{
+  "claim_text": "Applications can access Weaviate through a gRPC interface.",
+  "public_documentation": [
+    {
+      "quote": "gRPC API",
+      "source_sha256": "0123d30defd019c4b5ead051aa2c977431c4c6d6657cad81bd8a8faa7bbc87c5",
+      "source_url": "https://raw.githubusercontent.com/weaviate/weaviate/e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f/README.md"
+    }
+  ]
+}
+Generate exactly one question.

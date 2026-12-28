@@ -1,0 +1,3 @@
+{
+  "question": "How does the `from_dict` function in `dacite/core.py` ensure type safety when creating data class instances from dictionaries?"
+}

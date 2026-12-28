@@ -1,0 +1,9 @@
+{
+  "schema_version": "public-pilot-v2",
+  "planned": 18,
+  "successful": 18,
+  "failed": 0,
+  "historical_experiment_reproduction": false,
+  "multi_hop_evaluation": false,
+  "quality_evaluation": "AWAITING_INDEPENDENT_ANNOTATION"
+}

@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "total_questions": 2,
+    "by_category": {
+      "Dependency Risk": 2
+    },
+    "with_licence_conflict": 0,
+    "with_patent_node": 0
+  },
+  "questions": [
+    {
+      "chain_id": "chain_0001",
+      "question": "Do you use AES-256 encryption to protect stored data, and if so, what specific dependencies does this introduce and how will you ensure their long-term maintenance and security?",
+      "question_category": "Dependency Risk",
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "chain_score": 0.9,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: Our security architecture uses AES-256 encryption to protect stored data.",
+        "hop_2": [
+          "claim_0002",
+          "crypto_auth"
+        ],
+        "hop_3": "crypto_auth",
+        "evidence_source": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0002",
+        "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+        "risk_node": "crypto_auth",
+        "risk_type": "Dependency",
+        "relationship": "DEPENDENCY",
+        "has_patent_node": false,
+        "has_licence_conflict": false,
+        "path_length": 1,
+        "confidence_score": 0.9,
+        "reasoning_path": [
+          "claim_0002",
+          "crypto_auth"
+        ],
+        "relationship_basis": "inferred"
+      },
+      "provider_used": "ollama/qwen2.5:14b"
+    },
+    {
+      "chain_id": "chain_0002",
+      "question": "Do you use AES-256 encryption for cryptographic authentication, and if so, how does this dependency affect your security architecture's commercialization and maintenance?",
+      "question_category": "Dependency Risk",
+      "has_licence_conflict": false,
+      "has_patent_node": false,
+      "chain_score": 0.81,
+      "audit_trail": {
+        "hop_1": "Pitch deck claim: Our security architecture uses AES-256 encryption to protect stored data.",
+        "hop_2": [
+          "claim_0002",
+          "crypto_auth",
+          "cryptography"
+        ],
+        "hop_3": "cryptography",
+        "evidence_source": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\data\\processed\\structured_evidence.json"
+      },
+      "raw_provenance": {
+        "claim_id": "claim_0002",
+        "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+        "risk_node": "cryptography",
+        "risk_type": "Dependency",
+        "relationship": "DEPENDENCY",
+        "has_patent_node": false,
+        "has_licence_conflict": false,
+        "path_length": 2,
+        "confidence_score": 0.81,
+        "reasoning_path": [
+          "claim_0002",
+          "crypto_auth",
+          "cryptography"
+        ],
+        "relationship_basis": "inferred"
+      },
+      "provider_used": "ollama/qwen2.5:14b"
+    }
+  ]
+}

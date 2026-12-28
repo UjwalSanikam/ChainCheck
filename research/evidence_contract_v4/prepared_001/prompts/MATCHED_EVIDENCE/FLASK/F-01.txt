@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "Efa9ddff5f4bd462a",
+      "line_end": 132,
+      "line_start": 121,
+      "path": "src/flask/sessions.py",
+      "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+      "text": "    To replace the session interface on an application all you have to do\n    is to assign :attr:`flask.Flask.session_interface`::\n\n        app = Flask(__name__)\n        app.session_interface = MySessionInterface()\n\n    Multiple requests with the same session may be sent and handled\n    concurrently. When implementing a new session interface, consider\n    whether reads or writes to the backing store must be synchronized.\n    There is no guarantee on the order in which the session for each\n    request is opened or saved, it will occur in the order that requests\n    begin and end processing."
+    },
+    {
+      "id": "Edf5e2244f8dc9744",
+      "line_end": 19,
+      "line_start": 19,
+      "path": "src/flask/sessions.py",
+      "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+      "text": "    from .app import Flask"
+    },
+    {
+      "id": "E6a22c9101b724ad1",
+      "line_end": 1686,
+      "line_start": 1681,
+      "path": "src/flask/app.py",
+      "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+      "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+    },
+    {
+      "id": "E7a68a78450939a11",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "pyproject.toml",
+      "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+      "text": "    \"Intended Audience :: Developers\",\n    \"Operating System :: OS Independent\",\n    \"Programming Language :: Python\",\n    \"Topic :: Internet :: WWW/HTTP :: Dynamic Content\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI :: Application\",\n    \"Topic :: Software Development :: Libraries :: Application Frameworks\",\n    \"Typing :: Typed\",\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"blinker>=1.9.0\","
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests."
+}
+Generate exactly one question.

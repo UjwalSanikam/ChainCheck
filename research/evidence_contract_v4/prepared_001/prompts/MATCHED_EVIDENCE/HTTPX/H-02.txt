@@ -1,0 +1,43 @@
+{
+  "evidence": [
+    {
+      "id": "Efc02b8354db550b5",
+      "line_end": 1320,
+      "line_start": 1309,
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "    An asynchronous HTTP client, with connection pooling, HTTP/2, redirects,\n    cookie persistence, etc.\n\n    It can be shared between tasks.\n\n    Usage:\n\n    ```python\n    >>> async with httpx.AsyncClient() as client:\n    >>>     response = await client.get('https://example.org')\n    ```\n"
+    },
+    {
+      "id": "E25afb2988eb3e207",
+      "line_end": 28,
+      "line_start": 23,
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "from ._exceptions import (\n    InvalidURL,\n    RemoteProtocolError,\n    TooManyRedirects,\n    request_context,\n)"
+    },
+    {
+      "id": "E359d97216a2c1c6f",
+      "line_end": 168,
+      "line_start": 157,
+      "path": "httpx/_exceptions.py",
+      "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+      "text": "\nclass PoolTimeout(TimeoutException):\n    \"\"\"\n    Timed out waiting to acquire a connection from the pool.\n    \"\"\"\n\n\n# Core networking exceptions...\n\n\nclass NetworkError(TransportError):\n    \"\"\""
+    },
+    {
+      "id": "E8014435e19c2c7b3",
+      "line_end": 600,
+      "line_start": 589,
+      "path": "httpx/_client.py",
+      "source_sha256": "ed717b3ac00debb48d089daeb4dd7fbaf47cb5642ebc4a6e76f3a2fc6cfc0f70",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_client.py",
+      "text": "                else Timeout(self.timeout)\n            )\n            request.extensions = dict(**request.extensions, timeout=timeout.as_dict())\n\n\nclass Client(BaseClient):\n    \"\"\"\n    An HTTP client, with connection pooling, HTTP/2, redirects, cookie persistence, etc.\n\n    It can be shared between threads.\n\n    Usage:"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "HTTPX can enable HTTP/2 in its HTTP transport and connection pool."
+}
+Generate exactly one question.

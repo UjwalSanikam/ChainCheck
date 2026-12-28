@@ -1,0 +1,3 @@
+{
+  "question": "How can HTTPX enable HTTP/2 in its HTTP transport and connection pool, given the lack of specific configuration options or documentation provided [E1]?"
+}

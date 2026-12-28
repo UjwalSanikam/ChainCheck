@@ -1,0 +1,3 @@
+{
+  "question": "How does `attr.s` ensure the correct collection of attributes from base classes according to the method resolution order (MRO)? [E89570bfc477a56c6]"
+}

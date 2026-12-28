@@ -1,0 +1,3 @@
+{
+  "question": "Does the _new_conn method in urllib3 indicate the creation of a new connection rather than reusing an existing one from a pool, and if so, how are existing connections reused? [E74b83be3fb8766d1]"
+}

@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E2572e0b49fe5b309",
+      "line_end": 753,
+      "line_start": 742,
+      "path": "arrow/arrow.py",
+      "source_sha256": "69ed467b857b002091d1a490b27560416bad0a6422f52086e6753f1f8fe74c73",
+      "source_url": "https://github.com/arrow-py/arrow/blob/2224255c4acc594d734cef0bbc83360452a67983/arrow/arrow.py",
+      "text": "        :param tz: (optional) A timezone expression.  Defaults to UTC.\n        :param bounds: (optional) a ``str`` of either '()', '(]', '[)', or '[]' that specifies\n            whether to include or exclude the start and end values in the intervals. '(' excludes\n            the start, '[' includes the start, ')' excludes the end, and ']' includes the end.\n            If the bounds are not specified, the default bound '[)' is used.\n        :param exact: (optional) whether to have the first timespan start exactly\n            at the time specified by ``start`` and the final interval truncated\n            so as not to extend beyond ``end``.\n\n        Supported frame values: year, quarter, month, week, day, hour, minute, second\n\n        Recognized datetime expressions:"
+    },
+    {
+      "id": "E75371abbb39ceb41",
+      "line_end": 36,
+      "line_start": 36,
+      "path": "arrow/arrow.py",
+      "source_sha256": "69ed467b857b002091d1a490b27560416bad0a6422f52086e6753f1f8fe74c73",
+      "source_url": "https://github.com/arrow-py/arrow/blob/2224255c4acc594d734cef0bbc83360452a67983/arrow/arrow.py",
+      "text": "from arrow import formatter, locales, parser, util"
+    },
+    {
+      "id": "E873a614a4407ed60",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "arrow/parser.py",
+      "source_sha256": "ca54b001adfe8689e9c51bc5b1920813274ff6d4a530edf6e06608d20eb1142f",
+      "source_url": "https://github.com/arrow-py/arrow/blob/2224255c4acc594d734cef0bbc83360452a67983/arrow/parser.py",
+      "text": "    Literal,\n    Match,\n    Optional,\n    Pattern,\n    SupportsFloat,\n    SupportsInt,\n    Tuple,\n    TypedDict,\n    Union,\n    cast,\n    overload,\n)"
+    },
+    {
+      "id": "E9082aff21fc942f0",
+      "line_end": 348,
+      "line_start": 337,
+      "path": "arrow/arrow.py",
+      "source_sha256": "69ed467b857b002091d1a490b27560416bad0a6422f52086e6753f1f8fe74c73",
+      "source_url": "https://github.com/arrow-py/arrow/blob/2224255c4acc594d734cef0bbc83360452a67983/arrow/arrow.py",
+      "text": "    @classmethod\n    def fromdate(cls, date: dt_date, tzinfo: Optional[TZ_EXPR] = None) -> \"Arrow\":\n        \"\"\"Constructs an :class:`Arrow <arrow.arrow.Arrow>` object from a ``date`` and optional\n        replacement timezone.  All time values are set to 0.\n\n        :param date: the ``date``\n        :param tzinfo: (optional) A :ref:`timezone expression <tz-expr>`.  Defaults to UTC.\n\n        \"\"\"\n\n        if tzinfo is None:\n            tzinfo = timezone.utc"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E2572e0b49fe5b309",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E2572e0b49fe5b309",
+      "proof": "E75371abbb39ceb41",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E873a614a4407ed60",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Arrow supports shifting date and time values by relative time intervals."
+}
+Generate exactly one question.

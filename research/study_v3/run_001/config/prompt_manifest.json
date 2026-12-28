@@ -1,0 +1,1289 @@
+[
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/CLAIM_ONLY/FLASK/F-01.txt",
+    "prompt_hash": "53b113d0d5fdb0fbc528a6776ff704b73092d6385665ae219e42a189acf20636",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/BM25/FLASK/F-01.txt",
+    "prompt_hash": "05f6d3a1d77a64d9b4420786d8c4557c115fa27830ebcdf8f64b2219fc2973a8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/MINILM/FLASK/F-01.txt",
+    "prompt_hash": "13e4b36c5371cece72342ca51e3a5fa00bdda81ba515d015015e9715604fb52a",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/IMPORT_GRAPH/FLASK/F-01.txt",
+    "prompt_hash": "eb3956c25b140f7f97381f2882e198dcc392ff1c16e1f6287dfca561ab3bdc1f",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/NO_GRAPH/FLASK/F-01.txt",
+    "prompt_hash": "05f6d3a1d77a64d9b4420786d8c4557c115fa27830ebcdf8f64b2219fc2973a8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "FLASK",
+    "claim_id": "F-01",
+    "prompt_path": "prompts/REMOVE_BRIDGE/FLASK/F-01.txt",
+    "prompt_hash": "649f0f1261894f8d7987151d387f7f398bdb96aed5a2184cb1ead550aaf447b8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E1",
+      "E2"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/CLAIM_ONLY/FLASK/F-02.txt",
+    "prompt_hash": "84016bc9bcb727d49db4d7cb821f6de70668cec6567cfc4bc4b032fe43bc7ffd",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/BM25/FLASK/F-02.txt",
+    "prompt_hash": "1eb1386b1be07f2462ea3434983436e99a7dd78950158d7daf85c3dcc53b1484",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/MINILM/FLASK/F-02.txt",
+    "prompt_hash": "f791cc4676c3cc62c546aef4bb3af823576ba16e298d54e2d7c5992f2b8cdc51",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/IMPORT_GRAPH/FLASK/F-02.txt",
+    "prompt_hash": "7f64bfc2b5e98e14652c1fee28b22519b5a4411ab3426a009a2054fdf7ac3433",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/NO_GRAPH/FLASK/F-02.txt",
+    "prompt_hash": "1eb1386b1be07f2462ea3434983436e99a7dd78950158d7daf85c3dcc53b1484",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "FLASK",
+    "claim_id": "F-02",
+    "prompt_path": "prompts/REMOVE_BRIDGE/FLASK/F-02.txt",
+    "prompt_hash": "170ebe0c753b6fe17690fb93e6ab3197d00f9cad5d4006728c319bff6ecec080",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/CLAIM_ONLY/FLASK/F-03.txt",
+    "prompt_hash": "1b88a789906440cb9a553cd79db830d526ede6b542cd83c9b072fe8f17572413",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/BM25/FLASK/F-03.txt",
+    "prompt_hash": "258d6a42798fde2e24ab7a81871bda4a11e9b86d07c5af08275ce05d9882600e",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/MINILM/FLASK/F-03.txt",
+    "prompt_hash": "fb0d3a391b48a64bc53b5822ebaa0f7e7296b87186f971c3e25fd7b494fd6551",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/IMPORT_GRAPH/FLASK/F-03.txt",
+    "prompt_hash": "33003b35a8c3c0eb207f71686296c252554af58c8b7e967a11400bc41fd30f0f",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/NO_GRAPH/FLASK/F-03.txt",
+    "prompt_hash": "258d6a42798fde2e24ab7a81871bda4a11e9b86d07c5af08275ce05d9882600e",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "FLASK",
+    "claim_id": "F-03",
+    "prompt_path": "prompts/REMOVE_BRIDGE/FLASK/F-03.txt",
+    "prompt_hash": "4681db8491b453f49c464a8863b8cd89476c4dc0c34ab4867d3d71e7dab11d58",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/CLAIM_ONLY/FLASK/F-04.txt",
+    "prompt_hash": "737fbe6926927f6cf7c33a3d3f5b9120465fc217131cd16d7cf4a5054acf98f7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/BM25/FLASK/F-04.txt",
+    "prompt_hash": "d3b333e2e3605657cdf09575872313ded6d7704478057c05bbfabc1571adcd5b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/MINILM/FLASK/F-04.txt",
+    "prompt_hash": "4026b945c64ad54f01f217cae938361a48552e9bae15adce56dbbba140afb052",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/IMPORT_GRAPH/FLASK/F-04.txt",
+    "prompt_hash": "9b69cf1c7cd33ca45e23f75aec316619887de29ddd317e1d1d0baecca00c77f7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/NO_GRAPH/FLASK/F-04.txt",
+    "prompt_hash": "d3b333e2e3605657cdf09575872313ded6d7704478057c05bbfabc1571adcd5b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "FLASK",
+    "claim_id": "F-04",
+    "prompt_path": "prompts/REMOVE_BRIDGE/FLASK/F-04.txt",
+    "prompt_hash": "ba80773e599f5bad5f24bf369f9d144dab3e78f4d8c038f6ee9bfb5b79b4fbb3",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E1",
+      "E2"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/CLAIM_ONLY/HTTPX/H-01.txt",
+    "prompt_hash": "784072e4eb93d72b16545854f6111b9178e7e44bde4138fd710d6439f4465ec9",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/BM25/HTTPX/H-01.txt",
+    "prompt_hash": "8f165b4750e1b1fa167beece1a52ea5311d453c723dfa9c1ec024ee63babcc05",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/MINILM/HTTPX/H-01.txt",
+    "prompt_hash": "3a0ded87e12b894cf2fbace01fbc6ea219aa9a4f208d9abf54e0cf13cb515f27",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/IMPORT_GRAPH/HTTPX/H-01.txt",
+    "prompt_hash": "88f77c42e0cc0606cd8cdbbc57f525a19223eecc4d52a3fa96acd4602a450d47",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/NO_GRAPH/HTTPX/H-01.txt",
+    "prompt_hash": "8f165b4750e1b1fa167beece1a52ea5311d453c723dfa9c1ec024ee63babcc05",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "HTTPX",
+    "claim_id": "H-01",
+    "prompt_path": "prompts/REMOVE_BRIDGE/HTTPX/H-01.txt",
+    "prompt_hash": "6c93a1d8854ecff2591363ea7e003f179df7f7ac160442f5b181c0147be67628",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/CLAIM_ONLY/HTTPX/H-02.txt",
+    "prompt_hash": "8b58a0424a31bec2ec8d9ed847d86adcd4e43a5335e73a21710a87c58e1a2a29",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/BM25/HTTPX/H-02.txt",
+    "prompt_hash": "aab14d8049ed33690163a0a92d2458adb4d59c49fbfe5f52d79eefd589ce052b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/MINILM/HTTPX/H-02.txt",
+    "prompt_hash": "9ce9991801dd4c2967edcc487d53f185798db25cdf6ec369e1d03564c16c03b1",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/IMPORT_GRAPH/HTTPX/H-02.txt",
+    "prompt_hash": "8d71a595116c1c63ccc66b02d39a2a9618ce6dd791d99e8e50885a9d40e13b1e",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/NO_GRAPH/HTTPX/H-02.txt",
+    "prompt_hash": "aab14d8049ed33690163a0a92d2458adb4d59c49fbfe5f52d79eefd589ce052b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "HTTPX",
+    "claim_id": "H-02",
+    "prompt_path": "prompts/REMOVE_BRIDGE/HTTPX/H-02.txt",
+    "prompt_hash": "768d87740f65cc6272f7cf68b36ff07fdf80ebabe4be531cad95787d358b2f1b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/CLAIM_ONLY/HTTPX/H-03.txt",
+    "prompt_hash": "8d6e3c6d788b5085dd70139c12885d2f92723438b59d072e1e49c803f3def161",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/BM25/HTTPX/H-03.txt",
+    "prompt_hash": "20eafc45d799b530b6c6a77cebd056593d97faf049797e189cfe5ae022c8b3ad",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/MINILM/HTTPX/H-03.txt",
+    "prompt_hash": "ae78750ed37e2e9232ef007b44ca709527d7ec31358647f22be862267d1494b8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/IMPORT_GRAPH/HTTPX/H-03.txt",
+    "prompt_hash": "1252b9d2ff2dfa7ab1d9ae9ef2ce0bef6473ad447ace42b91937bc177f8b2e81",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/NO_GRAPH/HTTPX/H-03.txt",
+    "prompt_hash": "20eafc45d799b530b6c6a77cebd056593d97faf049797e189cfe5ae022c8b3ad",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "HTTPX",
+    "claim_id": "H-03",
+    "prompt_path": "prompts/REMOVE_BRIDGE/HTTPX/H-03.txt",
+    "prompt_hash": "ec0fefe23d6abc633afc064234cd7ebec77b798936ba675c546ebdfa8e4b8801",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 1,
+    "evidence_ids": [
+      "E1"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/CLAIM_ONLY/HTTPX/H-04.txt",
+    "prompt_hash": "517cf4c69399484c411ce75c6ad8022fcfa0b457ab901ee5f346fc060ede7b20",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/BM25/HTTPX/H-04.txt",
+    "prompt_hash": "780b5e601fb22811818da71871efbbf5df8770f581c664e9a83436c581e1ac03",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/MINILM/HTTPX/H-04.txt",
+    "prompt_hash": "91a134c01913684756d6c9fd4f175e482ffb2c0d725ed24a7b670678cd8ed4fe",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/IMPORT_GRAPH/HTTPX/H-04.txt",
+    "prompt_hash": "ec3d632abc36b35d6b8de55f85ec7b9e130afce781adb5f34e406cfe8cb6039a",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/NO_GRAPH/HTTPX/H-04.txt",
+    "prompt_hash": "780b5e601fb22811818da71871efbbf5df8770f581c664e9a83436c581e1ac03",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "HTTPX",
+    "claim_id": "H-04",
+    "prompt_path": "prompts/REMOVE_BRIDGE/HTTPX/H-04.txt",
+    "prompt_hash": "fee83314eb56cd91724ce66678c1c2b6f9be0a8ccf0ed99bfb2149879bc0208c",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 2,
+    "evidence_ids": [
+      "E1",
+      "E2"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/CLAIM_ONLY/CHI/C-01.txt",
+    "prompt_hash": "5cbfe295060794b68570423be51e9947ee73d32471e6474eb853798635f723c8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/BM25/CHI/C-01.txt",
+    "prompt_hash": "acbe3c965fbc84465f925dc06a9dfbb5a7caaa0a1043d7c0d1b1c4f3d05833df",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/MINILM/CHI/C-01.txt",
+    "prompt_hash": "fd647a70fde359818ac821cefd15f8242b97cb88022991a7b05fd51668526bb1",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/IMPORT_GRAPH/CHI/C-01.txt",
+    "prompt_hash": "acbe3c965fbc84465f925dc06a9dfbb5a7caaa0a1043d7c0d1b1c4f3d05833df",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/NO_GRAPH/CHI/C-01.txt",
+    "prompt_hash": "acbe3c965fbc84465f925dc06a9dfbb5a7caaa0a1043d7c0d1b1c4f3d05833df",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "CHI",
+    "claim_id": "C-01",
+    "prompt_path": "prompts/REMOVE_BRIDGE/CHI/C-01.txt",
+    "prompt_hash": "acbe3c965fbc84465f925dc06a9dfbb5a7caaa0a1043d7c0d1b1c4f3d05833df",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/CLAIM_ONLY/CHI/C-02.txt",
+    "prompt_hash": "c2ae558348a010762f837625f9d55ff01b210e46d455b4e68e61ea99ee83dd0c",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/BM25/CHI/C-02.txt",
+    "prompt_hash": "d459c9739b3ea7ca2d43be9fbcd2fb920811f5f2747045230658c7edacebb552",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/MINILM/CHI/C-02.txt",
+    "prompt_hash": "63b81e0f2be3498d7800747f5b79a0cf76ed266f8be85a433574b29cc0f6dc64",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/IMPORT_GRAPH/CHI/C-02.txt",
+    "prompt_hash": "d459c9739b3ea7ca2d43be9fbcd2fb920811f5f2747045230658c7edacebb552",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/NO_GRAPH/CHI/C-02.txt",
+    "prompt_hash": "d459c9739b3ea7ca2d43be9fbcd2fb920811f5f2747045230658c7edacebb552",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "CHI",
+    "claim_id": "C-02",
+    "prompt_path": "prompts/REMOVE_BRIDGE/CHI/C-02.txt",
+    "prompt_hash": "d459c9739b3ea7ca2d43be9fbcd2fb920811f5f2747045230658c7edacebb552",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/CLAIM_ONLY/CHI/C-03.txt",
+    "prompt_hash": "411caecc61c04e2ac460a7c60532747be3598c502ff9d2023f6737b6eb7ceff8",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/BM25/CHI/C-03.txt",
+    "prompt_hash": "dabd4cdf0a0ac933fcc4fb3705c51d7abf97faed24d644acab4bb68e4d6ccc24",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/MINILM/CHI/C-03.txt",
+    "prompt_hash": "f66016bbe1b92e66ae79c671b6ed51bf742c375d02daff7121e9331588f18564",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/IMPORT_GRAPH/CHI/C-03.txt",
+    "prompt_hash": "dabd4cdf0a0ac933fcc4fb3705c51d7abf97faed24d644acab4bb68e4d6ccc24",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/NO_GRAPH/CHI/C-03.txt",
+    "prompt_hash": "dabd4cdf0a0ac933fcc4fb3705c51d7abf97faed24d644acab4bb68e4d6ccc24",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "CHI",
+    "claim_id": "C-03",
+    "prompt_path": "prompts/REMOVE_BRIDGE/CHI/C-03.txt",
+    "prompt_hash": "dabd4cdf0a0ac933fcc4fb3705c51d7abf97faed24d644acab4bb68e4d6ccc24",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "CLAIM_ONLY",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/CLAIM_ONLY/CHI/C-04.txt",
+    "prompt_hash": "5653a713aa5bd78821c690b92b9d7e4705a4192307565128df1be38d66c649dc",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 0,
+    "evidence_ids": []
+  },
+  {
+    "condition": "BM25",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/BM25/CHI/C-04.txt",
+    "prompt_hash": "b881c24fe92ae78b8be0460e5be9711497937ab1e73bdd5e681c54bf24a340a7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "MINILM",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/MINILM/CHI/C-04.txt",
+    "prompt_hash": "01415fcf041532aee2f804634a6b5462510c31299b22739b01e7f57daf392a0b",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "IMPORT_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/IMPORT_GRAPH/CHI/C-04.txt",
+    "prompt_hash": "b881c24fe92ae78b8be0460e5be9711497937ab1e73bdd5e681c54bf24a340a7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "NO_GRAPH",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/NO_GRAPH/CHI/C-04.txt",
+    "prompt_hash": "b881c24fe92ae78b8be0460e5be9711497937ab1e73bdd5e681c54bf24a340a7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  },
+  {
+    "condition": "REMOVE_BRIDGE",
+    "case_id": "CHI",
+    "claim_id": "C-04",
+    "prompt_path": "prompts/REMOVE_BRIDGE/CHI/C-04.txt",
+    "prompt_hash": "b881c24fe92ae78b8be0460e5be9711497937ab1e73bdd5e681c54bf24a340a7",
+    "model": "qwen2.5:14b",
+    "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "temperature": 0,
+    "max_tokens": 256,
+    "system_prompt_version": "transfer-neutral-v3",
+    "evidence_items": 4,
+    "evidence_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "status": "SENSITIVITY_ONLY_NOT_A_POWERED_STUDY_CLAIM",
+  "alpha_two_sided": 0.05,
+  "target_power": 0.8,
+  "method": "normal approximation for paired repository-level differences",
+  "assumptions": "Independent representative repository effects; planning SDs and effects are assumptions, not observed human data; small-sample t/randomization requirements can be larger",
+  "rows": [
+    {
+      "minimum_useful_repository_mean_difference": 0.25,
+      "assumed_sd_of_repository_differences": 0.5,
+      "approximate_independent_repositories": 32
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.25,
+      "assumed_sd_of_repository_differences": 1.0,
+      "approximate_independent_repositories": 126
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.25,
+      "assumed_sd_of_repository_differences": 1.5,
+      "approximate_independent_repositories": 283
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.5,
+      "assumed_sd_of_repository_differences": 0.5,
+      "approximate_independent_repositories": 8
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.5,
+      "assumed_sd_of_repository_differences": 1.0,
+      "approximate_independent_repositories": 32
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.5,
+      "assumed_sd_of_repository_differences": 1.5,
+      "approximate_independent_repositories": 71
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.75,
+      "assumed_sd_of_repository_differences": 0.5,
+      "approximate_independent_repositories": 4
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.75,
+      "assumed_sd_of_repository_differences": 1.0,
+      "approximate_independent_repositories": 14
+    },
+    {
+      "minimum_useful_repository_mean_difference": 0.75,
+      "assumed_sd_of_repository_differences": 1.5,
+      "approximate_independent_repositories": 32
+    }
+  ],
+  "three_repository_smallest_two_sided_exact_signflip_p": 0.25,
+  "required_next_step": "Guide agrees minimum useful effect; estimate paired repository variance from genuine pilot ratings before fixing the main-study sample size"
+}

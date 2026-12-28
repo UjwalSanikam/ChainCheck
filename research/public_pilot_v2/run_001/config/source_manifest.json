@@ -1,0 +1,60 @@
+{
+  "schema_version": "public-pilot-sources-v2",
+  "files": [
+    {
+      "case_id": "COSIGN",
+      "repository": "sigstore/cosign",
+      "commit": "907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247",
+      "path": "COSIGN/README.md",
+      "source_url": "https://raw.githubusercontent.com/sigstore/cosign/907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247/README.md",
+      "sha256": "2c7402c7b6d72cfb85d9344c749ead2c9bfced7b71c0a8d5569d8552c699114d",
+      "bytes": 34462
+    },
+    {
+      "case_id": "COSIGN",
+      "repository": "sigstore/cosign",
+      "commit": "907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247",
+      "path": "COSIGN/go.mod",
+      "source_url": "https://raw.githubusercontent.com/sigstore/cosign/907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247/go.mod",
+      "sha256": "e32006370baed569e4e29107d088b141083226a081a37c935c7e66e204314314",
+      "bytes": 15589
+    },
+    {
+      "case_id": "ORY_HYDRA",
+      "repository": "ory/hydra",
+      "commit": "4174065ffb052799890f7480f5360a877a67ffc1",
+      "path": "ORY_HYDRA/README.md",
+      "source_url": "https://raw.githubusercontent.com/ory/hydra/4174065ffb052799890f7480f5360a877a67ffc1/README.md",
+      "sha256": "b39b115faba1bf21718d7e7772c6024dce46906c1fa3e2e531b5a6e322f7ff4e",
+      "bytes": 37386
+    },
+    {
+      "case_id": "ORY_HYDRA",
+      "repository": "ory/hydra",
+      "commit": "4174065ffb052799890f7480f5360a877a67ffc1",
+      "path": "ORY_HYDRA/go.mod",
+      "source_url": "https://raw.githubusercontent.com/ory/hydra/4174065ffb052799890f7480f5360a877a67ffc1/go.mod",
+      "sha256": "ff3f80dc2fc7f720dd7505b9941f73368e828c4955d1534d5d2d66b66e3a368f",
+      "bytes": 11963
+    },
+    {
+      "case_id": "WEAVIATE",
+      "repository": "weaviate/weaviate",
+      "commit": "e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f",
+      "path": "WEAVIATE/README.md",
+      "source_url": "https://raw.githubusercontent.com/weaviate/weaviate/e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f/README.md",
+      "sha256": "0123d30defd019c4b5ead051aa2c977431c4c6d6657cad81bd8a8faa7bbc87c5",
+      "bytes": 18524
+    },
+    {
+      "case_id": "WEAVIATE",
+      "repository": "weaviate/weaviate",
+      "commit": "e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f",
+      "path": "WEAVIATE/go.mod",
+      "source_url": "https://raw.githubusercontent.com/weaviate/weaviate/e3f4df7ba89fddc6a6c03fd54102fcc7fed63b7f/go.mod",
+      "sha256": "618969c9a4a6182c0d224c9659371b393679f4c196d0c1ae84f5de0ecdbc376e",
+      "bytes": 13871
+    }
+  ],
+  "status": "COMPLETE"
+}

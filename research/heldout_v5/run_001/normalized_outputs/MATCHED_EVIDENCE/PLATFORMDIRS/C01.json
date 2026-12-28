@@ -1,0 +1,3 @@
+{
+  "question": "How does the platformdirs library specifically resolve user application data directories for Windows, if it handles macOS and iOS as described in the provided code excerpts?"
+}

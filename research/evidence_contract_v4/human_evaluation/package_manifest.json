@@ -1,0 +1,21 @@
+{
+  "schema_version": "human-evaluation-v2",
+  "status": "AWAITING_INDEPENDENT_RATINGS",
+  "items": 36,
+  "annotators": 3,
+  "seed": 20261121,
+  "dimensions": [
+    "faithfulness",
+    "technical_relevance",
+    "evidence_grounding",
+    "usefulness",
+    "specificity"
+  ],
+  "equal_review_evidence_within_claim": true,
+  "conditions": [
+    "MATCHED_EVIDENCE",
+    "EXPLICIT_GRAPH",
+    "REMOVE_IMPORTING_FILE"
+  ],
+  "quality_scores_generated": false
+}

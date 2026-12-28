@@ -1,0 +1,17 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        241,
+        252
+      ],
+      "path": "src/flask/app.py",
+      "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+      "text": "    #: The class that is used for response objects.  See\n    #: :class:`~flask.Response` for more information.\n    response_class: type[Response] = Response\n\n    #: the session interface to use.  By default an instance of\n    #: :class:`~flask.sessions.SecureCookieSessionInterface` is used here.\n    #:\n    #: .. versionadded:: 0.8\n    session_interface: SessionInterface = SecureCookieSessionInterface()\n\n    def __init_subclass__(cls, **kwargs: t.Any) -> None:\n        import warnings"
+    }
+  ],
+  "unverified_claim": "Flask's default session interface serializes session data into signed browser cookies."
+}
+Generate exactly one question.

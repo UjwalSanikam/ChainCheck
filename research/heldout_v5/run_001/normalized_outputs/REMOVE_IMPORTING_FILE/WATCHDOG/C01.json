@@ -1,0 +1,3 @@
+{
+  "question": "How does the Watchdog library ensure that filesystem change events are dispatched to registered handlers, given the provided code snippets? [E8b69ae29d44ecece, Ef9deffabee3dfad9]"
+}

@@ -1,0 +1,5 @@
+{
+  "evidence": [],
+  "unverified_claim": "Flask's default session interface serializes session data into signed browser cookies."
+}
+Generate exactly one question.

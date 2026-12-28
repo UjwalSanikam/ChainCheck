@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E585d8635133f0060",
+      "line_end": 748,
+      "line_start": 737,
+      "path": "pydantic/main.py",
+      "source_sha256": "283853c2f4cbc2d94405a45f4c82a81fe8c10c2a320cade4e07887337205a90a",
+      "source_url": "https://github.com/pydantic/pydantic/blob/1aaef01805ae0bc436954a4e863cc0b64a827193/pydantic/main.py",
+      "text": "                See the [`extra` configuration value][pydantic.ConfigDict.extra] for details.\n            from_attributes: Whether to extract data from object attributes.\n            context: Additional context to pass to the validator.\n            by_alias: Whether to use the field's alias when validating against the provided input data.\n            by_name: Whether to use the field's name when validating against the provided input data.\n\n        Raises:\n            ValidationError: If the object could not be validated.\n\n        Returns:\n            The validated model instance.\n        \"\"\""
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Pydantic validates input data against declared Python type annotations."
+}
+Generate exactly one question.

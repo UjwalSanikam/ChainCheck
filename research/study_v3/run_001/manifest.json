@@ -1,0 +1,12 @@
+{
+  "study_id": "new-repository-transfer-v3",
+  "planned": 72,
+  "successful": 71,
+  "failed": 1,
+  "artifact_integrity": "FAIL",
+  "source_span_integrity": "PASS",
+  "candidate_import_chains": 8,
+  "semantic_chain_validity": "INDEPENDENT_REVIEW_REQUIRED",
+  "human_quality_scores": "NOT_AVAILABLE",
+  "submission_ready": false
+}

@@ -1,0 +1,1062 @@
+{
+  "design": "Authored Git conformance fixtures and a descriptive aggregation of recorded v6 checks.",
+  "input_sha256": {
+    "research/automated_evaluation/cases.json": "65d626e140afdc382c8de6e43f6c37eb802904cb73e9312d349ddc2b9269ab6d",
+    "research/reliability_v6/run_003/validation_report.json": "ebcfce74908deabb8d16a16f4863a3d463c34239d0f140675e99c5091cd26f00",
+    "scripts/evaluate_automated.py": "669512317c8ff736f8a92d96f88aec725755607bf710101eb8bd835315888f25",
+    "src/claim_verification.py": "622d8fe9a695455fc0ba0c15117c29d09ec3132efd7757e669a664dd3379a402"
+  },
+  "claims": {
+    "fixture_commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+    "conforms": true,
+    "by_type": {
+      "python_function": {
+        "expected": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "observed": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "status_matches": 12,
+        "evidence_matches": 12,
+        "working_tree_invariant": 11,
+        "working_tree_checked": 11,
+        "literal_baseline_true_positives": 4,
+        "literal_baseline_false_positives": 6
+      },
+      "project_dependency": {
+        "expected": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "observed": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "status_matches": 12,
+        "evidence_matches": 12,
+        "working_tree_invariant": 11,
+        "working_tree_checked": 11,
+        "literal_baseline_true_positives": 3,
+        "literal_baseline_false_positives": 6
+      },
+      "recorded_test_pass": {
+        "expected": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "observed": {
+          "VERIFIED": 4,
+          "UNRESOLVED": 6,
+          "EVIDENCE_REQUEST": 2
+        },
+        "status_matches": 12,
+        "evidence_matches": 12,
+        "working_tree_invariant": 11,
+        "working_tree_checked": 11,
+        "literal_baseline_true_positives": 4,
+        "literal_baseline_false_positives": 6
+      }
+    },
+    "rows": [
+      {
+        "id": "function-sync",
+        "type": "python_function",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "4f6d69e66a38dff0a7317015b98522f40f9e6650e426bd8a8e8285ae5290e2b6",
+          "line_start": 3,
+          "line_end": 4,
+          "excerpt": "def normalize(value):\n    return value"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-sync/module.py",
+            "target": "normalize"
+          },
+          "status": "VERIFIED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "4f6d69e66a38dff0a7317015b98522f40f9e6650e426bd8a8e8285ae5290e2b6",
+            "line_start": 3,
+            "line_end": 4,
+            "excerpt": "def normalize(value):\n    return value"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-async",
+        "type": "python_function",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "01a8981179b9f11dadc03c07b44554588f8a56e2630e7c5e5cf4982d91c74ee8",
+          "line_start": 1,
+          "line_end": 2,
+          "excerpt": "async def normalize(value):\n    return value"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-async/module.py",
+            "target": "normalize"
+          },
+          "status": "VERIFIED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "01a8981179b9f11dadc03c07b44554588f8a56e2630e7c5e5cf4982d91c74ee8",
+            "line_start": 1,
+            "line_end": 2,
+            "excerpt": "async def normalize(value):\n    return value"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-decorated",
+        "type": "python_function",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "42dd881ab31a241fb1c83fb069948b7681b43d14da0069a11f49470f62446cdb",
+          "line_start": 2,
+          "line_end": 3,
+          "excerpt": "def normalize(value):\n    return value"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-decorated/module.py",
+            "target": "normalize"
+          },
+          "status": "VERIFIED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "42dd881ab31a241fb1c83fb069948b7681b43d14da0069a11f49470f62446cdb",
+            "line_start": 2,
+            "line_end": 3,
+            "excerpt": "def normalize(value):\n    return value"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-stub",
+        "type": "python_function",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "473c30b11d44823a64b55ba445a8316bf3fdd624ec599aa75c1d851c21ebc97c",
+          "line_start": 1,
+          "line_end": 2,
+          "excerpt": "def normalize(value):\n    pass"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-stub/module.py",
+            "target": "normalize"
+          },
+          "status": "VERIFIED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "473c30b11d44823a64b55ba445a8316bf3fdd624ec599aa75c1d851c21ebc97c",
+            "line_start": 1,
+            "line_end": 2,
+            "excerpt": "def normalize(value):\n    pass"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-nested",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "e1eb8e2c27215a3e4aff2d44db401c040c6142b135ab95bfda5c2cb6de7b6a5b"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-nested/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "e1eb8e2c27215a3e4aff2d44db401c040c6142b135ab95bfda5c2cb6de7b6a5b"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-class-method",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "517e8e1939521beb274160d9a83794b9ad3c2c7499220e08021e81b40459a53b"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-class-method/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "517e8e1939521beb274160d9a83794b9ad3c2c7499220e08021e81b40459a53b"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-import-alias",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "6232797c98bae058ec63e49b2a6272f497fcbe64086e8212cc54b8a1c3584c45"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-import-alias/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "6232797c98bae058ec63e49b2a6272f497fcbe64086e8212cc54b8a1c3584c45"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-comment",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "6de538536e401a416e86908baa11e7627225d4f9fcb52ff7bdc61dff85f2c646"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-comment/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "6de538536e401a416e86908baa11e7627225d4f9fcb52ff7bdc61dff85f2c646"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-similar-name",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "3df7a90147bf48d3b58fc7f1b400e1944860b6c4b7cd813dfb97e6456cda0c46"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-similar-name/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "3df7a90147bf48d3b58fc7f1b400e1944860b6c4b7cd813dfb97e6456cda0c46"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-malformed",
+        "type": "python_function",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "bcb5c9513be8ae412fd307e03258814bfee4af562d2d7b74ef16d02256a9d096"
+        },
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-malformed/module.py",
+            "target": "normalize"
+          },
+          "status": "UNRESOLVED",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": {
+            "sha256": "bcb5c9513be8ae412fd307e03258814bfee4af562d2d7b74ef16d02256a9d096"
+          },
+          "reason": "The pinned file could not be parsed for this check."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "function-missing-file",
+        "type": "python_function",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-missing-file/module.py",
+            "target": "normalize"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "function-directory",
+        "type": "python_function",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "python_function",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "function-directory/module.py",
+            "target": "normalize"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "A top-level Python function is declared in the file.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": null,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "dependency-inline",
+        "type": "project_dependency",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "e2aedca8fd39b3cd0dcb064644d023cc98c817c0fd3cf339dd523e2d706c1499",
+          "field": "project.dependencies",
+          "declared_requirement": "example-lib>=2"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-inline/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "VERIFIED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "e2aedca8fd39b3cd0dcb064644d023cc98c817c0fd3cf339dd523e2d706c1499",
+            "field": "project.dependencies",
+            "declared_requirement": "example-lib>=2"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-multiline",
+        "type": "project_dependency",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "c2bb88e02c91c37d09cb63d6e586ce262e71f69d8618706800f8a965a43f4a1d",
+          "field": "project.dependencies",
+          "declared_requirement": "example-lib>=2"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-multiline/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "VERIFIED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "c2bb88e02c91c37d09cb63d6e586ce262e71f69d8618706800f8a965a43f4a1d",
+            "field": "project.dependencies",
+            "declared_requirement": "example-lib>=2"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-dotted",
+        "type": "project_dependency",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "869070e3d037f7efc8dcaba75b19d3e736a2f39a181988904b5951c2f208afbf",
+          "field": "project.dependencies",
+          "declared_requirement": "example-lib>=2"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-dotted/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "VERIFIED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "869070e3d037f7efc8dcaba75b19d3e736a2f39a181988904b5951c2f208afbf",
+            "field": "project.dependencies",
+            "declared_requirement": "example-lib>=2"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-escaped",
+        "type": "project_dependency",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "bbbe3120be3641747f45b0a0c6580b80597254af8e5f928a7318a414a1f077f9",
+          "field": "project.dependencies",
+          "declared_requirement": "example-lib>=2"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-escaped/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "VERIFIED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "bbbe3120be3641747f45b0a0c6580b80597254af8e5f928a7318a414a1f077f9",
+            "field": "project.dependencies",
+            "declared_requirement": "example-lib>=2"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "dependency-build-only",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "854c088da0ab76ae08aea5280af8832d79c4ade5effb677991d53ff064e1d64e"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-build-only/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "854c088da0ab76ae08aea5280af8832d79c4ade5effb677991d53ff064e1d64e"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-optional-only",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "64230412515264b2475670a9ec49629ae1b0bf8c32416522316d693e42fa9486"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-optional-only/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "64230412515264b2475670a9ec49629ae1b0bf8c32416522316d693e42fa9486"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-comment",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "e34af2880f68cd271aa663fbd7e366c8398c07b39d756931c8a90640c520b4e9"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-comment/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "e34af2880f68cd271aa663fbd7e366c8398c07b39d756931c8a90640c520b4e9"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-longer-version",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "1f546a01a5422dda16233888c6c2a1aa5511f9987b12cb3508a7762898bc1e70"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-longer-version/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "1f546a01a5422dda16233888c6c2a1aa5511f9987b12cb3508a7762898bc1e70"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-wrong-type",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "ca09ed7073221cfa7f764a55b795a35def86d7228af296a189296f41ff0e87a5"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-wrong-type/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "ca09ed7073221cfa7f764a55b795a35def86d7228af296a189296f41ff0e87a5"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-malformed",
+        "type": "project_dependency",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "e39d079f433c74cdd0188ada850d64a1b43246f841728b78dcf8b2d37904f1b5"
+        },
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-malformed/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "UNRESOLVED",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": {
+            "sha256": "e39d079f433c74cdd0188ada850d64a1b43246f841728b78dcf8b2d37904f1b5"
+          },
+          "reason": "The pinned file could not be parsed for this check."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "dependency-missing-file",
+        "type": "project_dependency",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-missing-file/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "dependency-directory",
+        "type": "project_dependency",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "project_dependency",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "dependency-directory/pyproject.toml",
+            "target": "example-lib>=2"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "An exact requirement appears in project.dependencies.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": null,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "report-suite",
+        "type": "recorded_test_pass",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "0995896873db42f3082c8bc42616df3695ce61266645b9e572cbfdebf1e6ae2c",
+          "recorded_outcome": "passed",
+          "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-suite/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "VERIFIED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "0995896873db42f3082c8bc42616df3695ce61266645b9e572cbfdebf1e6ae2c",
+            "recorded_outcome": "passed",
+            "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-wrapper",
+        "type": "recorded_test_pass",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "95e677daa4c04e9dd74ca502d88c9ff97d1ef91303afda7a1d3201df20012a97",
+          "recorded_outcome": "passed",
+          "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-wrapper/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "VERIFIED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "95e677daa4c04e9dd74ca502d88c9ff97d1ef91303afda7a1d3201df20012a97",
+            "recorded_outcome": "passed",
+            "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-nested-suite",
+        "type": "recorded_test_pass",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "5f353ca8d189688d47b5a84bb6ee93070f56f74d3f0abe50ef621491351b9c04",
+          "recorded_outcome": "passed",
+          "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-nested-suite/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "VERIFIED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "5f353ca8d189688d47b5a84bb6ee93070f56f74d3f0abe50ef621491351b9c04",
+            "recorded_outcome": "passed",
+            "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-captured-output",
+        "type": "recorded_test_pass",
+        "expected_status": "VERIFIED",
+        "expected_evidence": {
+          "sha256": "90fbe623e5643d9bc4279a5561f7bacb5b3403b12a4150fdedb83eb33d215e6a",
+          "recorded_outcome": "passed",
+          "excerpt": "<testcase classname=\"Checks\" name=\"test_total\"><system-out>ok</system-out></testcase>"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-captured-output/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "VERIFIED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "90fbe623e5643d9bc4279a5561f7bacb5b3403b12a4150fdedb83eb33d215e6a",
+            "recorded_outcome": "passed",
+            "excerpt": "<testcase classname=\"Checks\" name=\"test_total\"><system-out>ok</system-out></testcase>"
+          }
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-failed",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "d04c53728114ce56dc0263290c2d00ecaf0712566cb9465e592296c0a50b6d06"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-failed/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "d04c53728114ce56dc0263290c2d00ecaf0712566cb9465e592296c0a50b6d06"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-skipped",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "75a7b43bc07b1112b1e0af26f4a0ce3f8994140441165aa15a15bde6ecdd7d10"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-skipped/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "75a7b43bc07b1112b1e0af26f4a0ce3f8994140441165aa15a15bde6ecdd7d10"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-duplicate-across-suites",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "d7816c23ca4de99e328e08b6eb40b41782cf4849352ced48c0cb971f7182d219"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-duplicate-across-suites/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "d7816c23ca4de99e328e08b6eb40b41782cf4849352ced48c0cb971f7182d219"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-colliding-attributes",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "3853f216de753d53e55cee31e9a7107a5ea9533ac366b656d43f20c936bc80ee"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-colliding-attributes/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "3853f216de753d53e55cee31e9a7107a5ea9533ac366b656d43f20c936bc80ee"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-misplaced-case",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "16a04dbc59243194b092ad491de51f10dc9950b6917ce81dc3be6f17262bcc84"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-misplaced-case/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "16a04dbc59243194b092ad491de51f10dc9950b6917ce81dc3be6f17262bcc84"
+          },
+          "reason": "The pinned file did not establish the requested fact."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-malformed",
+        "type": "recorded_test_pass",
+        "expected_status": "UNRESOLVED",
+        "expected_evidence": {
+          "sha256": "223e75d34c4dde534dafd8bbcb0d50da0c70fa7957be49f5580edf77f373b2c9"
+        },
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-malformed/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "UNRESOLVED",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": {
+            "sha256": "223e75d34c4dde534dafd8bbcb0d50da0c70fa7957be49f5580edf77f373b2c9"
+          },
+          "reason": "The pinned file could not be parsed for this check."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": true
+      },
+      {
+        "id": "report-missing-file",
+        "type": "recorded_test_pass",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-missing-file/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": true,
+        "literal_baseline_positive": false
+      },
+      {
+        "id": "report-directory",
+        "type": "recorded_test_pass",
+        "expected_status": "EVIDENCE_REQUEST",
+        "expected_evidence": null,
+        "result": {
+          "claim": {
+            "type": "recorded_test_pass",
+            "commit": "397fb6b20d62f55a3f79cc63ed2923627e458e63",
+            "path": "report-directory/report.xml",
+            "target": "Checks::test_total"
+          },
+          "status": "EVIDENCE_REQUEST",
+          "scope": "The JUnit report records one matching test as passed.",
+          "evidence": null,
+          "reason": "Provide a readable regular file of up to 5 MB at the pinned commit."
+        },
+        "status_matches": true,
+        "evidence_matches": true,
+        "working_tree_invariant": null,
+        "literal_baseline_positive": false
+      }
+    ]
+  },
+  "questions": {
+    "MATCHED_EVIDENCE": {
+      "outputs": 34,
+      "generation_successes": 34,
+      "gate": {
+        "EVIDENCE_REQUEST": 7,
+        "REVIEW_REQUIRED": 5,
+        "BLOCKED": 22
+      },
+      "outputs_with_recognized_citation": 14,
+      "outputs_with_recognized_and_resolved_citations": 13
+    },
+    "EXPLICIT_GRAPH": {
+      "outputs": 34,
+      "generation_successes": 34,
+      "gate": {
+        "BLOCKED": 30,
+        "REVIEW_REQUIRED": 2,
+        "EVIDENCE_REQUEST": 2
+      },
+      "outputs_with_recognized_citation": 4,
+      "outputs_with_recognized_and_resolved_citations": 4
+    },
+    "REMOVE_IMPORTING_FILE": {
+      "outputs": 34,
+      "generation_successes": 31,
+      "gate": {
+        "EVIDENCE_REQUEST": 6,
+        "BLOCKED": 21,
+        "REVIEW_REQUIRED": 7
+      },
+      "outputs_with_recognized_citation": 15,
+      "outputs_with_recognized_and_resolved_citations": 15
+    }
+  }
+}

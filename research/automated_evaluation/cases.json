@@ -1,0 +1,65 @@
+{
+  "design": "Development conformance cases. Expected statuses are defined from each authored fixture before invoking the verifier.",
+  "groups": [
+    {
+      "type": "python_function",
+      "target": "normalize",
+      "file": "module.py",
+      "working_tree_text": "def normalize(value):\n    return value\n",
+      "cases": [
+        {"id": "function-sync", "text": "# Fixture\n\ndef normalize(value):\n    return value\n", "status": "VERIFIED", "observation": {"line_start": 3, "line_end": 4, "excerpt": "def normalize(value):\n    return value"}},
+        {"id": "function-async", "text": "async def normalize(value):\n    return value\n", "status": "VERIFIED", "observation": {"line_start": 1, "line_end": 2, "excerpt": "async def normalize(value):\n    return value"}},
+        {"id": "function-decorated", "text": "@staticmethod\ndef normalize(value):\n    return value\n", "status": "VERIFIED", "observation": {"line_start": 2, "line_end": 3, "excerpt": "def normalize(value):\n    return value"}},
+        {"id": "function-stub", "text": "def normalize(value):\r\n    pass\r\n", "status": "VERIFIED", "observation": {"line_start": 1, "line_end": 2, "excerpt": "def normalize(value):\n    pass"}},
+        {"id": "function-nested", "text": "def outer():\n    def normalize(value):\n        return value\n", "status": "UNRESOLVED"},
+        {"id": "function-class-method", "text": "class Processor:\n    def normalize(self, value):\n        return value\n", "status": "UNRESOLVED"},
+        {"id": "function-import-alias", "text": "from helpers import clean as normalize\n", "status": "UNRESOLVED"},
+        {"id": "function-comment", "text": "# def normalize(value): return value\n", "status": "UNRESOLVED"},
+        {"id": "function-similar-name", "text": "def normalize_all(values):\n    return values\n", "status": "UNRESOLVED"},
+        {"id": "function-malformed", "text": "def normalize(:\n    return 0\n", "status": "UNRESOLVED"},
+        {"id": "function-missing-file", "status": "EVIDENCE_REQUEST"},
+        {"id": "function-directory", "directory": true, "status": "EVIDENCE_REQUEST"}
+      ]
+    },
+    {
+      "type": "project_dependency",
+      "target": "example-lib>=2",
+      "file": "pyproject.toml",
+      "working_tree_text": "[project]\ndependencies = ['example-lib>=2']\n",
+      "cases": [
+        {"id": "dependency-inline", "text": "[project]\ndependencies = ['example-lib>=2']\n", "status": "VERIFIED", "observation": {"field": "project.dependencies", "declared_requirement": "example-lib>=2"}},
+        {"id": "dependency-multiline", "text": "[project]\ndependencies = [\n  'other-lib',\n  'example-lib>=2',\n]\n", "status": "VERIFIED", "observation": {"field": "project.dependencies", "declared_requirement": "example-lib>=2"}},
+        {"id": "dependency-dotted", "text": "project.dependencies = ['example-lib>=2']\n", "status": "VERIFIED", "observation": {"field": "project.dependencies", "declared_requirement": "example-lib>=2"}},
+        {"id": "dependency-escaped", "text": "[project]\ndependencies = [\"example\\u002Dlib>=2\"]\n", "status": "VERIFIED", "observation": {"field": "project.dependencies", "declared_requirement": "example-lib>=2"}},
+        {"id": "dependency-build-only", "text": "[build-system]\nrequires = ['example-lib>=2']\n", "status": "UNRESOLVED"},
+        {"id": "dependency-optional-only", "text": "[project.optional-dependencies]\ndev = ['example-lib>=2']\n", "status": "UNRESOLVED"},
+        {"id": "dependency-comment", "text": "[project]\n# dependencies = ['example-lib>=2']\ndependencies = []\n", "status": "UNRESOLVED"},
+        {"id": "dependency-longer-version", "text": "[project]\ndependencies = ['example-lib>=20']\n", "status": "UNRESOLVED"},
+        {"id": "dependency-wrong-type", "text": "[project]\ndependencies = 'example-lib>=2'\n", "status": "UNRESOLVED"},
+        {"id": "dependency-malformed", "text": "[project]\ndependencies = ['example-lib>=2'\n", "status": "UNRESOLVED"},
+        {"id": "dependency-missing-file", "status": "EVIDENCE_REQUEST"},
+        {"id": "dependency-directory", "directory": true, "status": "EVIDENCE_REQUEST"}
+      ]
+    },
+    {
+      "type": "recorded_test_pass",
+      "target": "Checks::test_total",
+      "file": "report.xml",
+      "working_tree_text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite>\n",
+      "cases": [
+        {"id": "report-suite", "text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite>\n", "status": "VERIFIED", "observation": {"recorded_outcome": "passed", "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"}},
+        {"id": "report-wrapper", "text": "<testsuites><testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite></testsuites>\n", "status": "VERIFIED", "observation": {"recorded_outcome": "passed", "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"}},
+        {"id": "report-nested-suite", "text": "<testsuites><testsuite><testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite></testsuite></testsuites>\n", "status": "VERIFIED", "observation": {"recorded_outcome": "passed", "excerpt": "<testcase classname=\"Checks\" name=\"test_total\" />"}},
+        {"id": "report-captured-output", "text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\"><system-out>ok</system-out></testcase></testsuite>\n", "status": "VERIFIED", "observation": {"recorded_outcome": "passed", "excerpt": "<testcase classname=\"Checks\" name=\"test_total\"><system-out>ok</system-out></testcase>"}},
+        {"id": "report-failed", "text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\"><failure /></testcase></testsuite>\n", "status": "UNRESOLVED"},
+        {"id": "report-skipped", "text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\"><skipped /></testcase></testsuite>\n", "status": "UNRESOLVED"},
+        {"id": "report-duplicate-across-suites", "text": "<testsuites><testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite><testsuite><testcase classname=\"Checks\" name=\"test_total\" /></testsuite></testsuites>\n", "status": "UNRESOLVED"},
+        {"id": "report-colliding-attributes", "text": "<testsuite><testcase classname=\"Other\" name=\"test_total\" /><testcase classname=\"Checks\" name=\"test_other\" /></testsuite>\n", "status": "UNRESOLVED"},
+        {"id": "report-misplaced-case", "text": "<testsuites><testcase classname=\"Checks\" name=\"test_total\" /></testsuites>\n", "status": "UNRESOLVED"},
+        {"id": "report-malformed", "text": "<testsuite><testcase classname=\"Checks\" name=\"test_total\" />\n", "status": "UNRESOLVED"},
+        {"id": "report-missing-file", "status": "EVIDENCE_REQUEST"},
+        {"id": "report-directory", "directory": true, "status": "EVIDENCE_REQUEST"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+━━━ STAGE: WHITEPAPER_PARSER ━━━
+Parsing: synthetic_pitch.pdf
+Extracted text via pdfplumber from 1 page(s)
+Extracted text from 1 pages via pdfplumber
+Output written → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\synthetic_pitch_parsed.json
+Whitepaper: 2 claims, 1 entities
+✓ whitepaper_parser completed in 0.11s
+━━━ STAGE: GITHUB_PARSER ━━━
+Parsed 2 deps from requirements.txt
+Dependency map: 2 total deps across 1 categories
+Import graph: 3 nodes, 2 edges, 0 cycles detected
+Codebase: 2 dependencies
+✓ github_parser completed in 0.18s
+━━━ STAGE: PATENT_PARSER ━━━
+spaCy not installed — using regex sentence splitting + rule-based NP extraction. Install spaCy and en_core_web_sm for higher accuracy.
+Patents dir not found — writing empty placeholder
+✓ patent_parser completed in 0.00s
+━━━ STAGE: LICENSE_PARSER ━━━
+Starting Track 4: Open-Source License Intelligence Scan...
+Scanned Dependency: 'cryptography' -> Licensed under: UNKNOWN (Requires Manual Review ⚠️)
+Scanned Dependency: 'Crypto' -> Licensed under: UNKNOWN (Requires Manual Review ⚠️)
+Skipped 0 standard-library modules (not applicable for third-party license scan)
+Track 4 License Data saved to → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\license_knowledge.json
+✓ license_parser completed in 0.01s
+━━━ STAGE: KNOWLEDGE_FUSION ━━━
+Using deterministic local hashing embeddings. Set CHAINCHECK_USE_TRANSFORMER=1 to opt into sentence-transformer embeddings.
+═══ Starting Knowledge Fusion (threshold=0.40) ═══
+Loading pitch deck claims from: synthetic_pitch_parsed.json
+Track 1: loaded 2 marketing claims
+Track 2: loaded 4 codebase nodes
+Track 3: loaded 0 patent concept nodes
+Track 4: loaded 0 license nodes (2 dependencies skipped — unresolved license, not fused)
+Nodes loaded → 6 total  (2 claims, 4 deps/modules, 0 patents, 0 licenses)
+Bridge Layer1 (Claim→Dep): 0 IMPLEMENTED_BY edges added (threshold=0.40)
+Bridge Layer2 (Dep→Patent) skipped — empty source or target set
+Bridge Layer3 skipped — no Code_Module or Patent nodes
+═══ Fusion complete → 6 nodes, 2 edges ═══
+Saved fused graph (JSON)    → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\fused_knowledge_graph.json
+Saved fused graph (GraphML) → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\fused_knowledge_graph.graphml
+━━━ STAGE: 5B CLAIM-TO-CODE GROUNDING ━━━
+Fused graph updated: 1 edges added, 0 upgraded → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\fused_knowledge_graph.json
+Regenerated GraphML (post-grounding) → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\fused_knowledge_graph.graphml (6 nodes, 3 edges)
+Stage 5b grounding: 2 claims, 1 grounded, 1 edges (inferred=1, heuristic=0, verified=0)
+Stage 5b output: D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\claim_code_grounding.json
+✓ knowledge_fusion completed in 0.10s
+━━━ STAGE: ENTITY_RESOLVER ━━━
+Loading parser outputs...
+Whitepaper: extracted 5 entity records
+Codebase: extracted 3 entity records
+Patents: extracted 0 entity records
+No patent entities — check patent_parser output
+Using deterministic local hashing embeddings. Set CHAINCHECK_USE_TRANSFORMER=1 to opt into sentence-transformer embeddings.
+Embedding whitepaper entities (5)...
+Embedding codebase entities (3)...
+Embedding patent entities (0)...
+Matching whitepaper → codebase...
+  Found 0 matches
+Total unique cross-domain matches: 0
+Saved entity matches → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\entity_matches.json
+Entity resolver: 0 cross-domain matches
+✓ entity_resolver completed in 0.00s
+━━━ STAGE: KG_BUILDER ━━━
+Loading 0 matches from D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\entity_matches.json
+Loaded 2 claim texts from D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\synthetic_pitch_parsed.json
+KG built: 0 nodes, 0 edges, 0 skipped
+KG: 0 nodes, 0 edges
+✓ kg_builder completed in 0.01s
+━━━ STAGE: PATH_REASONER ━━━
+Loaded KG: 6 nodes, 3 edges
+Starting BFS from 2 Claim nodes
+Hop reasoning complete: 3 chains kept (threshold=0.28)
+Saved 3 hop chains → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\hop_chains.json
+Hop chains: 3 total
+Loaded graph for dynamic traversal: 6 nodes, 3 edges
+Discovering dependency evidence chains (max depth=2)
+Dependency chains: 3 found
+Discovering dynamic evidence chains (max depth=4)
+Combined evidence: 3 dependency-terminal + 0 patent/license-terminal = 3 total
+Exported 3 structured evidence objects to D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\structured_evidence.json
+✓ path_reasoner completed in 0.00s
+━━━ STAGE: CONTRADICTION_DETECTOR ━━━
+Initializing proprietary contradiction engine...
+Contradiction found: claimed proprietary crypto but used cryptography.
+Contradiction found: claimed proprietary crypto but used pycryptodome.
+Exported 2 proprietary contradictions to D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\contradiction_evidence.json
+Contradictions: 2 found
+✓ contradiction_detector completed in 0.00s
+━━━ STAGE: RISK_ANALYZER ━━━
+Running unified risk analysis...
+Risk report: 5 risks → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\vc_risk_report.json
+Risk analyzer: 5 actionable risks
+✓ risk_analyzer completed in 0.00s
+━━━ STAGE: QUESTION_GEN_LLM ━━━
+Generating 2 questions from structured_evidence via ollama
+LLM call attempt 1/3 failed: Ollama request to http://localhost:11434 timed out after 20.0s
+Saved 2 questions → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\questions.json
+LLM question gen: 2 questions
+✓ question_gen_llm completed in 42.36s
+━━━ STAGE: MHQG_TEMPLATE_FALLBACK ━━━
+Loaded graph: 6 nodes, 3 edges
+Found 2 Marketing_Claim nodes
+Generated 2 questions (none filter applied)
+Saved 2 questions → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\due_diligence_questions.json
+✓ mhqg_template_fallback completed in 0.01s
+━━━ STAGE: EXPLAINABILITY_AUDIT ━━━
+Initializing Evidence Audit Layer (source: questions.json)...
+Audit trail complete: 2 items → D:\CCBD\project_code\MULTI_HOP_VC\research\pipeline_smoke_v2\live_run_001\data\processed\audited_vc_report.json
+✓ explainability_audit completed in 0.01s
+━━━ STAGE: EVAL_HARNESS ━━━
+✓ eval_harness completed in 0.00s

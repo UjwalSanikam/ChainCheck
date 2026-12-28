@@ -1,0 +1,13 @@
+{
+  "schema_version": "synthetic-pipeline-smoke-v2",
+  "synthetic_inputs": true,
+  "research_accuracy_evidence": false,
+  "mode": "live_ollama",
+  "pipeline_exit_code": 0,
+  "questions": 2,
+  "ollama_questions": 2,
+  "patent_corpus": "ABSENT_TESTS_EMPTY_INPUT_BEHAVIOR",
+  "ground_truth": "NONE",
+  "original_processed_directory_used": false,
+  "reporting_correction": "Provider counter corrected from equality check to recorded ollama/model prefix; outputs unchanged"
+}

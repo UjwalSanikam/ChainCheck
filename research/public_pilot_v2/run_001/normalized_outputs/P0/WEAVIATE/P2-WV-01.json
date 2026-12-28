@@ -1,0 +1,3 @@
+{
+  "question": "How does Weaviate ensure the efficient querying and retrieval of data when storing both vector embeddings and ordinary data objects in the same system?"
+}

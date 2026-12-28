@@ -1,0 +1,4 @@
+{
+  "claim_text": "Hydra lists management of JSON Web Key Sets among its capabilities."
+}
+Generate exactly one question.

@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E6fc250476d2df64c",
+      "line_end": 372,
+      "line_start": 361,
+      "path": "src/urllib3/poolmanager.py",
+      "source_sha256": "06fc30c0723060e8ddfecc31a9817d27b63e501f01807463ae22b68c2594aacf",
+      "source_url": "https://github.com/urllib3/urllib3/blob/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d/src/urllib3/poolmanager.py",
+      "text": "        Get a :class:`urllib3.connectionpool.ConnectionPool` based on the provided pool key.\n\n        ``pool_key`` should be a namedtuple that only contains immutable\n        objects. At a minimum it must have the ``scheme``, ``host``, and\n        ``port`` fields.\n        \"\"\"\n        with self.pools.lock:\n            # If the scheme, host, or port doesn't match existing open\n            # connections, open a new ConnectionPool.\n            pool = self.pools.get(pool_key)\n            if pool:\n                return pool"
+    },
+    {
+      "id": "E2abe12f61944d9ab",
+      "line_end": 19,
+      "line_start": 13,
+      "path": "src/urllib3/poolmanager.py",
+      "source_sha256": "06fc30c0723060e8ddfecc31a9817d27b63e501f01807463ae22b68c2594aacf",
+      "source_url": "https://github.com/urllib3/urllib3/blob/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d/src/urllib3/poolmanager.py",
+      "text": "from .connectionpool import (\n    HTTPConnectionPool,\n    HTTPSConnectionPool,\n    _is_same_host,\n    _normalize_host,\n    port_by_scheme,\n)"
+    },
+    {
+      "id": "E74b83be3fb8766d1",
+      "line_end": 252,
+      "line_start": 241,
+      "path": "src/urllib3/connectionpool.py",
+      "source_sha256": "aa301463b0c5e9dc3d11a155ccdb08ceefdcd8b08cc55e086e0764284d63d314",
+      "source_url": "https://github.com/urllib3/urllib3/blob/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d/src/urllib3/connectionpool.py",
+      "text": "\n    def _new_conn(self) -> BaseHTTPConnection:\n        \"\"\"\n        Return a fresh :class:`HTTPConnection`.\n        \"\"\"\n        self.num_connections += 1\n        log.debug(\n            \"Starting new HTTP connection (%d): %s:%s\",\n            self.num_connections,\n            self.host,\n            self.port or \"80\",\n        )"
+    },
+    {
+      "id": "Ea062fa8e936dc2b1",
+      "line_end": 204,
+      "line_start": 193,
+      "path": "src/urllib3/poolmanager.py",
+      "source_sha256": "06fc30c0723060e8ddfecc31a9817d27b63e501f01807463ae22b68c2594aacf",
+      "source_url": "https://github.com/urllib3/urllib3/blob/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d/src/urllib3/poolmanager.py",
+      "text": "\n    .. code-block:: python\n\n        import urllib3\n\n        http = urllib3.PoolManager(num_pools=2)\n\n        resp1 = http.request(\"GET\", \"https://google.com/\")\n        resp2 = http.request(\"GET\", \"https://google.com/mail\")\n        resp3 = http.request(\"GET\", \"https://yahoo.com/\")\n\n        print(len(http.pools))"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E6fc250476d2df64c",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E6fc250476d2df64c",
+      "proof": "E2abe12f61944d9ab",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E74b83be3fb8766d1",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Urllib3 reuses HTTP connections through connection pools."
+}
+Generate exactly one question.

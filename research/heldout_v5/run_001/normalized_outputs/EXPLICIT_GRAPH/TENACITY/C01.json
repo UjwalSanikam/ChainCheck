@@ -1,0 +1,3 @@
+{
+  "question": "How is the `stop_before_delay` class implemented to ensure that the maximum delay is not exceeded when used with a `wait` function like `wait_random_exponential`?"
+}

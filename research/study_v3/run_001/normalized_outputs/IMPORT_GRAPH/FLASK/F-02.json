@@ -1,0 +1,3 @@
+{
+  "question": "How does Flask ensure that Jinja template context processors are integrated during the rendering of HTML responses, given the provided excerpts [E1], [E2], [E3], and [E4]?"
+}

@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "Eff8914352fddba8c",
+      "line_end": 204,
+      "line_start": 193,
+      "path": "httpx/_config.py",
+      "source_sha256": "a4fa7653ec2271f70ab05f8a6111352d876dddee84446788a1767c1a3a372d67",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_config.py",
+      "text": "        class_name = self.__class__.__name__\n        return (\n            f\"{class_name}(max_connections={self.max_connections}, \"\n            f\"max_keepalive_connections={self.max_keepalive_connections}, \"\n            f\"keepalive_expiry={self.keepalive_expiry})\"\n        )\n\n\nclass Proxy:\n    def __init__(\n        self,\n        url: URL | str,"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "HTTPX supports HTTP proxy connections through configurable transport objects."
+}
+Generate exactly one question.

@@ -1,0 +1,437 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{1em}
+\title{ChainCheck: Evidence Contracts and Deterministic Claim Checks for Software Due Diligence}
+\author{Authors and affiliations to be confirmed with the internship supervisor}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A technical due-diligence question can cite the correct lines and still
+misinterpret them. ChainCheck is a research prototype that records the source
+excerpts, revision identifiers and relationships supplied to a question
+generator and checks selected repository facts at a pinned revision. We evaluate
+question outputs and structured claims separately. In a 34-repository transfer
+study, all 68 primary-comparison generations passed format and provenance checks.
+A retrospective analysis detected citations in 4 of 34 explicit-graph outputs
+and 14 of 34 matched-evidence outputs. Across all three conditions, the
+retrospective gate blocked 73 of 102 outputs, requested evidence for 15 and
+retained 14 for review. The separate structured-claim verifier matched expected
+decisions and evidence on all 36 authored Git fixtures covering function
+declarations, dependency entries and recorded test outcomes. All 33 cases
+eligible for a working-tree mutation retained identical results. These findings
+characterize structural output behavior and conformance on constructed inputs.
+Question usefulness and semantic support remain unmeasured.
+\end{abstract}
+
+\section{Introduction}
+A technically fluent question can still contain an unsupported premise. For
+example, a dependency declaration establishes neither runtime use nor the
+presence of a vulnerability. This distinction matters when questions influence
+which implementation risks an analyst investigates. ChainCheck aims to make the
+evidence behind such questions inspectable and to separate observed source facts
+from inferred relationships.
+
+We describe an evidence contract that records which source excerpts and graph
+relationships a generator received, an experiment that varies graph context
+while holding excerpts fixed, and deterministic checks for three explicitly
+scoped repository facts. This design allows unattended decisions about those
+facts while preserving the original questions for separate assessment. The
+automated evaluation measures generation, citation and provenance outcomes and
+checks verifier conformance against predefined fixture expectations.
+
+\section{Related Work and Contribution Boundary}
+Multi-source multi-hop question generation predates this project. MQA-QG selects
+and integrates information from different sources to generate training questions
+for multi-hop question answering \cite{pan2021mqa}. TRACE constructs grounded
+reasoning chains for retrieval-augmented question answering \cite{fang2024trace}.
+These systems address related evidence-composition problems; they do not directly
+establish usefulness for venture due diligence. The intended contribution here
+must therefore be justified through the task formulation, auditable uncertainty
+and domain evaluation, rather than graph traversal or prompt composition alone.
+An exhaustive review of software evidence retrieval and financial due diligence
+is still required before claiming novelty.
+
+Question generation for evidence retrieval and fact checking is also established:
+FLEEK uses generated questions within an evidence-retrieval correction workflow
+\cite{bayat2023fleek}. Work on question-generation evaluation identifies
+limitations of reference-based automatic metrics \cite{oh2023evaluation}; we
+therefore do not use surface-text differences as a usefulness score. Commercial
+overlap also exists: Assay publicly describes repository-based checking of AI
+claims and commit-linked technical diligence \cite{assay}. That description is
+a vendor claim, not independently validated comparative performance. Accordingly,
+this project does not claim priority for connecting business claims to code.
+The contribution is the evidence contract, its matched-excerpt evaluation and
+the explicit scope of the repository facts that the prototype can verify. The
+comparisons below concern question generation under controlled evidence inputs.
+
+\section{Implemented System}
+The application has stages for extracting pitch claims, parsing repository
+dependencies and imports, inspecting patent and license material, fusing a graph,
+resolving entities, traversing paths, identifying possible contradictions,
+generating questions and exporting provenance. Default text matching uses a
+deterministic hashing encoder; transformer embeddings are an explicit option.
+Similarity edges describe hypotheses, not proof of implementation or infringement.
+
+The frozen v3 claim-to-code module and separate multilingual v4 module retain
+their handover identities. The latter uses a small explicit concept registry
+and lightweight static extraction. Its evidence edges are inferred. v4 currently
+keeps those edges outside the fused graph and emits empty chain-state artifacts;
+its existence is not evidence that multi-hop questions have been validated.
+
+Presentation Mode replays a stored Halcyon snapshot. Developer Mode can execute
+the pipeline. The replay is not a new live run and contains no hop chains in its
+stored chain artifact. These interfaces serve different operational purposes and
+must not be conflated in the evaluation.
+
+\section{Feasibility Pilot}
+\subsection{Inputs and Conditions}
+The public pilot v2 uses six manually paraphrased capability claims, two each
+from Cosign, Ory Hydra and Weaviate. READMEs and dependency manifests were fetched
+from exact pinned commits and SHA-256 hashed. The claim list, exact short source
+excerpts and acquisition manifest accompany the run. These established projects
+are purposively selected examples, not a representative startup sample.
+
+P0 supplies the claim only. P1 adds a manually selected README excerpt. P2 adds
+the first 12,000 characters of the pinned dependency manifest to P1. P1 uses
+manual source selection, not an implemented retrieval baseline. The pilot does
+not exercise source-code grounding, patents, licenses, graph reasoning or the
+full live application pipeline.
+
+\subsection{Generation and Integrity}
+The generator is the locally installed \texttt{qwen2.5:14b} model. Its full digest
+is recorded in the model configuration accompanying the artifacts.
+Temperature is zero, seed 20261121, context limit 8192 and output limit 256 tokens.
+All prompts were materialized before generation. No retries, prompt revisions or
+template replacements were used. Raw responses, normalized questions, model
+metadata, prompt hashes and timings are retained. This differs from the historical
+handover model and is not a reproduction of that experiment.
+
+An integrity check verifies claim/condition completeness, unique identities,
+prompt hashes, raw-to-normalized consistency and required provenance. Question
+format requires one question mark, at most three sentences and no multiline list.
+Neither criterion assesses the truth of a question's premise.
+
+\section{Supported Observations}
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Condition & Planned & Valid question format & Verified artifact provenance \\
+\midrule
+P0 & 6 & 6 & 6 \\
+P1 & 6 & 6 & 6 \\
+P2 & 6 & 6 & 6 \\
+\bottomrule
+\end{tabular}
+\caption{Operational counts from public pilot v2. These are not semantic
+accuracy, evidence precision, human usefulness or multi-hop validation scores.}
+\end{table}
+
+All 18 requests returned format-valid questions with matching recorded prompt
+hashes and raw outputs. Qualitative inspection of the P2 Weaviate gRPC question
+identified an assertion that some dependencies had known vulnerabilities or
+performance overhead. The supplied context contains declarations, not
+vulnerability reports or performance measurements. This is an assistant-observed
+error example, not an independent human label or an estimated failure rate.
+The original response is preserved without regeneration.
+
+\section{Exploratory Repository Transfer}
+A separate v3 study uses 12 claims across pinned versions of Flask, HTTPX and
+Chi, including constructed unsupported or contradiction hypotheses. These are
+not naturally sampled startup claims. Conditions are claim-only, BM25, pinned
+MiniLM retrieval, local-import graph expansion, a no-expansion control identical
+to BM25, and importing-file removal. The same generator and excerpt budgets are
+used across conditions. Proposed reference files are assistant-generated silver
+labels and are not independent ground truth.
+
+The preserved run records 71 successful requests out of 72 planned requests;
+one failed request remains in the denominator and the strict artifact audit
+does not pass. Eight claims have structurally checked candidate import paths.
+These paths do not establish semantic relevance or the necessity of intermediate
+evidence. Python local-import resolution is supported; the Go repository is a
+limitation case for this graph extractor. The study is purposive and exploratory.
+
+\section{Explicit Evidence Contracts and Matched Contexts}
+The v4 follow-up freezes 36 prompts for the same 12 claims before generation.
+It reuses previously inspected inputs and must not be described as a fresh
+held-out confirmatory test. Each evidence contract retains exact source excerpts,
+immutable source references, hashes and content-derived citation identifiers.
+A claim-to-excerpt edge is explicitly a retrieval hypothesis. An observed local
+import edge references its exact proof excerpt and imported target; neither edge
+certifies runtime use or the truth of the capability claim.
+
+The primary contrast is explicit graph relationships versus the identical
+excerpts without relationships. Excerpt bytes, order and citation IDs are equal
+in this pair. Additional graph metadata increases total prompt length, so the
+comparison does not control total prompt length. A third condition removes
+all excerpts from the importing file and all graph relationships without refill.
+This intervention changes both evidence and length; it is not a pure edge
+ablation. Citation identifiers remain stable after removal. Four no-path claims
+serve as identical-input controls and must be reported separately from the eight
+candidate-path cases. Changed question wording alone provides no measure of
+semantic dependence or usefulness.
+
+All 36 requests completed successfully and passed the artifact audit. In 35
+questions all detected evidence citation identifiers resolved to supplied
+excerpts; one importing-file-removal output used an unavailable identifier.
+Identifier resolution does not verify citation support. Questions differed
+between explicit-graph and matched-evidence conditions for all eight path-bearing
+claims. However, two of the four identical-input no-path controls also differed
+in wording despite temperature zero and a fixed seed. Thus text differences
+cannot be attributed exclusively to the graph intervention. Importing-file
+removal changed wording for all eight path-bearing claims. These are descriptive
+observations, not quality, faithfulness or causal necessity measurements.
+
+\section{Repository-Held-Out Generation}
+For v5, the method and a fixed list of 34 additional public Python repositories
+were checksum-frozen before acquiring sources or generating outputs. Each project
+contributes one assistant-authored capability hypothesis, fixed before source
+inspection. The repositories exclude the ten named prior development, pilot,
+transfer and replay projects. Each selected repository belongs to a distinct
+GitHub organization. This reduces an obvious family overlap but cannot eliminate
+cross-project dependency or outcome correlation. Commits, production-source
+scopes, source-byte hashes and all 102 prompts are preserved. No target-file
+hints enter retrieval. No project is replaced for lacking a path or producing
+an undesirable result; no generation is retried or repaired. Source code is read
+and parsed, not executed. The frozen BM25 graph-context selector and evidence
+contract produce the same three conditions as v4. No dense-retrieval comparison
+is claimed for v5.
+
+All 34 repositories appear in both primary conditions, explicit relationships
+and identical excerpts without relationships. The archived protocol planned a
+separate subjective usefulness endpoint. This paper reports the completed
+operational endpoints and a later descriptive analysis of the archived
+outputs. The repository is the sampling unit, and we report counts per
+condition for the fixed sample.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Condition & Planned & Valid format/provenance & Failed \\
+\midrule
+Matched evidence & 34 & 34 & 0 \\
+Explicit graph & 34 & 34 & 0 \\
+Remove importing file & 34 & 31 & 3 \\
+\bottomrule
+\end{tabular}
+\caption{Operational held-out v5 counts. The full strict artifact audit fails
+because failed outputs remain in the denominator. No quality scores are inferred.}
+\end{table}
+
+The three failures, for Babel, Backoff and Colorama, contain doubled question
+marks and fail the exactly-one-question rule. All original responses remain
+unchanged. One matched-evidence Backoff output cites an unavailable identifier
+and remains in the denominator. Candidate import paths are structurally checked
+for 33 of 34 projects. Path presence and identifier resolution establish
+structural properties of the supplied evidence.
+
+This is project-repository-held-out transfer, not verified exclusion from the
+model's pretraining. The sample consists of established Python packages and
+capability hypotheses, not a representative startup-pitch population. It does
+not include independently labeled hard negatives. No effectiveness improvement
+or validated end-to-end due-diligence benefit follows from these operational counts.
+
+\section{Post-hoc Reliability and Evidence Review}
+Reliability v6 adds deterministic checks for question format, citation identities,
+source hashes, exact source-line excerpts and dangling graph references. A Python
+AST sufficiency check distinguishes observed production-function statements from
+declarations, comments, tests and empty stubs. The gate emits \texttt{BLOCKED},
+\texttt{EVIDENCE\_REQUEST} or \texttt{REVIEW\_REQUIRED}; it never establishes
+semantic verification. Original generated questions remain preserved, and any
+replacement request is explicitly identified as deterministic.
+
+The final recorded run retrospectively checks the 102 v5 outputs and records
+73 blocked, 15 evidence requests and 14 requiring review. The method was developed
+after inspecting v5 outputs. These are development observations, not a fresh
+held-out evaluation or evidence of reduced hallucination or improved usefulness.
+The gate is separate from legacy question generation.
+
+Seven author-constructed software fixtures cover an unused declaration, a test-only
+implementation, a comment, an empty stub, a partial implementation, a misleading
+symbol and a positive static control. Five match the author-proposed desired
+status. Partial and misleading implementations pass static sufficiency and remain
+eligible for review instead of triggering an evidence request. These two misses
+demonstrate the semantic boundary; seven constructed cases do not provide an
+independent accuracy estimate. Conservative parsing can also reject useful
+module-level, non-Python, truncated or newer-syntax evidence.
+
+The evidence interface exposes original and display questions, source
+lines, hashes, immutable links and graph relationships. Git-object snapshots can
+flag changed configured evidence files and their associated claims for review.
+Unchanged tracked files do not establish unchanged dependencies or behavior.
+
+\section{Deterministic Verification of Structured Claims}
+\label{sec:structured-claims}
+A structured claim specifies a check type, a full Git commit identifier, a
+repository-relative file path and an exact target. The verifier reads the regular
+file from the pinned Git object and records its SHA-256 digest. It parses the
+file without executing repository code or invoking a language model. The same
+implementation serves the evidence interface, local API and command line.
+The input is explicitly supplied by a caller. The prototype has no step that
+translates generated questions into structured claims.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}XX@{}}
+\toprule
+Check & Predicate & Evidence returned \\
+\midrule
+Python declaration & A named synchronous or asynchronous function is declared
+directly in the named module's body. & Source line range and declaration excerpt. \\
+Project dependency & The exact requirement string occurs in
+\texttt{project.dependencies} in \texttt{pyproject.toml}. & Manifest field and
+matching requirement string. \\
+Recorded test outcome & The pinned JUnit report contains one matching testcase
+for the supplied class and name and records it as passing. & Matching testcase
+excerpt and recorded outcome. \\
+\bottomrule
+\end{tabularx}
+\caption{Supported structured claims. Each decision is scoped to the selected
+predicate and the supplied revision and file.}
+\label{tab:claim-predicates}
+\end{table}
+
+The verifier emits \texttt{VERIFIED} when the predicate is established,
+\texttt{UNRESOLVED} when the available artifact or supported rules cannot
+establish it, and \texttt{EVIDENCE\_REQUEST} when the pinned source file is
+unavailable for checking. A stub satisfies the declaration predicate. A
+dependency entry shows what the manifest declares and leaves installation and
+runtime use open. The JUnit predicate concerns the contents of the report.
+Establishing that a test actually ran on the claimed code and in a known
+environment requires separate execution provenance. The verifier neither
+produces nor authenticates that record.
+
+\section{Automated Evaluation}
+\subsection{Structured-claim conformance}
+We specified expected decisions and evidence for 36 authored cases before
+running the conformance evaluation. Each of the three claim types contributes
+four positive cases, six cases with an available file that fails to establish
+the predicate, and two cases where the path is missing or is a directory.
+Examples include a nested Python definition, a dependency found only in the
+build requirements, and a duplicate JUnit testcase. The runner creates a
+deterministic fixture commit and compares the returned status and entire
+evidence payload, including the file hash when available, against fixture
+expectations. It then removes positive evidence or inserts a plausible positive
+in the working tree and repeats the check at the same commit. This invariance
+test covers 33 cases, with the three directory controls excluded from mutation.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\linewidth}{@{}Xcccc@{}}
+\toprule
+Claim type & Status match & Evidence match & Worktree invariant & Literal TP / FP \\
+\midrule
+Python declaration & 12/12 & 12/12 & 11/11 & 4 / 6 \\
+Project dependency & 12/12 & 12/12 & 11/11 & 3 / 6 \\
+Recorded JUnit pass & 12/12 & 12/12 & 11/11 & 4 / 6 \\
+\bottomrule
+\end{tabularx}
+\caption{Conformance on authored Git fixtures. The literal baseline reports
+true positives among the four positive cases and false positives among the
+six unresolved cases per type.}
+\end{table}
+
+As a diagnostic baseline, literal search matches the target anywhere in the
+file. For a testcase it requires the class and test name to occur anywhere in
+the report. The baseline matches 11 of 12 positives and all 18 unresolved
+cases. It misses a TOML requirement written with an escaped hyphen. The
+structured verifier returns all 12 expected positives, 18 unresolved outcomes
+and six evidence requests. It produces no false verifications on these cases.
+These intentionally challenging development fixtures share one generated
+repository and were designed around the predicates. The counts establish
+conformance on these fixtures and do not estimate error rates on real projects.
+
+\subsection{Structural outcomes for archived questions}
+The evaluator groups the 102 archived v6 records by condition. It counts
+outputs with at least one citation detected by the v6 parser and outputs for
+which every detected identifier resolves to supplied evidence, requiring at
+least one identifier in both counts. All planned outputs, including the three
+format failures, remain in the denominator. Counts describe the preserved
+outputs without new generations or repairs.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\linewidth}{@{}Xccccc@{}}
+\toprule
+Condition & Citing & Resolving & Blocked & Request & Review \\
+\midrule
+Matched evidence & 14 & 13 & 22 & 7 & 5 \\
+Explicit graph & 4 & 4 & 30 & 2 & 2 \\
+Remove importing file & 15 & 15 & 21 & 6 & 7 \\
+\bottomrule
+\end{tabularx}
+\caption{Retrospective v6 outcomes, 34 preserved records per condition.
+Citing and resolving counts can overlap with any of the three gate dispositions.}
+\end{table}
+
+The explicit-graph condition had fewer detected citations than the matched
+excerpt condition on this run. The comparison is descriptive. The conditions
+differ in prompt metadata and length, and the examples reflect one recorded
+model configuration. A resolved citation measures identifier validity rather
+than whether the cited text supports a question's premise.
+
+\section{Limitations and Responsible Use}
+Public documentation can be inaccurate or outdated, and declarations do not prove
+implementation behavior. Static matching is conservative and incomplete. The
+small registry may reflect development cases and cannot establish generalization.
+No end-to-end multi-hop effectiveness or actual investor benefit has been measured.
+The historical experiment archives are unavailable, so their reported results are
+not independently reproduced here. The application should support investigation,
+not autonomous investment, legal or security conclusions.
+
+The evaluation evaluates published repository artifacts and generated software
+fixtures without collecting participant judgments. Coverage of realistic
+product claims, effects on analyst workload, semantic grounding and question
+usefulness remain open. Submission reporting should address provenance,
+reproducibility and restrictions on redistribution \cite{arrchecklist}.
+
+\section{Artifact Availability}
+The repository contains the pilot claim specification, source URLs and hashes,
+raw and normalized outputs, exact prompts and environment records. Raw
+third-party documents are acquired separately using the pinned-source command.
+The historical archives remain unavailable. The current automated evaluation
+runs with \texttt{python -m scripts.evaluate\_automated} using Python 3.12 and
+Git. The fixture specification, case-level results and input digests are stored
+under \texttt{research/automated\_evaluation}.
+
+The structured-claim implementation is in \texttt{src/claim\_verification.py},
+with Git-backed fixtures in \texttt{tests/test\_claim\_verification.py}. The
+lightweight research environment is specified in
+\texttt{requirements-research.txt}; development checks add
+\texttt{requirements-dev.txt}. Archive manifests record each included file's
+SHA-256 digest, and extracted-copy verification checks frozen methods and focused
+offline tests. The local offline suite passed 122 tests and skipped 27
+historical archive-dependent checks. The conformance evaluation is reported
+separately from this software suite.
+
+\section{Conclusion}
+ChainCheck records which evidence a generator saw and makes selected facts
+about repository artifacts checkable at a pinned revision. The project-held-out
+study produced complete primary comparisons with differing citation behavior.
+The conformance study shows that the three structured predicates can be
+evaluated automatically on their specified fixture cases, including when local
+files differ from the pinned commit. Further evaluation can measure coverage
+of realistic claims and the value of generated questions to analysts.
+
+\section*{AI Assistance and Accountability}
+AI assistance was used in software and manuscript preparation, capability
+hypothesis construction and development inspection. Assistant-authored hypotheses
+and observed error examples are explicitly distinguished from independent human
+annotations. No synthetic reviewer scores or approvals are supplied. Human
+authors must verify the final text, references, results and applicable disclosure
+requirements and accept responsibility before submission. Author identities,
+contributions, affiliations, permissions and the final disclosure remain subject
+to confirmation.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

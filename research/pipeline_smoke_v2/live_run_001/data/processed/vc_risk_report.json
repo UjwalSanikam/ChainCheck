@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "total_risks": 5,
+    "by_severity": {
+      "CRITICAL": 3,
+      "HIGH": 2,
+      "MODERATE": 0,
+      "LOW": 0
+    }
+  },
+  "identified_risks": [
+    {
+      "severity": "CRITICAL",
+      "category": "Proprietary Claim Mismatch",
+      "target_entity": "cryptography",
+      "confidence_score": 0.95,
+      "semantic_similarity": 1.0,
+      "license_risk": "N/A",
+      "license_description": "Direct keyword match \u2014 no embedding needed",
+      "recommended_action": "Demand technical explanation: marketing claims proprietary Proprietary Claim Mismatch but codebase imports 'cryptography'.",
+      "evidence_chain": "Marketing: 'SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our p...' \u2192 Codebase: 'cryptography'",
+      "claim_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house."
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Proprietary Claim Mismatch",
+      "target_entity": "pycryptodome",
+      "confidence_score": 0.95,
+      "semantic_similarity": 1.0,
+      "license_risk": "N/A",
+      "license_description": "Direct keyword match \u2014 no embedding needed",
+      "recommended_action": "Demand technical explanation: marketing claims proprietary Proprietary Claim Mismatch but codebase imports 'pycryptodome'.",
+      "evidence_chain": "Marketing: 'SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our p...' \u2192 Codebase: 'pycryptodome'",
+      "claim_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house."
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Dependency",
+      "target_entity": "crypto_auth",
+      "confidence_score": 0.9,
+      "semantic_similarity": 0.9,
+      "license_risk": "UNKNOWN",
+      "license_description": "License not recognized \u2014 manual review required",
+      "recommended_action": "Standard review.",
+      "evidence_chain": "claim_0002 \u2192 crypto_auth"
+    },
+    {
+      "severity": "HIGH",
+      "category": "Dependency",
+      "target_entity": "cryptography",
+      "confidence_score": 0.729,
+      "semantic_similarity": 0.81,
+      "license_risk": "UNKNOWN",
+      "license_description": "License not recognized \u2014 manual review required",
+      "recommended_action": "Standard review.",
+      "evidence_chain": "claim_0002 \u2192 crypto_auth \u2192 cryptography"
+    },
+    {
+      "severity": "HIGH",
+      "category": "Dependency",
+      "target_entity": "Crypto",
+      "confidence_score": 0.729,
+      "semantic_similarity": 0.81,
+      "license_risk": "UNKNOWN",
+      "license_description": "License not recognized \u2014 manual review required",
+      "recommended_action": "Standard review.",
+      "evidence_chain": "claim_0002 \u2192 crypto_auth \u2192 Crypto"
+    }
+  ]
+}

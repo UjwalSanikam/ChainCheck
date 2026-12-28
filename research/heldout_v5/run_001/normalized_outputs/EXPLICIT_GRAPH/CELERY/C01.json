@@ -1,0 +1,3 @@
+{
+  "question": "How does the LRUCache used in the task and worker management within Celery's event state handle the dispatching of tasks to background workers?"
+}

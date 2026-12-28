@@ -1,0 +1,28 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        1681,
+        1686
+      ],
+      "path": "src/flask/app.py",
+      "source_sha256": "7aa83b45da812d20cdde46e8a84ec7919c6fa222197965f924496d4594f76150",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/app.py",
+      "text": "    ) -> cabc.Iterable[bytes]:\n        \"\"\"The WSGI server calls the Flask application object as the\n        WSGI application. This calls :meth:`wsgi_app`, which can be\n        wrapped to apply middleware.\n        \"\"\"\n        return self.wsgi_app(environ, start_response)"
+    },
+    {
+      "id": "E2",
+      "lines": [
+        13,
+        24
+      ],
+      "path": "pyproject.toml",
+      "source_sha256": "4a55dd7e69bca85ecba232489bda7f89bb8620dde35e8f5eb08a92f4087d74cb",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/pyproject.toml",
+      "text": "    \"Intended Audience :: Developers\",\n    \"Operating System :: OS Independent\",\n    \"Programming Language :: Python\",\n    \"Topic :: Internet :: WWW/HTTP :: Dynamic Content\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI\",\n    \"Topic :: Internet :: WWW/HTTP :: WSGI :: Application\",\n    \"Topic :: Software Development :: Libraries :: Application Frameworks\",\n    \"Typing :: Typed\",\n]\nrequires-python = \">=3.11\"\ndependencies = [\n    \"blinker>=1.9.0\","
+    }
+  ],
+  "unverified_claim": "Flask exposes a WSGI application interface for processing HTTP requests."
+}
+Generate exactly one question.

@@ -29,7 +29,7 @@ def ollama_preflight(host="http://127.0.0.1:11434"):
 
 def _v4_items(spec_items, artifacts: Path, case_id: str):
     context = json.loads((artifacts / case_id / "processed/e3_context.json").read_text())
-    edges = json.loads((Path("experiments/e3_artifacts_v4") / case_id / "v4_claim_code_grounding.json").read_text())["edges"]
+    edges = json.loads((artifacts.parent / "e3_artifacts_v4" / case_id / "v4_claim_code_grounding.json").read_text(encoding="utf-8"))["edges"]
     by_id = {c["claim_id"]: c for c in context["claims"]}
     out=[]
     for base in spec_items:
@@ -64,13 +64,30 @@ def prepare_prompts(setup_zip: Path, root: Path):
             yield condition,item,prompt
 
 def run_experiment(setup_zip: Path, root: Path, out: Path, host="http://127.0.0.1:11434"):
-    pre=ollama_preflight(host); out.mkdir(parents=True,exist_ok=True)
+    out = Path(out)
+    if out.exists():
+        raise FileExistsError(f"refusing to overwrite an existing research run: {out}")
+    from .e3_adapter import load_case_specs, _verify_repo, GROUNDING_SHA
+    root = Path(root).resolve()
+    actual = hashlib.sha256((root / "src/grounding/claim_to_code_grounding.py").read_bytes()).hexdigest()
+    if actual != GROUNDING_SHA:
+        raise ValueError("frozen v3 implementation checksum mismatch")
+    for spec in load_case_specs(setup_zip, root / "config/repository_manifest.json"):
+        _verify_repo(spec)
+    prepared_inputs = list(prepare_prompts(setup_zip, root))
+    expected = {(x.case_id, x.claim_id) for x in load_items("E0", setup_zip)}
+    for condition in CONDITIONS:
+        units = [(x.case_id, x.claim_id) for c, x, _ in prepared_inputs if c == condition]
+        if len(units) != len(expected) or set(units) != expected:
+            raise ValueError(f"incomplete or duplicated claim identities for {condition}")
+    pre=ollama_preflight(host); out.mkdir(parents=True,exist_ok=False)
     config={"model":OLLAMA_MODEL_TAG,"digest":pre["digest"],"temperature":0,"max_tokens":512,"questions_per_claim":1,"conditions":list(CONDITIONS),"retry_policy":"none","system_prompt_version":"experiment-neutral-v1"}
     (out/"config").mkdir(exist_ok=True); (out/"config/model_config.json").write_text(json.dumps(config,indent=2)+"\n"); (out/"config/experiment_config.json").write_text(json.dumps(config,indent=2)+"\n"); (out/"config/prompt_config.json").write_text(json.dumps({"system_prompt":SYSTEM_PROMPT,"system_prompt_version":"experiment-neutral-v1"},indent=2)+"\n")
     prepared=[]
-    for condition,item,prompt in prepare_prompts(setup_zip,root):
+    for condition,item,prompt in prepared_inputs:
         ph=hashlib.sha256(prompt.encode()).hexdigest(); stem=f"{condition}/{item.case_id}/{item.claim_id}"
-        pp=out/"prompts"/(stem+".txt"); pp.parent.mkdir(parents=True,exist_ok=True); pp.write_text(prompt)
+        pp=out/"prompts"/(stem+".txt"); pp.parent.mkdir(parents=True,exist_ok=True)
+        pp.write_bytes(prompt.encode("utf-8"))
         prepared.append({"condition":condition,"case_id":item.case_id,"claim_id":item.claim_id,"prompt_hash":ph,"prompt_path":str(pp.relative_to(out)),"model":OLLAMA_MODEL_TAG,"digest":pre["digest"],"temperature":0,"max_tokens":512,"system_prompt_version":"experiment-neutral-v1"})
     (out/"config/prompt_manifest.json").write_text(json.dumps(prepared,indent=2)+"\n")
     results=[]; started_all=time.perf_counter()

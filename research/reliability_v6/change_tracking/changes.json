@@ -1,0 +1,31 @@
+{
+  "version": "reliability-v6",
+  "before_commit": "dbddf5b01212e6aa431554f22320832bf3e48d2b",
+  "after_commit": "3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a",
+  "files": [
+    {
+      "path": "src/packaging/_ranges.py",
+      "status": "CHANGED",
+      "review_required": true
+    },
+    {
+      "path": "src/packaging/ranges.py",
+      "status": "CHANGED",
+      "review_required": true
+    },
+    {
+      "path": "src/packaging/specifiers.py",
+      "status": "UNCHANGED",
+      "review_required": false
+    },
+    {
+      "path": "src/packaging/version.py",
+      "status": "UNCHANGED",
+      "review_required": false
+    }
+  ],
+  "claims_to_recheck": [
+    "PACKAGING-C01"
+  ],
+  "conclusion": "File changes invalidate prior evidence review; this is not a conclusion that the claim became false"
+}

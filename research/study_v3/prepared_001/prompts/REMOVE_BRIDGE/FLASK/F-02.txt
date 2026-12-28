@@ -1,0 +1,17 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        109,
+        120
+      ],
+      "path": "src/flask/templating.py",
+      "source_sha256": "3ed7a044a96c911267e855b7359d9f159f06321f75fbe678a6656923d5e0989e",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/templating.py",
+      "text": "        result = set()\n        loader = self.app.jinja_loader\n        if loader is not None:\n            result.update(loader.list_templates())\n\n        for blueprint in self.app.iter_blueprints():\n            loader = blueprint.jinja_loader\n            if loader is not None:\n                for template in loader.list_templates():\n                    result.add(template)\n\n        return list(result)"
+    }
+  ],
+  "unverified_claim": "Flask integrates Jinja templates when rendering HTML responses."
+}
+Generate exactly one question.

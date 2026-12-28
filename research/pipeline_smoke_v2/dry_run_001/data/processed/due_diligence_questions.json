@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "total_questions": 2,
+    "engine": "Multi-Hop Question Generation (MHQG)",
+    "min_risk_filter": "none",
+    "risk_distribution": {
+      "HIGH": 0,
+      "MEDIUM": 2,
+      "LOW": 0
+    }
+  },
+  "questions": [
+    {
+      "target_claim": "claim_0001",
+      "claim_text": "SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely in-house.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'SYNTHETIC SOFTWARE SMOKE TEST - NOT A REAL STARTUP \n \n Our proprietary military-grade encryption is implemented entirely' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    },
+    {
+      "target_claim": "claim_0002",
+      "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "dependencies": [],
+      "patent_concepts": [],
+      "risk_score": 0.4,
+      "risk_level": "MEDIUM",
+      "generated_question": "Your pitch asserts: 'Our security architecture uses AES-256 encryption to protect stored data.' — yet our codebase analysis found no software dependencies that implement this capability.  Can you walk us through the specific modules, libraries, or proprietary components that deliver this feature in production today?",
+      "audit_trail": {
+        "hop_1": "Marketing Claim — no dependency link found",
+        "hop_2": [],
+        "hop_3": []
+      }
+    }
+  ]
+}

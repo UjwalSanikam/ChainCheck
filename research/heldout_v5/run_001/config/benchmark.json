@@ -1,0 +1,418 @@
+{
+  "conditions": [
+    "MATCHED_EVIDENCE",
+    "EXPLICIT_GRAPH",
+    "REMOVE_IMPORTING_FILE"
+  ],
+  "claims": [
+    {
+      "case_id": "ATTRS",
+      "claim_id": "C01",
+      "claim_text": "Attrs generates initialization methods for Python classes from declared attributes.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/python-attrs/attrs/tree/2a1fb86d44816afcc60e86d57956ce3604820326",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "DACITE",
+      "claim_id": "C01",
+      "claim_text": "Dacite constructs Python dataclass instances from dictionary data.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/konradhalas/dacite/tree/9898ccbb783e7e6a35ae165e7deb9fa84edfe21c",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "PYDANTIC",
+      "claim_id": "C01",
+      "claim_text": "Pydantic validates input data against declared Python type annotations.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/pydantic/pydantic/tree/1aaef01805ae0bc436954a4e863cc0b64a827193",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "MARSHMALLOW",
+      "claim_id": "C01",
+      "claim_text": "Marshmallow schemas serialize objects and validate deserialized input.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/marshmallow-code/marshmallow/tree/f268f0c4d12c4edb43743ca5703eed7954320245",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "DATEUTIL",
+      "claim_id": "C01",
+      "claim_text": "Dateutil parses date and time strings into Python datetime values.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/dateutil/dateutil/tree/261e2913961865300032cf30df1d59f4f0ff6f1a",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "ARROW",
+      "claim_id": "C01",
+      "claim_text": "Arrow supports shifting date and time values by relative time intervals.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/arrow-py/arrow/tree/2224255c4acc594d734cef0bbc83360452a67983",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "PENDULUM",
+      "claim_id": "C01",
+      "claim_text": "Pendulum provides timezone-aware datetime operations.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/python-pendulum/pendulum/tree/e06dacedc4cdea90fa1286b3965d180ab94cf251",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "BABEL",
+      "claim_id": "C01",
+      "claim_text": "Babel formats numeric values according to a selected locale.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/python-babel/babel/tree/aeca9fa259ad50e790b51a8475bfa415888932ee",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "PACKAGING",
+      "claim_id": "C01",
+      "claim_text": "Packaging parses Python package versions and compares them against version specifiers.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/pypa/packaging/tree/3be01d3d5bb6fa5a9f6d7bd391e09ff2f3c4f95a",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "PLATFORMDIRS",
+      "claim_id": "C01",
+      "claim_text": "Platformdirs resolves platform-specific user application data directories.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/tox-dev/platformdirs/tree/0eb91ada2febafcddab5ecd99ece8b7b5a4baf1f",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "FASTENERS",
+      "claim_id": "C01",
+      "claim_text": "Fasteners provides interprocess locks to coordinate access between processes.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/harlowja/fasteners/tree/2aa4f608f285379d4acc9f3a4dbf63c1c05c41f0",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "CACHETOOLS",
+      "claim_id": "C01",
+      "claim_text": "Cachetools provides a cache whose items expire after a time-to-live interval.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/tkem/cachetools/tree/c5de5137153b301933922e47bc70b598970e0627",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "TENACITY",
+      "claim_id": "C01",
+      "claim_text": "Tenacity retries function calls with configurable stop and wait policies.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/jd/tenacity/tree/aac059c906170ee7b6ce1aa086a226f3aded5c99",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "BACKOFF",
+      "claim_id": "C01",
+      "claim_text": "Backoff decorates function calls with retry behavior triggered by exceptions.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/litl/backoff/tree/d82b23c42d7a7e2402903e71e7a7f03014a00076",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "MORE_ITERTOOLS",
+      "claim_id": "C01",
+      "claim_text": "More-itertools divides iterable inputs into consecutive chunks.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/more-itertools/more-itertools/tree/e3f79f4fde5f7c107f70a20730b17240a05ba99b",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "BOLTONS",
+      "claim_id": "C01",
+      "claim_text": "Boltons supports recursive transformation of nested data structures.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/mahmoud/boltons/tree/d31d821d56c8f7756af9c30a864077f2e5855321",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "TOOLZ",
+      "claim_id": "C01",
+      "claim_text": "Toolz supports composing multiple functions into a processing pipeline.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/pytoolz/toolz/tree/451af60dec590a6010e2babdbf391ea8f815122f",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "TQDM",
+      "claim_id": "C01",
+      "claim_text": "Tqdm wraps iterable processing with progress reporting.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/tqdm/tqdm/tree/9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "RICH",
+      "claim_id": "C01",
+      "claim_text": "Rich renders tabular data in a terminal console.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/Textualize/rich/tree/3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "LOGURU",
+      "claim_id": "C01",
+      "claim_text": "Loguru routes logged messages to configurable output sinks.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/Delgan/loguru/tree/2072dd03ed4cc43aa820adab9d434019552771dd",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "STRUCTLOG",
+      "claim_id": "C01",
+      "claim_text": "Structlog processes structured log events through configurable processors.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/hynek/structlog/tree/81779f0abe5942018c543e4a7cb047e92d2b5ad8",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "COLORAMA",
+      "claim_id": "C01",
+      "claim_text": "Colorama adapts ANSI terminal escape sequences for Windows console output.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/tartley/colorama/tree/841634ed2a0da5d5ac2d867db533da8131266cb2",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "REQUESTS",
+      "claim_id": "C01",
+      "claim_text": "Requests maintains cookies across HTTP requests through a session object.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/psf/requests/tree/3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "URLLIB3",
+      "claim_id": "C01",
+      "claim_text": "Urllib3 reuses HTTP connections through connection pools.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/urllib3/urllib3/tree/d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "AIOHTTP",
+      "claim_id": "C01",
+      "claim_text": "Aiohttp supports asynchronous HTTP client requests.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/aio-libs/aiohttp/tree/b60c6125c1039152013aa130ab4c2005ba52ccd1",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "TORNADO",
+      "claim_id": "C01",
+      "claim_text": "Tornado provides an asynchronous HTTP client.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/tornadoweb/tornado/tree/a6d0b2e7fcfc70d29b06d3e7ae8ae799981774f3",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "SCRAPY",
+      "claim_id": "C01",
+      "claim_text": "Scrapy processes downloaded responses through spider callbacks.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/scrapy/scrapy/tree/00acf3f31a322871a47aead5fec610d900263103",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "CELERY",
+      "claim_id": "C01",
+      "claim_text": "Celery dispatches tasks for execution by background workers.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/celery/celery/tree/a2d470f198444db889608537a5792216b447429e",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "RQ",
+      "claim_id": "C01",
+      "claim_text": "RQ enqueues Python function calls for background execution using Redis.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/rq/rq/tree/fe134f2bd46148b0375ab6dfc8f93c31d90237a3",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "DRAMATIQ",
+      "claim_id": "C01",
+      "claim_text": "Dramatiq sends actor messages to a broker for worker execution.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/Bogdanp/dramatiq/tree/f9fa7da726262619e7d9d4569c5275d555ef5912",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "SCHEDULE",
+      "claim_id": "C01",
+      "claim_text": "Schedule runs jobs at configured recurring time intervals.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/dbader/schedule/tree/82a43db1b938d8fdf60103bd41f329e06c8d3651",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "APSCHEDULER",
+      "claim_id": "C01",
+      "claim_text": "APScheduler schedules task execution using configurable triggers.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/agronholm/apscheduler/tree/a37e6c970419a29588818dd91bd2052776849b2b",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "WATCHDOG",
+      "claim_id": "C01",
+      "claim_text": "Watchdog dispatches filesystem change events to registered handlers.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/gorakhargosh/watchdog/tree/1b8499d4e10cad037f59fc3a6761704a18e5f124",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    },
+    {
+      "case_id": "PARAMIKO",
+      "claim_id": "C01",
+      "claim_text": "Paramiko supports transferring files over SFTP on an SSH connection.",
+      "origin": "Assistant-authored capability hypotheses, frozen before source inspection, not independently verified labels or actual startup pitch claims",
+      "review_evidence": [
+        {
+          "source_url": "https://github.com/paramiko/paramiko/tree/0e9ccb91e0f9a68f2587233d523ad7fe46e730fe",
+          "instruction": "Independently inspect the pinned production sources; the claim is an unverified hypothesis, not a ground-truth label."
+        }
+      ]
+    }
+  ],
+  "label_status": "NO_INDEPENDENT_TRUTH_LABELS"
+}

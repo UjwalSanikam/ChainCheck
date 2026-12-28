@@ -1,0 +1,12 @@
+[tool.black]
+line-length = 100
+target-version = ['py312']
+force-exclude = '/(research|data|demo/snapshots|src/eval|src/grounding)/'
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["research", "data", "demo/snapshots", "src/eval", "src/grounding", "tmp", "output"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]

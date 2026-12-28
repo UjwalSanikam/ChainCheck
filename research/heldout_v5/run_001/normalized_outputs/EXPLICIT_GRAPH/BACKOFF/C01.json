@@ -1,0 +1,3 @@
+{
+  "question": "Does the backoff module's documentation or code specify that the decorator triggers retry behavior based on exceptions rather than predicates or other conditions?"
+}

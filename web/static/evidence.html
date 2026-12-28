@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChainCheck · Evidence review</title><link rel="stylesheet" href="/static/evidence.css"><script defer src="/static/evidence.js"></script><script defer src="/static/claim-verification.js"></script></head>
+<body><header><a href="/">ChainCheck</a><span>Evidence review · v6</span></header>
+<main><p class="eyebrow">TRACE EVERY QUESTION TO ITS SOURCES</p><h1>Evidence before conclusions.</h1><p class="intro">Inspect citations, source lines and relationships. Static evidence supports investigation; it does not verify a capability.</p>
+<section class="claim-check" aria-labelledby="claim-title">
+  <h2 id="claim-title">Verify a specific claim</h2>
+  <p>Check a file at a pinned Git commit. The result applies to the selected fact.</p>
+  <form id="claim-form">
+    <label>Check
+      <select name="type">
+        <option value="python_function">Top-level Python function declaration</option>
+        <option value="project_dependency">Exact project dependency declaration</option>
+        <option value="recorded_test_pass">Passed test in a JUnit report</option>
+      </select>
+    </label>
+    <label>Repository directory<input name="repository" value="." required><small>Use . for this project or a checkout under data/raw.</small></label>
+    <label>Full Git commit SHA<input name="commit" required spellcheck="false"></label>
+    <label>File path<input name="path" required spellcheck="false"></label>
+    <label><span id="claim-target-label">Function name</span><input name="target" required spellcheck="false"></label>
+    <button type="submit">Verify claim</button>
+  </form>
+  <div id="claim-result" aria-live="polite"></div>
+</section>
+<h2>Recorded question review</h2>
+<section class="metrics" id="metrics" aria-label="Validation totals"></section>
+<div class="toolbar"><label>Find a repository<input id="search" type="search" placeholder="Search repositories or claims"></label><label>Review status<select id="filter"><option value="">All statuses</option><option>BLOCKED</option><option>EVIDENCE_REQUEST</option><option>REVIEW_REQUIRED</option></select></label></div>
+<div class="workspace"><nav aria-label="Questions"><select id="items" size="12" aria-label="Select a question"></select><p id="count"></p></nav><article id="detail" aria-live="polite"><p>Loading evidence…</p></article></div>
+<section><h2>Challenge the validator</h2><p>Constructed cases expose where static checks succeed and where semantic review remains necessary.</p><div id="benchmark"></div></section>
+<section><h2>Evidence changes between commits</h2><p>Changed files trigger a fresh evidence review. They do not establish that a claim has become false.</p><div id="changes"></div></section>
+<p class="footnote">This view reads a separately versioned retrospective validation report. Historical raw generations remain unchanged. No human quality scores are available.</p></main></body></html>

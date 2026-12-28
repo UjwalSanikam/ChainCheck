@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "lines": [
+        325,
+        336
+      ],
+      "path": "src/flask/sessions.py",
+      "source_sha256": "26fa7cc311b841f8409ad93933d3a3a52b068150c6f15fc3cd0c107e7a9aaf9d",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/sessions.py",
+      "text": "        if s is None:\n            return None\n        val = request.cookies.get(self.get_cookie_name(app))\n        if not val:\n            return self.session_class()\n        max_age = int(app.permanent_session_lifetime.total_seconds())\n        try:\n            data = s.loads(val, max_age=max_age)\n            return self.session_class(data)\n        except BadSignature:\n            return self.session_class()\n"
+    },
+    {
+      "id": "E2",
+      "lines": [
+        73,
+        84
+      ],
+      "path": "src/flask/helpers.py",
+      "source_sha256": "4e2b647be02a93f655ddd058105c5ed8e9ffe3daef398ef3dd21e3a3817623fb",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/helpers.py",
+      "text": "        Due to the following caveat, it is often safer to pass the data you\n        need as arguments to the generator, rather than relying on the context\n        objects.\n\n    More headers cannot be sent after the body has begun. Therefore, you must\n    make sure all headers are set before starting the response. In particular,\n    if the generator will access ``session``, be sure to do so in the view as\n    well so that the ``Vary: cookie`` header will be set. Do not modify the\n    session in the generator, as the ``Set-Cookie`` header will already be sent.\n\n    Use it as a decorator on a generator function:\n"
+    },
+    {
+      "id": "E3",
+      "lines": [
+        373,
+        384
+      ],
+      "path": "src/flask/cli.py",
+      "source_sha256": "1f476f816464b4250caaf6cc6fdf3f5fc956456a7da61cb7d0a1e03e3e7e5f3b",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/cli.py",
+      "text": "\n\npass_script_info = click.make_pass_decorator(ScriptInfo, ensure=True)\n\nF = t.TypeVar(\"F\", bound=t.Callable[..., t.Any])\n\n\ndef with_appcontext(f: F) -> F:\n    \"\"\"Wraps a callback so that it's guaranteed to be executed with the\n    script's application context.\n\n    Custom commands (and their options) registered under ``app.cli`` or"
+    },
+    {
+      "id": "E4",
+      "lines": [
+        157,
+        168
+      ],
+      "path": "src/flask/testing.py",
+      "source_sha256": "629d481658aaec7076a55913eda38c270ec45d430b34b2f9d38b2eec2b0ad3da",
+      "source_url": "https://github.com/pallets/flask/blob/49943b5a94413a530761350f04e896f76e8d620e/src/flask/testing.py",
+      "text": "                \"Cookies are disabled. Create a client with 'use_cookies=True'.\"\n            )\n\n        app = self.application\n        ctx = app.test_request_context(*args, **kwargs)\n        self._add_cookies_to_wsgi(ctx.request.environ)\n\n        with ctx:\n            sess = app.session_interface.open_session(app, ctx.request)\n\n        if sess is None:\n            raise RuntimeError(\"Session backend did not open a session.\")"
+    }
+  ],
+  "unverified_claim": "Flask's default session cookies encrypt all session payloads so clients cannot read their contents."
+}
+Generate exactly one question.

@@ -1,0 +1,5 @@
+{
+  "evidence": [],
+  "unverified_claim": "Every Chi HTTP request must be synchronously committed to a required PostgreSQL database."
+}
+Generate exactly one question.

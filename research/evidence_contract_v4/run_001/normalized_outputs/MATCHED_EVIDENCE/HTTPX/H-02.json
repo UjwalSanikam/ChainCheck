@@ -1,0 +1,3 @@
+{
+  "question": "How is HTTP/2 support explicitly enabled and utilized in the HTTP transport and connection pool within the HTTPX client implementation? [Efc02b8354db550b5] [E8014435e19c2c7b3]"
+}

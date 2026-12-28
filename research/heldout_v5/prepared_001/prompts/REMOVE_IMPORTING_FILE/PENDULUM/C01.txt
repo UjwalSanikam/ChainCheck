@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "Ea01045f86a039669",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "src/pendulum/tz/exceptions.py",
+      "source_sha256": "ee99075d73ec1214220ecdb56d4860c365361f1d74c74b3c43d22be02120460b",
+      "source_url": "https://github.com/python-pendulum/pendulum/blob/e06dacedc4cdea90fa1286b3965d180ab94cf251/src/pendulum/tz/exceptions.py",
+      "text": "\nclass InvalidTimezone(TimezoneError):\n    pass\n\n\nclass NonExistingTime(TimezoneError):\n    message = \"The datetime {} does not exist.\"\n\n    def __init__(self, dt: datetime) -> None:\n        message = self.message.format(dt)\n\n        super().__init__(message)"
+    },
+    {
+      "id": "E43cf5053364bd816",
+      "line_end": 96,
+      "line_start": 85,
+      "path": "src/pendulum/__init__.py",
+      "source_sha256": "73d229b392c93e33246f230e04f0002327485eeb1e55fd1efcfa50a4265cd1a8",
+      "source_url": "https://github.com/python-pendulum/pendulum/blob/e06dacedc4cdea90fa1286b3965d180ab94cf251/src/pendulum/__init__.py",
+      "text": "\ndef _safe_timezone(\n    obj: str | float | _datetime.tzinfo | Timezone | FixedTimezone | None,\n    dt: _datetime.datetime | None = None,\n) -> Timezone | FixedTimezone:\n    \"\"\"\n    Creates a timezone instance\n    from a string, Timezone, TimezoneInfo or integer offset.\n    \"\"\"\n    if isinstance(obj, (Timezone, FixedTimezone)):\n        return obj\n"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Pendulum provides timezone-aware datetime operations."
+}
+Generate exactly one question.

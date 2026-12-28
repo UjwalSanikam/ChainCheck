@@ -1,0 +1,14 @@
+# Frozen bytes and recorded prompt hashes must survive Windows checkouts.
+src/grounding/claim_to_code_grounding.py -text
+src/grounding/claim_to_code_grounding_v4.py -text
+demo/snapshots/halcyon/** -text
+research/** -text
+src/eval/** text eol=lf
+scripts/package_research.py text eol=lf
+scripts/smoke_pipeline.py text eol=lf
+scripts/evaluate_automated.py text eol=lf
+src/claim_verification.py text eol=lf
+*.zip -text
+*.pdf -text
+*.png -text
+*.jpg -text

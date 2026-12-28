@@ -1,0 +1,58 @@
+{
+  "evidence": [
+    {
+      "id": "E950fab2e6806b200",
+      "line_end": 420,
+      "line_start": 409,
+      "path": "celery/events/state.py",
+      "source_sha256": "2f1ca984e26b8997693dbb863960be405c48a3b9ac6c9959c1e6e56b76db69fb",
+      "source_url": "https://github.com/celery/celery/blob/a2d470f198444db889608537a5792216b447429e/celery/events/state.py",
+      "text": "                 max_workers_in_memory=5000, max_tasks_in_memory=10000,\n                 on_node_join=None, on_node_leave=None,\n                 tasks_by_type=None, tasks_by_worker=None):\n        self.event_callback = callback\n        self.workers = (LRUCache(max_workers_in_memory)\n                        if workers is None else workers)\n        self.tasks = (LRUCache(max_tasks_in_memory)\n                      if tasks is None else tasks)\n        self._taskheap = [] if taskheap is None else taskheap\n        self.max_workers_in_memory = max_workers_in_memory\n        self.max_tasks_in_memory = max_tasks_in_memory\n        self.on_node_join = on_node_join"
+    },
+    {
+      "id": "Ef2898187d75c9097",
+      "line_end": 32,
+      "line_start": 32,
+      "path": "celery/events/state.py",
+      "source_sha256": "2f1ca984e26b8997693dbb863960be405c48a3b9ac6c9959c1e6e56b76db69fb",
+      "source_url": "https://github.com/celery/celery/blob/a2d470f198444db889608537a5792216b447429e/celery/events/state.py",
+      "text": "from celery.utils.functional import LRUCache, memoize, pass1"
+    },
+    {
+      "id": "E4e43e5764ac5726d",
+      "line_end": 384,
+      "line_start": 373,
+      "path": "celery/utils/functional.py",
+      "source_sha256": "054cc4f715a8b4132b9b394b5ba028fdea048664764482f876312ac619eb2aeb",
+      "source_url": "https://github.com/celery/celery/blob/a2d470f198444db889608537a5792216b447429e/celery/utils/functional.py",
+      "text": "        # this matters for tasks defined via functools.wraps over a variadic\n        # wrapper (e.g. dependency-injection decorators) where the wrapper's\n        # signature -- not the inner function's -- is what should be validated\n        # against caller-supplied args.\n        target = getattr(fun, '__func__', fun)\n        sig = inspect.signature(\n            target,\n            follow_wrapped=False,\n            annotation_format=_annotationlib.Format.STRING,\n        )\n        args, varargs, varkw, defaults, kwonlyargs, kwonlydefaults = [], None, None, [], [], {}\n        for name, param in sig.parameters.items():"
+    },
+    {
+      "id": "E614ef878bb246fd0",
+      "line_end": 480,
+      "line_start": 469,
+      "path": "celery/events/cursesmon.py",
+      "source_sha256": "3c5e3ebd7ff64e14bd45dd6e55218e8c1ba049dba050ab10c9f96c7ccff5f20a",
+      "source_url": "https://github.com/celery/celery/blob/a2d470f198444db889608537a5792216b447429e/celery/events/cursesmon.py",
+      "text": "    @property\n    def tasks(self):\n        return list(self.state.tasks_by_time(limit=self.limit))\n\n    @property\n    def workers(self):\n        return [hostname for hostname, w in self.state.workers.items()\n                if w.alive]\n\n\nclass DisplayThread(threading.Thread):  # pragma: no cover\n"
+    }
+  ],
+  "relations": [
+    {
+      "claim_support": "NOT_ESTABLISHED",
+      "from": "CLAIM",
+      "to": "E950fab2e6806b200",
+      "type": "RETRIEVAL_HYPOTHESIS"
+    },
+    {
+      "from": "E950fab2e6806b200",
+      "proof": "Ef2898187d75c9097",
+      "runtime_usage": "NOT_ESTABLISHED",
+      "semantic_necessity": "INDEPENDENT_REVIEW_REQUIRED",
+      "to": "E4e43e5764ac5726d",
+      "type": "OBSERVED_LOCAL_IMPORT"
+    }
+  ],
+  "unverified_claim": "Celery dispatches tasks for execution by background workers."
+}
+Generate exactly one question.

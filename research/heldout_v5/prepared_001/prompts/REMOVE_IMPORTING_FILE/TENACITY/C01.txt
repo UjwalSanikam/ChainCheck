@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E385952eda0b2eb4b",
+      "line_end": 312,
+      "line_start": 301,
+      "path": "tenacity/__init__.py",
+      "source_sha256": "75fec0e0642d2e4c49a07eca5a6c56466abe36b103c4564f30e2b8be8ba49dca",
+      "source_url": "https://github.com/jd/tenacity/blob/aac059c906170ee7b6ce1aa086a226f3aded5c99/tenacity/__init__.py",
+      "text": "        | None = _unset,\n        name: str | object | None = _unset,\n        enabled: bool | object = _unset,\n    ) -> \"Self\":\n        \"\"\"Copy this object with some parameters changed if needed.\"\"\"\n        return self.__class__(\n            sleep=_first_set(sleep, self.sleep),\n            stop=_first_set(stop, self.stop),\n            wait=_first_set(wait, self.wait),\n            retry=_first_set(retry, self.retry),\n            before=_first_set(before, self.before),\n            after=_first_set(after, self.after),"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Tenacity retries function calls with configurable stop and wait policies."
+}
+Generate exactly one question.

@@ -1,0 +1,3 @@
+{
+  "question": "What specific asynchronous methods does the HTTPX client provide for sending HTTP requests, and how are they used in conjunction with the `request_context` manager to handle exceptions?"
+}

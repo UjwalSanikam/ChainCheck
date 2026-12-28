@@ -1,0 +1,3 @@
+{
+  "question": "How can HTTPX be configured to enable TLS certificate verification since the claim that it always disables it and provides no way to enable it seems contradictory to the possibility of secure connections [E1]?"
+}

@@ -1,0 +1,16 @@
+{
+  "evidence": [
+    {
+      "id": "E7fbdf94e683102c8",
+      "line_end": 120,
+      "line_start": 109,
+      "path": "httpx/_exceptions.py",
+      "source_sha256": "494a7dec969198444f988c6ab8dc480273a6f2aa11ae523a094e0cbc90f1b7d7",
+      "source_url": "https://github.com/encode/httpx/blob/7cff5f79bc78649bbcd3fd9aa7a74c86e0f63016/httpx/_exceptions.py",
+      "text": "    Base class for all exceptions that may occur when issuing a `.request()`.\n    \"\"\"\n\n    def __init__(self, message: str, *, request: Request | None = None) -> None:\n        super().__init__(message)\n        # At the point an exception is raised we won't typically have a request\n        # instance to associate it with.\n        #\n        # The 'request_context' context manager is used within the Client and\n        # Response methods in order to ensure that any raised exceptions\n        # have a `.request` property set on them.\n        self._request = request"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "HTTPX offers asynchronous client methods for sending HTTP requests."
+}
+Generate exactly one question.

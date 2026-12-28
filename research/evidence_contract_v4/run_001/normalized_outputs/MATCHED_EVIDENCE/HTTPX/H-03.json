@@ -1,0 +1,3 @@
+{
+  "question": "How are the proxy protocol configurations and their validation implemented in the HTTPX transport objects to support HTTP proxy connections?"
+}

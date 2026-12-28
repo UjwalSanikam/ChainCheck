@@ -1,0 +1,11 @@
+{
+  "claim_text": "Cosign offers identity-based keyless signing using an external certificate service and a transparency log.",
+  "public_documentation": [
+    {
+      "quote": "Fulcio certificate authority and Rekor transparency log",
+      "source_sha256": "2c7402c7b6d72cfb85d9344c749ead2c9bfced7b71c0a8d5569d8552c699114d",
+      "source_url": "https://raw.githubusercontent.com/sigstore/cosign/907c3d899c0e5e8ea1c5ce78c23db6d9a9d40247/README.md"
+    }
+  ]
+}
+Generate exactly one question.

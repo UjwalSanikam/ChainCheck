@@ -1,0 +1,51 @@
+{
+  "evidence_objects": [
+    {
+      "claim_id": "claim_0002",
+      "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "risk_node": "crypto_auth",
+      "risk_type": "Dependency",
+      "relationship": "inferred",
+      "has_patent_node": false,
+      "has_licence_conflict": false,
+      "path_length": 1,
+      "confidence_score": 0.9,
+      "reasoning_path": [
+        "claim_0002",
+        "crypto_auth"
+      ]
+    },
+    {
+      "claim_id": "claim_0002",
+      "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "risk_node": "cryptography",
+      "risk_type": "Dependency",
+      "relationship": "inferred",
+      "has_patent_node": false,
+      "has_licence_conflict": false,
+      "path_length": 2,
+      "confidence_score": 0.81,
+      "reasoning_path": [
+        "claim_0002",
+        "crypto_auth",
+        "cryptography"
+      ]
+    },
+    {
+      "claim_id": "claim_0002",
+      "claim_text": "Our security architecture uses AES-256 encryption to protect stored data.",
+      "risk_node": "Crypto",
+      "risk_type": "Dependency",
+      "relationship": "inferred",
+      "has_patent_node": false,
+      "has_licence_conflict": false,
+      "path_length": 2,
+      "confidence_score": 0.81,
+      "reasoning_path": [
+        "claim_0002",
+        "crypto_auth",
+        "Crypto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "claim_text": "Cosign can use hardware-backed signing and externally managed keys."
+}
+Generate exactly one question.

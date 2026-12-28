@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "id": "E9e1726fac77da847",
+      "line_end": 24,
+      "line_start": 13,
+      "path": "src/dateutil/tz/__init__.py",
+      "source_sha256": "0d0c8194b335b8ac7f3cf30c2179b9dc0ea7324dbc3464ebeef139b7f37ffead",
+      "source_url": "https://github.com/dateutil/dateutil/blob/261e2913961865300032cf30df1d59f4f0ff6f1a/src/dateutil/tz/__init__.py",
+      "text": "    \"tzical\",\n    \"tzwin\",\n    \"tzwinlocal\",\n    \"gettz\",\n    \"enfold\",\n    \"datetime_ambiguous\",\n    \"datetime_exists\",\n    \"resolve_imaginary\",\n    \"available_iana_timezones\",\n    \"UTC\",\n    \"TZPATH\",\n    \"reset_tzpath\","
+    },
+    {
+      "id": "E05d936bda1ba07cb",
+      "line_end": 576,
+      "line_start": 565,
+      "path": "src/dateutil/parser/_parser.py",
+      "source_sha256": "af6baf7a646741105fe30a941a75ddf62c08695f63b1067596ff6a20ebd62bdc",
+      "source_url": "https://github.com/dateutil/dateutil/blob/261e2913961865300032cf30df1d59f4f0ff6f1a/src/dateutil/parser/_parser.py",
+      "text": "\n    def parse(self, timestr, default=None,\n              ignoretz=False, tzinfos=None, **kwargs):\n        \"\"\"\n        Parse the date/time string into a :class:`datetime.datetime` object.\n\n        :param timestr:\n            Any date/time string using the supported formats.\n\n        :param default:\n            The default datetime object, if this is a datetime object and not\n            ``None``, elements specified in ``timestr`` replace elements in the"
+    }
+  ],
+  "relations": [],
+  "unverified_claim": "Dateutil parses date and time strings into Python datetime values."
+}
+Generate exactly one question.

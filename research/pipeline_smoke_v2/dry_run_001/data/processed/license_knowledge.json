@@ -1,0 +1,14 @@
+{
+  "licenses": [
+    {
+      "module": "cryptography",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    },
+    {
+      "module": "Crypto",
+      "relationship": "LICENSED_UNDER",
+      "license": "UNKNOWN (Requires Manual Review \u26a0\ufe0f)"
+    }
+  ]
+}

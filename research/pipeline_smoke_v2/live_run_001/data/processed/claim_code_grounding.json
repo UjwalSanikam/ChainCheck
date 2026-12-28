@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "num_claims": 2,
+    "num_claims_grounded": 1,
+    "num_claim_module_edges": 1,
+    "num_verified": 0,
+    "num_inferred": 1,
+    "num_heuristic": 0,
+    "num_no_grounding": 1,
+    "grounding_method_breakdown": {
+      "api_call_evidence": 1
+    },
+    "embedding_backend": "deterministic_hashing_fallback",
+    "declared_but_not_observed_in_static_imports": [
+      {
+        "dependency": "pycryptodome",
+        "finding": "DECLARED_BUT_NOT_OBSERVED_IN_STATIC_IMPORTS",
+        "explanation": "This dependency is declared in the repository's manifest but no static import statement referencing it was found anywhere in the scanned source tree. This does not establish anything about whether or how it is invoked at runtime — dynamic imports, optional plugins, configuration-driven loading, or generated code can all reference it in ways static analysis cannot observe."
+      }
+    ]
+  },
+  "integration": {
+    "edges_added": 1,
+    "edges_upgraded": 0
+  },
+  "edges": [
+    {
+      "claim_id": "claim_0002",
+      "module_id": "crypto_auth",
+      "edge_type": "IMPLEMENTED_BY_API_CALL",
+      "relationship": "inferred",
+      "confidence": 0.9,
+      "provenance": {
+        "repo_path": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\crypto_auth.py",
+        "file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\live_run_001\\inputs\\repository\\crypto_auth.py",
+        "line": 5,
+        "snippet": "return AES.new(data, AES.MODE_GCM)",
+        "matched_technical_anchor": "AES",
+        "matched_api_call": "AES.new"
+      },
+      "evidence_source": "repository_static_scan",
+      "grounding_method": "api_call_evidence",
+      "validation_status": "INFERRED"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "extractor": "github_parser.py",
+    "tracks": [
+      "dependency_mapping",
+      "import_graph_analysis"
+    ],
+    "description": "Structured codebase knowledge for VC Technical Due Diligence KG. Captures external library fingerprint and internal module topology."
+  },
+  "dependency_map": {
+    "metadata": {
+      "total_dependencies": 2,
+      "ecosystems": {
+        "PyPI": 2
+      },
+      "category_counts": {
+        "Utility / Other": 2
+      }
+    },
+    "by_category": {
+      "Utility / Other": [
+        "cryptography",
+        "pycryptodome"
+      ]
+    },
+    "all_dependencies": [
+      {
+        "name": "cryptography",
+        "version_spec": ">=42.0",
+        "ecosystem": "PyPI",
+        "category": "Utility / Other",
+        "source_file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\requirements.txt"
+      },
+      {
+        "name": "pycryptodome",
+        "version_spec": ">=3.20",
+        "ecosystem": "PyPI",
+        "category": "Utility / Other",
+        "source_file": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\requirements.txt"
+      }
+    ]
+  },
+  "import_graph_analysis": {
+    "metadata": {
+      "total_py_files": 1,
+      "total_nodes": 3,
+      "total_edges": 2,
+      "internal_modules": 1,
+      "third_party_libraries": 2,
+      "stdlib_modules_used": 0,
+      "weakly_connected_components": 1
+    },
+    "hub_modules": [
+      {
+        "module": "crypto_auth",
+        "imported_by_count": 0
+      }
+    ],
+    "orphan_modules": [],
+    "circular_dependency_risks": {
+      "cycle_count": 0,
+      "examples": []
+    },
+    "top_third_party_libraries": [
+      {
+        "library": "cryptography",
+        "imported_by_count": 1
+      },
+      {
+        "library": "Crypto",
+        "imported_by_count": 1
+      }
+    ]
+  },
+  "import_graph_structure": {
+    "nodes": [
+      {
+        "id": "crypto_auth",
+        "type": "internal",
+        "filepath": "D:\\CCBD\\project_code\\MULTI_HOP_VC\\research\\pipeline_smoke_v2\\dry_run_001\\inputs\\repository\\crypto_auth.py"
+      },
+      {
+        "id": "cryptography",
+        "type": "third_party"
+      },
+      {
+        "id": "Crypto",
+        "type": "third_party"
+      }
+    ],
+    "edges": [
+      {
+        "source": "crypto_auth",
+        "target": "cryptography",
+        "count": 1,
+        "classification": "third_party"
+      },
+      {
+        "source": "crypto_auth",
+        "target": "Crypto",
+        "count": 1,
+        "classification": "third_party"
+      }
+    ],
+    "directed": true
+  }
+}
